@@ -8971,6 +8971,13 @@
   "area": "ڬوا موسڠ / Gua Musang, Kelantan",
   "lat": 5.0198,
   "lng": 102.0383,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian",
+    "link": "https://www.sinarharian.com.my/article/806531/berita/semasa/mpv-terbabas-polis-temukan-peralatan-pecah-rumah",
+    "title": "MPV terbabas, polis temukan peralatan pecah rumah"
+   }
+  ]
  }
 ]
