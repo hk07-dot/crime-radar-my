@@ -3345,5 +3345,11 @@
  "area4:kampung teratai, tanah merah": null,
  "area4:kampung teratai, ipoh": null,
  "area4:kampung teratai": null,
- "area4:don toliver's": null
+ "area4:don toliver's": null,
+ "area4:tasek gelugor": {
+  "lat": 5.4844,
+  "lng": 100.4901,
+  "label": "Tasek Gelugor, Seberang Perai Utara",
+  "kind": "town"
+ }
 }
