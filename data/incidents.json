@@ -8670,7 +8670,14 @@
   "area": "Jalan Kampung Lereng Bukit, Krokop",
   "lat": 4.4041,
   "lng": 114.0029,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Saluran 122",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbE13X3JtZjhuXzVEeGktU3U1R0FVNG8tc1JIbkJvcnFfLUlGbHlZZEVSeGNrVm5XbGhnejRGbWY0S05hUEs5WEFRU3BPeWhNUkJfTXY4UWpDT0lTWHRsQnpIcF82ckxWZVNWemFRTjV1c3RpVkJaZVktb1hvRE9Rcm84RXdZdWhwLThaU0cwR2ptb0Fo?oc=5",
+    "title": "Lelaki ditahan cuba curi kabel telekomunikasi di Miri"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -8899,6 +8906,20 @@
   "area": "Kuala Langat, Selangor",
   "lat": 2.8366,
   "lng": 101.4962,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "2 kereta angkut 11 PATI terbabas langgar pokok, transporter positif dadah",
+  "link": "https://www.sinarharian.com.my/article/806565/berita/semasa/2-kereta-angkut-11-pati-terbabas-langgar-pokok-transporter-positif-dadah",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T03:16:00.000Z",
+  "place": "Tumpat",
+  "area": "Tumpat, Kelantan",
+  "lat": 6.1764,
+  "lng": 102.1663,
   "precision": "town"
  }
 ]
