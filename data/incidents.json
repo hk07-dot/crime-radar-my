@@ -8921,5 +8921,33 @@
   "lat": 6.1764,
   "lng": 102.1663,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Kampung Matang house fire leads to family member’s arrest",
+  "link": "https://dayakdaily.com/kampung-matang-house-fire-leads-to-family-members-arrest/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T04:22:03.000Z",
+  "place": "Kampung Matang",
+  "area": "Kampung Matang, Terengganu",
+  "lat": 5.1456,
+  "lng": 102.9553,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "19yo man killed in crash along Pan Borneo Highway in Bau",
+  "link": "https://dayakdaily.com/19yo-man-killed-in-crash-along-pan-borneo-highway-in-bau/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T03:34:10.000Z",
+  "place": "Kampung Jugan, Bau",
+  "area": "Kampung Jugan, Bau",
+  "lat": 1.4846,
+  "lng": 110.0941,
+  "precision": "area"
  }
 ]

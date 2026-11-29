@@ -3360,5 +3360,17 @@
  "area4:telok panglima garang, kuala langat": null,
  "area4:telok panglima garang": null,
  "area4:kampung kok serai, tumpat": null,
- "area4:kampung kok serai": null
+ "area4:kampung kok serai": null,
+ "area4:kampung matang": {
+  "lat": 5.1456,
+  "lng": 102.9553,
+  "label": "Kampung Matang, Terengganu",
+  "kind": "village"
+ },
+ "area4:kampung jugan, bau": {
+  "lat": 1.4846,
+  "lng": 110.0941,
+  "label": "Kampung Jugan, Bau",
+  "kind": "village"
+ }
 }
