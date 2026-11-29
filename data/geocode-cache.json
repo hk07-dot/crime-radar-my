@@ -3372,5 +3372,13 @@
   "lng": 110.0941,
   "label": "Kampung Jugan, Bau",
   "kind": "village"
- }
+ },
+ "area4:kuala kurau, bagan serai": null,
+ "area4:puchong": {
+  "lat": 3.0342,
+  "lng": 101.617,
+  "label": "Puchong, Majlis Bandaraya Subang Jaya",
+  "kind": "town"
+ },
+ "area4:rohtak": null
 }
