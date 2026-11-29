@@ -9115,5 +9115,19 @@
   "lat": 6.2668,
   "lng": 100.4197,
   "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Aktivis dakwa dipukul ketika siaran langsung",
+  "link": "https://www.sinarharian.com.my/article/806627/berita/semasa/aktivis-dakwa-dipukul-ketika-siaran-langsung",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T10:57:00.000Z",
+  "place": "Jalan Pasar Baharu, Pudu, Kuala Lumpur",
+  "area": "Jalan Pasar Baharu, Maluri",
+  "lat": 3.1339,
+  "lng": 101.7151,
+  "precision": "area"
  }
 ]

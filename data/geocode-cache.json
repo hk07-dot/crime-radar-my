@@ -3410,5 +3410,11 @@
  },
  "area4:jalan bukit wang, kampung manggol, jitra": null,
  "area4:jalan bukit wang, jitra": null,
- "area4:clash": null
+ "area4:clash": null,
+ "area4:jalan pasar baharu, pudu, kuala lumpur": {
+  "lat": 3.1339,
+  "lng": 101.7151,
+  "label": "Jalan Pasar Baharu, Maluri",
+  "kind": "residential"
+ }
 }
