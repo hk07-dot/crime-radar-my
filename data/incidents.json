@@ -9073,5 +9073,47 @@
   "lat": 6.4389,
   "lng": 100.1945,
   "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Remaja diserang anjing liar, tangan bernanah",
+  "link": "https://www.kosmo.com.my/2026/11/29/remaja-diserang-anjing-liar-tangan-bernanah/?utm_source=rss&utm_medium=rss&utm_campaign=remaja-diserang-anjing-liar-tangan-bernanah",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T10:06:03.000Z",
+  "place": "Taman Scientex, Kulai",
+  "area": "Taman Scientex Utama, Senai",
+  "lat": 1.5835,
+  "lng": 103.6487,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Geng Tok Wan edar ganja kecundang",
+  "link": "https://www.kosmo.com.my/2026/11/29/geng-tok-wan-edar-ganja-kecundang/?utm_source=rss&utm_medium=rss&utm_campaign=geng-tok-wan-edar-ganja-kecundang",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T10:05:33.000Z",
+  "place": "Kampung Manggol, Jitra",
+  "area": "Kampung Manggol, Jitra",
+  "lat": 6.2775,
+  "lng": 100.401,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Empat lelaki disyaki anggota Geng Tok Wan ditahan, kegiatan pengedaran ganja tumpas",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442388/empat-lelaki-disyaki-anggota-geng-tok-wan-ditahan-kegiatan-pengedaran-ganja",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T10:01:00.000Z",
+  "place": "Jitra",
+  "area": "Jitra, Kubang Pasu",
+  "lat": 6.2668,
+  "lng": 100.4197,
+  "precision": "town"
  }
 ]

@@ -3393,5 +3393,22 @@
   "lng": 101.5289,
   "label": "Jalan SKJ 5/5, Scientex Kundang Jaya",
   "kind": "residential"
- }
+ },
+ "area4:taman scientex, kulai": {
+  "lat": 1.5835,
+  "lng": 103.6487,
+  "label": "Taman Scientex Utama, Senai",
+  "kind": "neighbourhood"
+ },
+ "area4:kampung manggol, jalan bukit, jitra": null,
+ "area4:kampung manggol, jalan bukit": null,
+ "area4:kampung manggol, jitra": {
+  "lat": 6.2775,
+  "lng": 100.401,
+  "label": "Kampung Manggol, Jitra",
+  "kind": "hamlet"
+ },
+ "area4:jalan bukit wang, kampung manggol, jitra": null,
+ "area4:jalan bukit wang, jitra": null,
+ "area4:clash": null
 }
