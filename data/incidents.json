@@ -3343,105 +3343,6 @@
   "precision": "area"
  },
  {
-  "type": "assault",
-  "title": "Tali pinggang selamatkan anggota polis daripada ditikam lelaki",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/09/1416281/tali-pinggang-selamatkan-anggota-polis-daripada-ditikam-lelaki",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-27T07:00:00.000Z",
-  "place": "Cheras",
-  "area": "Cheras, Kuala Lumpur",
-  "lat": 3.0992,
-  "lng": 101.7374,
-  "precision": "town"
- },
- {
-  "type": "vehicle_theft",
-  "title": "Remaja 16 tahun antara lima ditahan kes curi motosikal",
-  "link": "https://www.sinarharian.com.my/article/798071/berita/semasa/remaja-16-tahun-antara-lima-ditahan-kes-curi-motosikal",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-27T07:00:00.000Z",
-  "place": "Bachok",
-  "area": "باچوق / Bachok, Kelantan",
-  "lat": 5.9951,
-  "lng": 102.3867,
-  "precision": "town"
- },
- {
-  "type": "theft",
-  "title": "Lelaki ditahan, lima keping zink aluminium dicuri dijumpai semula",
-  "link": "https://www.tvsarawak.my/2026/09/27/lelaki-ditahan-lima-keping-zink-aluminium-dicuri-dijumpai-semula/",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-27T07:00:00.000Z",
-  "place": "Kampung Skiat Baru, Bau",
-  "area": "Lorong 7 Kampung Skiat Baru, Jambusan",
-  "lat": 1.3915,
-  "lng": 110.1928,
-  "precision": "area"
- },
- {
-  "type": "snatch_theft",
-  "title": "Polis giat kesan suspek ragut beg tangan wanita di Kampung Baru Semenyih",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHpkaFN1T0Y3c29iRW5WdjZlS1ROVTdwVW1RemlpR1B6Qmc0S0ZDMm90YkNmVEJIa01UQ0xBX1hqcmZUNzhQV3NuWmdSYno2YWVjNFBfemxSRWZlLWlaTVpzUzd0WlVJa3ZBX1pWc0lmcU5PcnFZSzJBNkQ2VWhhWjFKZ0lVZk1BdHFzcmVub1NBMi1QWVdaano0NTJyUVJKcjQ2Q1JORmU0M012dnBFY1llY2RNMnc?oc=5",
-  "outlet": "THE MALAYSIA PRESS",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-27T07:00:00.000Z",
-  "place": "Kampung Baru Semenyih",
-  "area": "Kampung Baru Semenyih, Semenyih",
-  "lat": 2.9507,
-  "lng": 101.8414,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Buletin TV3",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZjRxQVlURXhKOUNlRFc5ZlUzbjNKNllBb3hoQzREOGRWN0M0VWEyZDRWU09USlYwX0VIc0hqTll3T1ZGWU90LVo0MmtmOGpzeFQ0SHoyaWRyNXpkOVpHeVpNa2g2alNMempBMHNvRFE4YU5sV1RDdUNGZGJWcTBPT05rRVFVQWZQZ3NkLS1IT1ZnRXo3QlctcjZLMGFCZw?oc=5",
-    "title": "Polis buru suspek disyaki ragut beg tangan wanita di Semenyih"
-   },
-   {
-    "outlet": "MalaysiaGazette",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGVHbVRpY1ctRzc5a21rQVhVY1ZjYTh1NjRhNFZYdldYZlBsWUZkb2dEb2g3QUNOeXlNZVNRRkh2b0dYUjdnSUR3dml0ai05RmxsSHJlY3ByV0RndG5nQzQtcFNEWmJxb0dUaV9xV0h1RUNGVHhJRGJDMm5zZW1pX2cwWlBwRUV6TEp2OFlBbzVreHVuaC13?oc=5",
-    "title": "Wanita 54 tahun diragut ketika beli buah di Semenyih"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "Tiga wanita ditahan cuba curi kabel SEB di Miri",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS29vdEZ6THl2ZWNFWVBaMDUyNnhfVkl1YXItS0EwOHVHaHRvVWJBdllhblZFNnR3d0JDcTBOWUkzNnJDTUU4ZXRpMUJvMGFmRXRqU2x6dXh5ZElPZm5qWFdpOVVOZDRueU5XNU43cENHNEYyOXFrSmFqbTM2eW9lX044NFpvMkxGbzhzUQ?oc=5",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-27T07:00:00.000Z",
-  "place": "Miri",
-  "area": "Miri, Bahagian Miri",
-  "lat": 4.394,
-  "lng": 113.988,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "https://utusansarawak.com.my/",
-    "link": "https://utusansarawak.com.my/tiga-wanita-cuba-curi-kabel-seb-ditahan/",
-    "title": "Tiga wanita cuba curi kabel SEB ditahan"
-   },
-   {
-    "outlet": "Utusan Borneo",
-    "link": "https://www.utusanborneo.com.my/2026/09/25/kes-pecah-masuk-stor-dan-mencuri-stok-dua-lelaki-diberkas",
-    "title": "Kes pecah masuk stor dan mencuri stok, dua lelaki diberkas"
-   },
-   {
-    "outlet": "Saluran 122",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWdJOGtrc0dVSWNtT2FtLXNmME5zOHJEUHNrZG1FcWE4bVpaR2Z1Vmp3SVA0YXByazhhVFJNVTUtQU1zU2VCUkpjbnNLMFcxWkRuUXlJdzBxd0x1clgzTkV5LWZFVmZoNHR5NjBoVlNod2laRFFwWkRuRUJxSzhXYnpnQXpMaF9rU2tscXMzWnhWX2xabFNNeEVEZHhzNkROY25n?oc=5",
-    "title": "Dua lelaki diberkas disyaki terlibat kes curi stok kedai di Miri"
-   }
-  ]
- },
- {
   "type": "murder",
   "title": "Nine-year-old boy killed in suspected crocodile attack in Kudat",
   "link": "https://www.malaymail.com/news/malaysia/2026/11/11/nine-year-old-boy-killed-in-suspected-crocodile-attack-in-kudat/242892",
@@ -5278,20 +5179,6 @@
   "lat": 1.537,
   "lng": 103.6621,
   "precision": "area"
- },
- {
-  "type": "police_case",
-  "title": "‘Pondan’ pengedar ekstasi dicekup ketika hantar bekalan",
-  "link": "https://sayangsabah.com.my/home/2026/09/27/pondan-pengedar-ekstasi-dicekup-ketika-hantar-bekalan/",
-  "outlet": "Sayang Sabah",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-27T07:00:00.000Z",
-  "place": "Penampang",
-  "area": "Penampang, Bahagian Pantai Barat",
-  "lat": 5.8626,
-  "lng": 116.1138,
-  "precision": "town"
  },
  {
   "type": "police_case",
