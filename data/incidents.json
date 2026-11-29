@@ -8982,6 +8982,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/11/29/my-enemies-are-those-who-betray-the-country-pm-slams-use-of-military-assets-for-drug-smuggling/245242",
     "title": "‘My enemies are those who betray the country’: PM slams use of military assets for drug smuggling"
+   },
+   {
+    "outlet": "Saluran 122",
+    "link": "https://www.tvsarawak.my/2026/11/29/guna-aset-tentera-seludup-dadah-perbuatan-khianat-kepada-negara-pm-anwar/",
+    "title": "Guna aset tentera seludup dadah perbuatan khianat kepada negara – PM Anwar"
    }
   ]
  },
@@ -9025,6 +9030,48 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Geng Tok Wan tumpas, ganja lebih 3kg dirampas",
+  "link": "https://www.sinarharian.com.my/article/806621/berita/semasa/geng-tok-wan-tumpas-ganja-lebih-3kg-dirampas",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T09:22:00.000Z",
+  "place": "Jalan Bukit Wang",
+  "area": "Jalan Bukit Setiawangsa 2, Setiawangsa",
+  "lat": 3.1847,
+  "lng": 101.7462,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "'Semalam anak luka bernanah, hari ini semakin baik' - Ibu mangsa serangan anjing liar",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442367/semalam-anak-luka-bernanah-hari-ini-semakin-baik-ibu-mangsa-serangan-anjing",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T09:01:40.000Z",
+  "place": "Jalan Scientex Jaya",
+  "area": "Jalan SKJ 5/5, Scientex Kundang Jaya",
+  "lat": 3.2798,
+  "lng": 101.5289,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Polis kesan individu terlibat kekecohan dalam video tular",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442363/polis-kesan-individu-terlibat-kekecohan-dalam-video-tular",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T08:57:47.000Z",
+  "place": "Kangar",
+  "area": "Kangar, Perlis",
+  "lat": 6.4389,
+  "lng": 100.1945,
   "precision": "town"
  }
 ]

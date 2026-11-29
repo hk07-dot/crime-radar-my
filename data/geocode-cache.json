@@ -3380,5 +3380,18 @@
   "label": "Puchong, Majlis Bandaraya Subang Jaya",
   "kind": "town"
  },
- "area4:rohtak": null
+ "area4:rohtak": null,
+ "area4:jalan bukit wang, kampung manggol": null,
+ "area4:jalan bukit wang": {
+  "lat": 3.1847,
+  "lng": 101.7462,
+  "label": "Jalan Bukit Setiawangsa 2, Setiawangsa",
+  "kind": "residential"
+ },
+ "area4:jalan scientex jaya": {
+  "lat": 3.2798,
+  "lng": 101.5289,
+  "label": "Jalan SKJ 5/5, Scientex Kundang Jaya",
+  "kind": "residential"
+ }
 }
