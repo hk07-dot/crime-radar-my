@@ -9129,5 +9129,19 @@
   "lat": 3.1339,
   "lng": 101.7151,
   "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Four arrested, 5.17g of syabu seized in Tawau crime prevention sweep",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTGpacnhxaUltUkVoaU9SR2Uxc0wtbU9WanJTbHN1clBBV2pFR29iWDNwYy02OHhjVzhkTURYZWE3NEFuZlZQdXlQSVNWYzd5NlVpZGpuMFFRWjdpWkFUd3d3Q0VHNlhMMlQ1Z0JqaUpaQlJUa1JrWWVlOENKUG94N0QyemhudUs3aDNkU21FWXdTdEtyNE1RVTVESGZrNzVwN0VpT1VLQjlrc1dQOS05d1BNbDFUd2dxOWhRc0x6ZVptMGM0MUlqTlNFRTBSRVp3THhiR2JYRWpac0VyTjhKWHdKZw?oc=5",
+  "outlet": "Daily Express Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T11:53:09.000Z",
+  "place": "Tawau",
+  "area": "Tawau, Bahagian Tawau",
+  "lat": 4.2435,
+  "lng": 117.8853,
+  "precision": "area"
  }
 ]
