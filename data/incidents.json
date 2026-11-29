@@ -9005,5 +9005,19 @@
   "lat": 3.0342,
   "lng": 101.617,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Orang ramai minta edar gambar dalang dadah TUDM yang lolos",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442307/orang-ramai-minta-edar-gambar-dalang-dadah-tudm-yang-lolos",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T06:43:09.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
  }
 ]
