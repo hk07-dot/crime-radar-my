@@ -9143,5 +9143,19 @@
   "lat": 4.2435,
   "lng": 117.8853,
   "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "ABCS2026 mampu angkat GTA ke pentas kompetitif",
+  "link": "https://www.kosmo.com.my/2026/11/29/abcs2026-mampu-angkat-gta-ke-pentas-kompetitif/?utm_source=rss&utm_medium=rss&utm_campaign=abcs2026-mampu-angkat-gta-ke-pentas-kompetitif",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T13:14:47.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
  }
 ]
