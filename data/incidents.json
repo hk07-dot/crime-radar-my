@@ -9020,7 +9020,7 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Harian Metro Mutakhir",
@@ -9041,6 +9041,11 @@
     "outlet": "Sinar Harian",
     "link": "https://www.sinarharian.com.my/article/806747/berita/semasa/sindiket-dadah-jangan-heret-seluruh-tudm-kerana-perbuatan-segelintir-individu",
     "title": "Sindiket dadah: Jangan heret seluruh TUDM kerana perbuatan segelintir individu"
+   },
+   {
+    "outlet": "Astro Awani",
+    "link": "https://www.astroawani.com/video/6-ditahan-dadah-rm202-juta-untuk-pusat-hiburan-dirampas",
+    "title": "6 ditahan, dadah RM2.02 juta untuk pusat hiburan dirampas"
    }
   ]
  },
