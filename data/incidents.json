@@ -8805,12 +8805,32 @@
   "area": "Majlis Bandaraya Ipoh, Kinta",
   "lat": 4.5987,
   "lng": 101.09,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/utama/2026/11/1442743/warga-emas-maut-dipercayai-ditikam-anak",
     "title": "Warga emas maut dipercayai ditikam anak"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTRxZjJndVl0S0FiU0g5RzZsckVxa01pc3lGbWxUTzVmN29iaVk2Mm85bWxCR2FKVENYUnExbi10Zy1ra3g0OTRPSGkxb3ZIeUs4YnFIeDNrdFdOOVM5Q2lhaEgzREhQcnBFRHVjTnZOQzg5VUVOMkIxMTF4WkY1V2RGME1keGFiNkpFbWx1V01LX3lCNGJXMlBuSEhkNkd4Ynp1NEEzeERsUFBFcUVvR0s2VQ?oc=5",
+    "title": "Elderly man believed stabbed to death by son in Ipoh"
+   },
+   {
+    "outlet": "The Sun Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVc5RUlKVkRmUUpDX1hNZnZkc19Ia25FMDhlQkFaVFd1TzJVcU84S0UwcEowbTlRQjhURlJJM3RlaWdieHBvc05STGU3ZktQRkVNaG1ub0NwZHlTbV9YYTJRYTJ5dkw2ZGlpcVl1VUgxWUpLQTZaajBKT09ZVDN6WU5xUnFhTThVUXVkUDJkeG92ckZzVGQ5REpTOEhqMjJ3Z2FaakFscThBeEsz?oc=5",
+    "title": "Elderly retired soldier believed stabbed to death by son in Ipoh"
+   },
+   {
+    "outlet": "The Vibes",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelNPXzBHSTlHeWcxaGRfRFpoMlJfc1ZneDlRWXRnRnR3RXg4cGg2TTJLc0JMNi1LYTIwbjlIbFE2c21STGJibjR5a0dzNUJpelRXTTJtcEd5UmphZ01qRkg2M0p5MmJicVI4SENjcjFsWDlzdHpHYXM1QXZwYUc3Ml94REFPdTQ2NzQ4dDdZVUQtVlk1ak8xVHd2LW1UMHpkM2hVLXdCWG1PX2piR1d0cUlNMHRXZDlk?oc=5",
+    "title": "Elderly man found stabbed to death at Ipoh home, son suspected"
+   },
+   {
+    "outlet": "The Star",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkhxR181U1FOT1kyUVdWMHBKYTduTHlhQUI5TlhGcTBlUXhMeTktMFE1VnEzbTcyUnp5UFU5Z3A1ejZkU3V1YmpwdEVOSW1IaFZNemllQWtrRzhNQlB6QWpERlZBRVFBblR6VUtVS3k4NWNUSkFBV2wxRDZfbkJFc1lEdXRYaUF2dWMzdHd1cER6bGZRQTVQVWZtZw?oc=5",
+    "title": "Elderly man stabbed to death in Ipoh, son held"
    }
   ]
  },
@@ -9177,6 +9197,11 @@
     "outlet": "Facebook",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWVhtM2NWOHpYRlFudVpjQ19yVEZYbDAtQmE2WDFhaTQ3TVpCbW0zSmstT1ZyMDVYV0V4cF90TzFKdjlUWFVvS2JRcFpReFlZYlZEMlczMHl0SF8wUl9yUnRxRHR5UnEzWTA3Nkl0dDFCUUcyTExGWnRGejFKMjlnR0k1amFMZ001SDFMU004X3lmNHFtTDU3NFlfRUV0SGp3aElCUzVhTGhXZllPcFhLWFBwVlgxbUtjanRZNDdnR2NxOVlsS09XUGJZcTNLWDZZM1ZESTlxbWdDcExDX2c?oc=5",
     "title": "4 Warga Pakistan Mengaku Bersalah Rompak ASP Polis Di Stesen Minyak #MGFlash Empat warga Pakistan mengaku bersalah di Mahkamah Sesyen Butterworth, hari ini atas pertuduhan merompak dan mencederakan seorang pegawai kanan polis berpangkat Asisten Superintendan di sebuah stesen minyak di Permatang Pauh, bulan lalu."
+   },
+   {
+    "outlet": "NST Online",
+    "link": "https://www.nst.com.my/amp/news/regional/2026/11/1588958/four-pakistanis-plead-guilty-robbery-assault-penang-policeman-petrol",
+    "title": "Four Pakistanis plead guilty to robbery, assault of Penang policeman at petrol station"
    }
   ]
  },
@@ -9297,7 +9322,14 @@
   "area": "Petaling Jaya, Petaling",
   "lat": 3.0989,
   "lng": 101.6454,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/11/jangan-nafikan-peluang-kedua-bekas-penagih-dadah/?utm_source=rss&utm_medium=rss&utm_campaign=jangan-nafikan-peluang-kedua-bekas-penagih-dadah",
+    "title": "Jangan nafikan peluang kedua bekas penagih dadah"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -9352,6 +9384,11 @@
     "outlet": "Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/11/30/ajal-pesara-tentera-ditikam-anak-sendiri/",
     "title": "Ajal pesara tentera ditikam anak sendiri"
+   },
+   {
+    "outlet": "Astro Awani",
+    "link": "https://www.astroawani.com/berita-malaysia/pesara-tentera-maut-ditikam-pisau-masih-tertusuk-di-dada",
+    "title": "Pesara tentera maut ditikam, pisau masih tertusuk di dada"
    }
   ]
  },
@@ -9382,5 +9419,26 @@
   "lat": 1.1009,
   "lng": 110.7104,
   "precision": "town"
+ },
+ {
+  "type": "robbery",
+  "title": "Samun kedai emas: Barang kemas dianggar RM14.1 juta lesap",
+  "link": "https://www.sinarharian.com.my/article/806819/berita/semasa/samun-kedai-emas-barang-kemas-dianggar-rm14-1-juta-lesap",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T10:40:00.000Z",
+  "place": "Seremban",
+  "area": "Seremban, Negeri Sembilan",
+  "lat": 2.7231,
+  "lng": 101.9401,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeW5UeGZ6cGhzYlhDMFQzakhUUGJHMHR6RmlLc3Q4YkRyRXZINEhwdjlPbDJuNk1wc0h6aDlwUzljQkY2YjFZcWRZVnA2WWZaWUVnSy1GUFRETDNfeXlwcjZPczZDamlEZEVzTzFTWkZEanFvMHBhNjZuX3FWenI5c29DcVZoZ3ZsNFlhbE5tdnh0elF4bTZSM2RWcm5NUQ?oc=5",
+    "title": "Penjenayah bertopeng, bawa kapak samun kedai emas di Seremban"
+   }
+  ]
  }
 ]
