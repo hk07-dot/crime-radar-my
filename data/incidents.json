@@ -9129,5 +9129,40 @@
   "lat": 3.1517,
   "lng": 101.6942,
   "precision": "town"
+ },
+ {
+  "type": "robbery",
+  "title": "Dua pasangan suami isteri dituduh samun, cederakan pegawai kanan polis",
+  "link": "https://www.sinarharian.com.my/article/806689/berita/semasa/dua-pasangan-suami-isteri-dituduh-samun-cederakan-pegawai-kanan-polis",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T03:41:00.000Z",
+  "place": "Permatang Pauh",
+  "area": "Permatang Pauh, Seberang Perai Tengah",
+  "lat": 5.4125,
+  "lng": 100.4125,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "NST Online",
+    "link": "https://www.nst.com.my/news/regional/2026/11/1588958/four-pakistanis-plead-guilty-robbery-assault-penang-policeman-petrol?source=widget",
+    "title": "Four Pakistanis plead guilty to robbery, assault of Penang policeman at petrol station"
+   }
+  ]
+ },
+ {
+  "type": "vandalism",
+  "title": "Tiga lelaki disyaki khianat simbah cat ditahan",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442554/tiga-lelaki-disyaki-khianat-simbah-cat-ditahan",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T02:38:31.000Z",
+  "place": "Jitra",
+  "area": "Jitra, Kubang Pasu",
+  "lat": 6.2668,
+  "lng": 100.4197,
+  "precision": "town"
  }
 ]
