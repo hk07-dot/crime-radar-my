@@ -9148,6 +9148,11 @@
     "outlet": "NST Online",
     "link": "https://www.nst.com.my/news/regional/2026/11/1588958/four-pakistanis-plead-guilty-robbery-assault-penang-policeman-petrol?source=widget",
     "title": "Four Pakistanis plead guilty to robbery, assault of Penang policeman at petrol station"
+   },
+   {
+    "outlet": "NST Online",
+    "link": "https://www.nst.com.my/news/regional/2026/11/1588958/four-pakistanis-plead-guilty-robbery-assault-penang-policeman-petrol",
+    "title": "Four Pakistanis plead guilty to robbery, assault of Penang policeman at petrol station"
    }
   ]
  },
@@ -9164,5 +9169,75 @@
   "lat": 6.2668,
   "lng": 100.4197,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Dadah RM1.25 juta dalam Honda Civic ditinggalkan di jeti",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442626/dadah-rm125-juta-dalam-honda-civic-ditinggalkan-di-jeti",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T05:18:32.000Z",
+  "place": "Alor Setar",
+  "area": "Alor Setar, Kota Setar",
+  "lat": 6.1232,
+  "lng": 100.3684,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Alasan nak tumpang tandas, isteri orang dicekup bersama duda",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442624/alasan-nak-tumpang-tandas-isteri-orang-dicekup-bersama-duda",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T05:16:33.000Z",
+  "place": "Batu Pahat",
+  "area": "Batu Pahat, Johor",
+  "lat": 1.9333,
+  "lng": 103,
+  "precision": "town"
+ },
+ {
+  "type": "vandalism",
+  "title": "Sarawak polls: Police investigate alleged impersonation of EC officer, party flag vandalism",
+  "link": "https://www.malaymail.com/news/malaysia/2026/11/30/sarawak-polls-police-investigate-alleged-impersonation-of-ec-officer-party-flag-vandalism/245333",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T05:03:00.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Polis rampas dadah RM2.02 juta, enam individu diberkas",
+  "link": "https://www.sinarharian.com.my/article/806705/berita/semasa/polis-rampas-dadah-rm2-02-juta-enam-individu-diberkas",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T04:45:00.000Z",
+  "place": "Cheras",
+  "area": "Cheras, Kuala Lumpur",
+  "lat": 3.0992,
+  "lng": 101.7374,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Kontraktor, peraih ikan didakwa pukul warga emas",
+  "link": "https://www.sinarharian.com.my/article/806699/berita/semasa/kontraktor-peraih-ikan-didakwa-pukul-warga-emas",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T04:29:00.000Z",
+  "place": "Jalan Pasir Panjang",
+  "area": "Jalan Pasir Panjang, Petra Jaya",
+  "lat": 1.6934,
+  "lng": 110.3123,
+  "precision": "area"
  }
 ]
