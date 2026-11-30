@@ -8805,7 +8805,14 @@
   "area": "Majlis Bandaraya Ipoh, Kinta",
   "lat": 4.5987,
   "lng": 101.09,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/utama/2026/11/1442743/warga-emas-maut-dipercayai-ditikam-anak",
+    "title": "Warga emas maut dipercayai ditikam anak"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -8988,7 +8995,19 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442750/6-serbuan-rampas-rm202-juta-dadah-untuk-pusat-hiburan",
+    "title": "6 serbuan rampas RM2.02 juta dadah untuk pusat hiburan"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/806747/berita/semasa/sindiket-dadah-jangan-heret-seluruh-tudm-kerana-perbuatan-segelintir-individu",
+    "title": "Sindiket dadah: Jangan heret seluruh TUDM kerana perbuatan segelintir individu"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -9229,7 +9248,14 @@
   "area": "Cheras, Kuala Lumpur",
   "lat": 3.0992,
   "lng": 101.7374,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/11/30/six-arrested-as-kl-police-dismantle-party-drug-ring-in-cheras-brickfields-and-teluk-panglima-garang/245363",
+    "title": "Six arrested as KL police dismantle party drug ring in Cheras, Brickfields and Teluk Panglima Garang"
+   }
+  ]
  },
  {
   "type": "assault",
@@ -9286,5 +9312,75 @@
   "lat": 5.3084,
   "lng": 100.4445,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Kes gaduh di Pasar Pudu: Aktivis, seorang lelaki direman empat hari",
+  "link": "https://www.sinarharian.com.my/article/806755/berita/semasa/kes-gaduh-di-pasar-pudu-aktivis-seorang-lelaki-direman-empat-hari",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T08:50:00.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442730/aktivis-dan-lelaki-direman-empat-hari-bergaduh-ketika-siaran-langsung-fb-di",
+    "title": "Aktivis dan lelaki direman empat hari, bergaduh ketika siaran langsung FB di Pasar Pudu"
+   }
+  ]
+ },
+ {
+  "type": "assault",
+  "title": "Warga emas maut dipercayai ditikam anak sendiri",
+  "link": "https://www.utusan.com.my/nasional/2026/11/warga-emas-maut-dipercayai-ditikam-anak-sendiri/?utm_source=rss&utm_medium=rss&utm_campaign=warga-emas-maut-dipercayai-ditikam-anak-sendiri",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T08:48:49.000Z",
+  "place": "Taman Klebang Jaya, Ipoh",
+  "area": "Taman Klebang Jaya, Klebang",
+  "lat": 4.6767,
+  "lng": 101.1179,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/11/30/ajal-pesara-tentera-ditikam-anak-sendiri/",
+    "title": "Ajal pesara tentera ditikam anak sendiri"
+   }
+  ]
+ },
+ {
+  "type": "assault",
+  "title": "Penang cops classify assemblyman’s alleged assault on wife as NFA after both withdraw reports",
+  "link": "https://www.malaymail.com/news/malaysia/2026/11/30/penang-cops-classify-assemblymans-alleged-assault-on-wife-as-nfa-after-both-withdraw-reports/245367",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T08:17:00.000Z",
+  "place": "George Town",
+  "area": "George Town, Pulau Pinang",
+  "lat": 5.4142,
+  "lng": 100.3287,
+  "precision": "town"
+ },
+ {
+  "type": "scam",
+  "title": "Penjawat awam Serian rugi RM600 diperdaya penjual kayu hoki menerusi TikTok",
+  "link": "https://utusansarawak.com.my/penjawat-awam-serian-rugi-rm600-diperdaya-penjual-kayu-hoki-menerusi-tiktok/?utm_source=rss&utm_medium=rss&utm_campaign=penjawat-awam-serian-rugi-rm600-diperdaya-penjual-kayu-hoki-menerusi-tiktok",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T07:42:02.000Z",
+  "place": "Serian",
+  "area": "Serian, Bahagian Serian",
+  "lat": 1.1009,
+  "lng": 110.7104,
+  "precision": "town"
  }
 ]

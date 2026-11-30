@@ -3437,5 +3437,31 @@
   "lng": 100.4445,
   "label": "Bukit Minyak, Seberang Perai Tengah",
   "kind": "suburb"
- }
+ },
+ "area4:pasar pudu, kuala lumpur": null,
+ "area4:taman klebang jaya, chemor, ipoh": null,
+ "area4:taman klebang jaya, chemor": null,
+ "area4:taman klebang jaya, ipoh": {
+  "lat": 4.6767,
+  "lng": 101.1179,
+  "label": "Taman Klebang Jaya, Klebang",
+  "kind": "neighbourhood"
+ },
+ "area4:jalan klebang jaya, taman klebang, ipoh": null,
+ "area4:jalan klebang jaya, taman klebang": {
+  "lat": 2.2182,
+  "lng": 102.2124,
+  "label": "Jalan Klebang Jaya 1, Taman Klebang Jaya",
+  "kind": "residential"
+ },
+ "area4:jalan klebang jaya, ipoh": null,
+ "area4:jalan klebang jaya": {
+  "lat": 2.2151,
+  "lng": 102.2134,
+  "label": "Jalan Klebang Jaya 1, Taman Klebang Jaya",
+  "kind": "residential"
+ },
+ "area4:kluang, batu pahat": null,
+ "area4:cheras, brickfields, kuala lumpur": null,
+ "area4:pasaraya mayang mall": null
 }
