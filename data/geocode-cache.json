@@ -3430,5 +3430,12 @@
  "area4:taman sri utama, jitra": null,
  "area4:taman sri utama": null,
  "area4:kedai emas permata al": null,
- "area4:cheras, brickfields": null
+ "area4:cheras, brickfields": null,
+ "area4:pasar pudu": null,
+ "area4:bukit minyak": {
+  "lat": 5.3084,
+  "lng": 100.4445,
+  "label": "Bukit Minyak, Seberang Perai Tengah",
+  "kind": "suburb"
+ }
 }
