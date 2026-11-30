@@ -9363,6 +9363,16 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442730/aktivis-dan-lelaki-direman-empat-hari-bergaduh-ketika-siaran-langsung-fb-di",
     "title": "Aktivis dan lelaki direman empat hari, bergaduh ketika siaran langsung FB di Pasar Pudu"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/11/30/aktivis-antara-dua-individu-ditahan-kes-gaduh-pasar-pudu/?utm_source=rss&utm_medium=rss&utm_campaign=aktivis-antara-dua-individu-ditahan-kes-gaduh-pasar-pudu",
+    "title": "Aktivis antara dua individu ditahan kes gaduh Pasar Pudu"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/11/30/police-arrest-activist-another-man-over-viral-pasar-pudu-brawl-both-remanded-four-days/245404",
+    "title": "Police arrest activist, another man over viral Pasar Pudu brawl; both remanded four days"
    }
   ]
  },
@@ -9438,7 +9448,55 @@
     "outlet": "Kosmo Online",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeW5UeGZ6cGhzYlhDMFQzakhUUGJHMHR6RmlLc3Q4YkRyRXZINEhwdjlPbDJuNk1wc0h6aDlwUzljQkY2YjFZcWRZVnA2WWZaWUVnSy1GUFRETDNfeXlwcjZPczZDamlEZEVzTzFTWkZEanFvMHBhNjZuX3FWenI5c29DcVZoZ3ZsNFlhbE5tdnh0elF4bTZSM2RWcm5NUQ?oc=5",
     "title": "Penjenayah bertopeng, bawa kapak samun kedai emas di Seremban"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/jenayah/2026/11/kedai-emas-rugi-rm14-1-juta-dirompak-lima-lelaki-bersenjata/?utm_source=rss&utm_medium=rss&utm_campaign=kedai-emas-rugi-rm14-1-juta-dirompak-lima-lelaki-bersenjata",
+    "title": "Kedai emas rugi RM14.1 juta dirompak lima lelaki bersenjata"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/11/30/kemaskini-lima-lelaki-berkapak-larikan-rm14-1-juta-barang-kemas/?utm_source=rss&utm_medium=rss&utm_campaign=kemaskini-lima-lelaki-berkapak-larikan-rm14-1-juta-barang-kemas",
+    "title": "[KEMASKINI] Lima lelaki berkapak larikan RM14.1 juta barang kemas"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/11/1442803/kedai-emas-rugi-rm141-juta-dirompak-dalam-tempoh-dua-minit",
+    "title": "Kedai emas rugi RM14.1 juta, dirompak dalam tempoh dua minit"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/11/30/brazen-daylight-robbery-five-armed-men-flee-seremban-jewellery-shop-with-rm141m-haul/245403",
+    "title": "Brazen daylight robbery: Five armed men flee Seremban jewellery shop with RM14.1m haul"
    }
   ]
+ },
+ {
+  "type": "police_case",
+  "title": "Two men arrested over alleged rioting incident at Jalan Lebuh Wayang in Kuching",
+  "link": "https://dayakdaily.com/two-men-arrested-over-alleged-rioting-incident-at-jalan-lebuh-wayang-in-kuching/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T11:52:52.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Empat ditahan dalam kes curi diesel, dadah",
+  "link": "https://newswav.com/article/empat-ditahan-dalam-kes-curi-diesel-dadah-A2611_wC5tBU",
+  "outlet": "Newswav",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T08:41:48.000Z",
+  "place": "Beaufort",
+  "area": "Beaufort, Bahagian Pedalaman",
+  "lat": 5.2911,
+  "lng": 115.6725,
+  "precision": "town"
  }
 ]
