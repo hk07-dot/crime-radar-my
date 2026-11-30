@@ -3329,20 +3329,6 @@
   "precision": "area"
  },
  {
-  "type": "vandalism",
-  "title": "Lelaki direman lanjut bantu siasatan kes khianat",
-  "link": "https://www.utusanborneo.com.my/2026/09/28/lelaki-direman-lanjut-bantu-siasatan-kes-khianat",
-  "outlet": "Utusan Borneo",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-28T07:00:00.000Z",
-  "place": "Sri Aman",
-  "area": "Sri Aman, Bahagian Sri Aman",
-  "lat": 1.2088,
-  "lng": 111.408,
-  "precision": "area"
- },
- {
   "type": "murder",
   "title": "Nine-year-old boy killed in suspected crocodile attack in Kudat",
   "link": "https://www.malaymail.com/news/malaysia/2026/11/11/nine-year-old-boy-killed-in-suspected-crocodile-attack-in-kudat/242892",
@@ -5877,20 +5863,6 @@
   "precision": "area"
  },
  {
-  "type": "police_case",
-  "title": "Suri rumah maut: Suami masih direman, anak mangsa dihantar ke Hospital Bahagia",
-  "link": "https://www.sinarharian.com.my/article/798247/berita/semasa/suri-rumah-maut-suami-masih-direman-anak-mangsa-dihantar-ke-hospital-bahagia",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-28T07:00:00.000Z",
-  "place": "Kuala Kangsar",
-  "area": "Kuala Kangsar, Perak",
-  "lat": 4.7721,
-  "lng": 100.9409,
-  "precision": "town"
- },
- {
   "type": "robbery",
   "title": "Polis tumpas empat kumpulan terlibat samun, curi kabel ECRL, TM",
   "link": "https://www.sinarharian.com.my/article/801109/berita/semasa/polis-tumpas-empat-kumpulan-terlibat-samun-curi-kabel-ecrl-tm",
@@ -7382,20 +7354,6 @@
     "title": "Engineer remanded after Tesla allegedly runs red light, killing woman in Kulim"
    }
   ]
- },
- {
-  "type": "assault",
-  "title": "Perselisihan faham punca wanita dipukul dalam tren LRT",
-  "link": "https://www.sinarharian.com.my/article/798179/berita/semasa/perselisihan-faham-punca-wanita-dipukul-dalam-tren-lrt",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-28T07:00:00.000Z",
-  "place": "Wangsa Maju, Kuala Lumpur",
-  "area": "Wangsa Maju, Kuala Lumpur",
-  "lat": 3.2024,
-  "lng": 101.7395,
-  "precision": "area"
  },
  {
   "type": "break_in",
