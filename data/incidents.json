@@ -9817,5 +9817,19 @@
   "lat": 1.5598,
   "lng": 110.3454,
   "precision": "area"
+ },
+ {
+  "type": "robbery",
+  "title": "Rompakan di Genting Highlands: Perompak ambil masa hanya dua minit larikan barang kemas hampir RM1.7 juta",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTBCN2V4YkVkMlMyTUxMaVBhNHIteVl6U2Y2QTRrWUNoSVNXNTNCRmM5YWxDdDk5YXJ6azhNSUwzemQ0TTBMTmhvQ2ZNNjhLajBYTG92ejR5cUZadzU3TmdXZzh0NGRadFE0NlNIU2ZiWlZpRk5LQm1ETlIxQ3h4TmtRTGVYVFNzLUNQejZFR3dZOEE1VGtDMEFOSjFiTS1yWEVoRzZhQmxHWDM1RjZsY1lvYy1tU2VGWlMxSGQwYlIza3JITFHSAcsBQVVfeXFMTlZsU0ZpTzVvemY4aXgxNi1NNGEtbEJjc1dYQnZHV1ZmTmZNQVRVSFVzYkFCZWxSS1RsaGdzdnBrNC04YUxsWUhLNG5aa2JNMzhESGo0TE41X2FBMS1TUlB5eDgtRGVJejB4Y1d5ZVdWOEFCVmh0RlpnVjNDZ3Z4SnpQMnpCRmVGTDVRcjl2VUFIUmZQLURGc1Z1WXVZS3RpbGNNc1MyTGRtZEZacW8zRmxmLWVHY3NXSE5UUy1YVWVaWFVQWXQtazhzQk0?oc=5",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-29T12:35:00.000Z",
+  "place": "Genting Highlands",
+  "area": "Genting Highlands, Bentong",
+  "lat": 3.4237,
+  "lng": 101.7934,
+  "precision": "area"
  }
 ]
