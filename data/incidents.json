@@ -9352,5 +9352,47 @@
   "lat": 2.8021,
   "lng": 101.7982,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Suspek kes tikam bapa hingga mati direman tujuh hari",
+  "link": "https://www.utusan.com.my/nasional/2026/12/suspek-kes-tikam-bapa-hingga-mati-direman-tujuh-hari/?utm_source=rss&utm_medium=rss&utm_campaign=suspek-kes-tikam-bapa-hingga-mati-direman-tujuh-hari",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T04:43:37.000Z",
+  "place": "Taman Klebang Jaya, Ipoh",
+  "area": "Taman Klebang Jaya, Klebang",
+  "lat": 4.6767,
+  "lng": 101.1179,
+  "precision": "area"
+ },
+ {
+  "type": "shooting",
+  "title": "Gobind presses AG, warns silence isn't golden as public trust erodes",
+  "link": "https://www.malaysiakini.com/news/890219-gobind-presses-ag-warns-silence-isnt-golden-as-public-trust-erodes",
+  "outlet": "Malaysiakini",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T03:53:17.000Z",
+  "place": "Durian Tunggal, Malacca",
+  "area": "Durian Tunggal, Alor Gajah",
+  "lat": 2.3118,
+  "lng": 102.2821,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Gua Musang crash involving motorcycle, Proton S70 and Perodua Axia kills rider, injures six",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/01/gua-musang-crash-involving-motorcycle-proton-s70-and-perodua-axia-kills-rider-injures-six/245474",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T02:59:00.000Z",
+  "place": "Gua Musang",
+  "area": "ڬوا موسڠ / Gua Musang, Kelantan",
+  "lat": 5.0198,
+  "lng": 102.0383,
+  "precision": "town"
  }
 ]
