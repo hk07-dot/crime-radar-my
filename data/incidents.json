@@ -9598,6 +9598,11 @@
     "outlet": "Sinar Harian",
     "link": "https://www.sinarharian.com.my/ampArticle/806919",
     "title": "Dituduh curi komponen jentera, lelaki maut dicekik abang kandung"
+   },
+   {
+    "outlet": "Sinar Harian",
+    "link": "https://www.sinarharian.com.my/article/806919/berita/semasa/dituduh-curi-komponen-jentera-lelaki-maut-dicekik-abang-kandung",
+    "title": "Dituduh curi komponen jentera, lelaki maut dicekik abang kandung"
    }
   ]
  },
@@ -9743,6 +9748,11 @@
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/01/mangsa-bunuh-mereput-dalam-rumah-kebun/?utm_source=rss&utm_medium=rss&utm_campaign=mangsa-bunuh-mereput-dalam-rumah-kebun",
     "title": "Mangsa bunuh mereput dalam rumah kebun"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/mangsa-bunuh-mereput-dalam-rumah-kebun-A2612_CsB65v",
+    "title": "Mangsa bunuh mereput dalam rumah kebun"
    }
   ]
  },
@@ -9779,7 +9789,26 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/806968/berita/semasa/dua-warga-asing-ditahan-bantu-siasatan-kes-bunuh-di-genting-highlands",
     "title": "Dua warga asing ditahan bantu siasatan kes bunuh di Genting Highlands"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/01/dua-ditahan-kes-mayat-dalam-hotel-genting-highlands/?utm_source=rss&utm_medium=rss&utm_campaign=dua-ditahan-kes-mayat-dalam-hotel-genting-highlands",
+    "title": "Dua ditahan kes mayat dalam hotel Genting Highlands"
    }
   ]
+ },
+ {
+  "type": "drugs",
+  "title": "Miri prison officer, Kuching freight forwarding company staff held in drug-smuggling case using RMAF assets",
+  "link": "https://dayakdaily.com/miri-prison-officer-kuching-freight-forwarding-company-staff-held-in-drug-smuggling-case-using-rmaf-assets/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T16:17:29.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "area"
  }
 ]
