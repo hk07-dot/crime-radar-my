@@ -9324,5 +9324,33 @@
   "lat": 5.2911,
   "lng": 115.6725,
   "precision": "town"
+ },
+ {
+  "type": "extortion",
+  "title": "BAM ugut boikot Piala Thomas, Uber 2028",
+  "link": "https://www.utusan.com.my/sukan/2026/12/bam-ugut-boikot-piala-thomas-uber-2028/?utm_source=rss&utm_medium=rss&utm_campaign=bam-ugut-boikot-piala-thomas-uber-2028",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T01:19:55.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Pemandu Myvi 'mencilok' hingga bergesel motosikal ditahan polis",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1442935/pemandu-myvi-mencilok-hingga-bergesel-motosikal-ditahan-polis",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T01:11:30.000Z",
+  "place": "Nilai",
+  "area": "Nilai, Seremban",
+  "lat": 2.8021,
+  "lng": 101.7982,
+  "precision": "town"
  }
 ]
