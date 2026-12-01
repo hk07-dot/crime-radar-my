@@ -3557,5 +3557,25 @@
   "label": "Kampung Kwongsai, Segamat",
   "kind": "hamlet"
  },
- "area4:samun kedai emas": null
+ "area4:samun kedai emas": null,
+ "area4:jalan kepayan": {
+  "lat": 5.9421,
+  "lng": 116.0564,
+  "label": "Jalan Kepayan, Taman Winley",
+  "kind": "residential"
+ },
+ "area4:genting highlands, kuantan": null,
+ "area4:genting highlands, bentong": {
+  "lat": 3.4237,
+  "lng": 101.7934,
+  "label": "Genting Highlands, Bentong",
+  "kind": "town"
+ },
+ "area4:kampung kwongsai, tenang, segamat": null,
+ "area4:kampung kwongsai, segamat": {
+  "lat": 2.4783,
+  "lng": 102.9228,
+  "label": "Kampung Kwongsai, Segamat",
+  "kind": "hamlet"
+ }
 }

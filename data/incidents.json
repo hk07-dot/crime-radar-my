@@ -9523,6 +9523,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/806958/berita/semasa/sindiket-dadah-disyaki-eksploitasi-penerbangan-rutin-pesawat-tudm",
     "title": "Sindiket dadah disyaki eksploitasi penerbangan rutin pesawat TUDM"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443240/sindiket-kartel-dadah-dipercayai-pegang-orang-tertentu-dalam-sistem-tudm",
+    "title": "Sindiket, kartel dadah dipercayai 'pegang' orang tertentu dalam sistem TUDM - PTU"
    }
   ]
  },
@@ -9683,7 +9688,14 @@
   "area": "Jalan Kepayan, Taman Winley",
   "lat": 5.9421,
   "lng": 116.0564,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "TV Sabah News",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSmt4LU55ZjVEQVpoMzdwRnBZQ0hOQXhmcFRPTjQyX0g4T0ZYVVVaY0x6b3N1YjBEa3RfeTRyblZFQ2xjZ3oyUTdodURXSWx6Mk9MX0tNZlpIQ1o1V1JpcWJJR2lNTWd0eHhObHZKdXlmUjQ1RDBxTGR0a1ZIdXByNzhjZmtTS3FpMzAyUGpTeS1nZ2pmdlQw?oc=5",
+    "title": "Lelaki ditahan disyaki curi kabel Telekom Malaysia di Jalan Kepayan"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -9725,6 +9737,49 @@
   "area": "Kampung Kwongsai, Segamat",
   "lat": 2.4783,
   "lng": 102.9228,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/01/mangsa-bunuh-mereput-dalam-rumah-kebun/?utm_source=rss&utm_medium=rss&utm_campaign=mangsa-bunuh-mereput-dalam-rumah-kebun",
+    "title": "Mangsa bunuh mereput dalam rumah kebun"
+   }
+  ]
+ },
+ {
+  "type": "murder",
+  "title": "Warga emas dipercayai dibunuh di bilik hotel, dua lelaki ditahan",
+  "link": "https://newswav.com/article/warga-emas-dipercayai-dibunuh-di-bilik-hotel-dua-lelaki-ditahan-A2612_VbTsfu",
+  "outlet": "Newswav",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T14:30:01.000Z",
+  "place": "Genting Highlands",
+  "area": "Genting Highlands, Bentong",
+  "lat": 3.4237,
+  "lng": 101.7934,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Saluran 122",
+    "link": "https://www.tvsarawak.my/2026/12/01/warga-emas-ditemukan-maut-di-bilik-hotel-dipercayai-dibunuh/",
+    "title": "Warga emas ditemukan maut di bilik hotel dipercayai dibunuh"
+   },
+   {
+    "outlet": "https://utusanmelayuplus.com/",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTU0SUFOckJ6WVNvT05qbDR0N0dWZEFBUl84U0steVk3UlpDaWp6dE5wbjREY3pwbUVoUkdXYTlYRWY4UDRGbmtWa0NBSWxBbnMtVm9yRFVnQm4tU2N6aWNVVG9mdVlTa3JFVjBCMVZCNE43a1JOTzE4dld4UnhkUjY3WTdhdEJXOXJNNnlvM24xeXp1UkZ5MW82dzlwYlpNOVl5cHByNjJmYUJQQWttX1BPY2o?oc=5",
+    "title": "Mayat lelaki dipercayai dibunuh ditemukan di sebuah bilik hotel di Genting Highlands"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443244/dua-warga-asing-ditahan-kes-pembunuhan-di-genting-highlands",
+    "title": "Dua warga asing ditahan kes pembunuhan di Genting Highlands"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/806968/berita/semasa/dua-warga-asing-ditahan-bantu-siasatan-kes-bunuh-di-genting-highlands",
+    "title": "Dua warga asing ditahan bantu siasatan kes bunuh di Genting Highlands"
+   }
+  ]
  }
 ]
