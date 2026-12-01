@@ -3498,5 +3498,30 @@
   "kind": "district"
  },
  "area4:jalan yam tuan, seremban, jempol": null,
- "area4:jalan yam tuan, jempol": null
+ "area4:jalan yam tuan, jempol": null,
+ "area4:miri, kuala lumpur": {
+  "lat": 3.2205,
+  "lng": 101.6655,
+  "label": "Jalan Miri, Taman Beringin",
+  "kind": "residential"
+ },
+ "area4:segamat": {
+  "lat": 2.4922,
+  "lng": 102.8449,
+  "label": "Segamat, Johor",
+  "kind": "district"
+ },
+ "area4:tenang, segamat": {
+  "lat": 2.4727,
+  "lng": 103.0532,
+  "label": "Pekan Ayer Panas, Segamat",
+  "kind": "village"
+ },
+ "area4:miri sarawak": {
+  "lat": 4.394,
+  "lng": 113.988,
+  "label": "Miri, Bahagian Miri",
+  "kind": "city"
+ },
+ "area4:pantai balok": null
 }

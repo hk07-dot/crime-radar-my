@@ -9449,7 +9449,14 @@
   "area": "Kota Kinabalu, Bahagian Pantai Barat",
   "lat": 5.978,
   "lng": 116.0729,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Saluran 122",
+    "link": "https://www.tvsarawak.my/2026/12/01/polis-buru-tiga-lagi-suspek-kes-curi-kabel-telekomunikasi/",
+    "title": "Polis buru tiga lagi suspek kes curi kabel telekomunikasi"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -9463,7 +9470,14 @@
   "area": "Pendang, Kedah",
   "lat": 5.9721,
   "lng": 100.5502,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/01/saya-ingatkan-bertengkar-biasa-tak-sangka-sampai-hilang-nyawa/?utm_source=rss&utm_medium=rss&utm_campaign=saya-ingatkan-bertengkar-biasa-tak-sangka-sampai-hilang-nyawa",
+    "title": "Bunuh adik: Suspek kejar bapa saudara dengan kayu"
+   }
+  ]
  },
  {
   "type": "robbery",
@@ -9477,6 +9491,90 @@
   "area": "Jempol, Negeri Sembilan",
   "lat": 2.8503,
   "lng": 102.5082,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Portal Berita RTM",
+    "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/samun-kedai-emas-lebih-rm14-juta-13-saksi-dirakam-keterangan/",
+    "title": "Samun kedai emas lebih RM14 juta, 13 saksi dirakam keterangan"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Dadah TUDM: Ini SOP pergerakan penumpang, bagasi dan kargo",
+  "link": "https://www.kosmo.com.my/2026/12/01/dadah-tudm-ini-sop-pergerakan-penumpang-bagasi-dan-kargo/?utm_source=rss&utm_medium=rss&utm_campaign=dadah-tudm-ini-sop-pergerakan-penumpang-bagasi-dan-kargo",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T09:56:06.000Z",
+  "place": "Subang Jaya",
+  "area": "Majlis Bandaraya Subang Jaya, Petaling",
+  "lat": 3.0515,
+  "lng": 101.5823,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Seludup dadah guna aset TUDM: Pegawai Penjara Miri 'tokan besar' di Sarawak",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1443163/seludup-dadah-guna-aset-tudm-pegawai-penjara-miri-tokan-besar-di-sarawak",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T09:32:10.000Z",
+  "place": "Miri, Kuala Lumpur",
+  "area": "Jalan Miri, Taman Beringin",
+  "lat": 3.2205,
+  "lng": 101.6655,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Penemuan mayat berulat dalam kebun diklasifikasi kes bunuh",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443153/penemuan-mayat-berulat-dalam-kebun-diklasifikasi-kes-bunuh",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T09:07:04.000Z",
+  "place": "Tenang, Segamat",
+  "area": "Pekan Ayer Panas, Segamat",
+  "lat": 2.4727,
+  "lng": 103.0532,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Seludup dadah guna aset TUDM: Pegawai penjara disyaki jadi koordinator - Polis",
+  "link": "https://www.sinarharian.com.my/article/806937/berita/semasa/seludup-dadah-guna-aset-tudm-pegawai-penjara-disyaki-jadi-koordinator---polis",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T09:06:00.000Z",
+  "place": "Miri Sarawak",
+  "area": "Miri, Bahagian Miri",
+  "lat": 4.394,
+  "lng": 113.988,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Dituduh curi komponen jentera, adik maut dicekik abang kandung",
+  "link": "https://www.sinarharian.com.my/article/806919/berita/semasa/dituduh-curi-komponen-jentera-adik-maut-dicekik-abang-kandung",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T07:26:00.000Z",
+  "place": "Pendang",
+  "area": "Pendang, Kedah",
+  "lat": 5.9721,
+  "lng": 100.5502,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian",
+    "link": "https://www.sinarharian.com.my/ampArticle/806919",
+    "title": "Dituduh curi komponen jentera, lelaki maut dicekik abang kandung"
+   }
+  ]
  }
 ]
