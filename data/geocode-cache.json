@@ -3523,5 +3523,39 @@
   "label": "Miri, Bahagian Miri",
   "kind": "city"
  },
- "area4:pantai balok": null
+ "area4:pantai balok": null,
+ "area4:klang, shah alam": null,
+ "area4:bukit tinggi, klang": {
+  "lat": 3.006,
+  "lng": 101.4369,
+  "label": "Bandar Bukit Tinggi, Bandaraya Klang",
+  "kind": "suburb"
+ },
+ "area4:jalan kepayan, kota kinabalu": {
+  "lat": 5.9421,
+  "lng": 116.0564,
+  "label": "Jalan Kepayan, Taman Winley",
+  "kind": "residential"
+ },
+ "area4:pangkalan udara, subang jaya": null,
+ "area4:pangkalan udara": {
+  "lat": 2.6873,
+  "lng": 101.854,
+  "label": "Persiaran Pangkalan Udara Sendayan, Bandar Sri Sendayan",
+  "kind": "residential"
+ },
+ "area4:tudm subang": {
+  "lat": 3.1193,
+  "lng": 101.5416,
+  "label": "Tentera Udara Diraja Malaysia - Subang, Seksyen U7",
+  "kind": "residential"
+ },
+ "area4:kampung kwongsai, tenang": null,
+ "area4:kampung kwongsai": {
+  "lat": 2.4783,
+  "lng": 102.9228,
+  "label": "Kampung Kwongsai, Segamat",
+  "kind": "hamlet"
+ },
+ "area4:samun kedai emas": null
 }

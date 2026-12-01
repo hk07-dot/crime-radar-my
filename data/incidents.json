@@ -9512,7 +9512,19 @@
   "area": "Majlis Bandaraya Subang Jaya, Petaling",
   "lat": 3.0515,
   "lng": 101.5823,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443223/tudm-jalankan-48000-kali-ujian-air-kencing-175-anggota-terbabit-kes-dadah",
+    "title": "TUDM jalankan 48,000 kali ujian air kencing, 175 anggota terbabit kes dadah dikenakan tindakan - Panglima TUDM"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/806958/berita/semasa/sindiket-dadah-disyaki-eksploitasi-penerbangan-rutin-pesawat-tudm",
+    "title": "Sindiket dadah disyaki eksploitasi penerbangan rutin pesawat TUDM"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -9554,7 +9566,14 @@
   "area": "Miri, Bahagian Miri",
   "lat": 4.394,
   "lng": 113.988,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/01/prison-officer-gm-among-22-nabbed-in-rmaf-drug-smuggling-case",
+    "title": "Prison officer, GM among 22 nabbed in RMAF drug smuggling case"
+   }
+  ]
  },
  {
   "type": "theft",
@@ -9576,5 +9595,136 @@
     "title": "Dituduh curi komponen jentera, lelaki maut dicekik abang kandung"
    }
   ]
+ },
+ {
+  "type": "assault",
+  "title": "Boy, 16, injured in alleged gang assault at Klang restaurant",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/01/boy-16-injured-in-alleged-gang-assault-at-klang-restaurant/245558",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T12:16:00.000Z",
+  "place": "Klang",
+  "area": "Bandaraya Klang, Klang",
+  "lat": 3.0448,
+  "lng": 101.4447,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Polis tahan empat lelaki kes pukul remaja di restoran",
+  "link": "https://www.sinarharian.com.my/article/806961/berita/semasa/polis-tahan-empat-lelaki-kes-pukul-remaja-di-restoran",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T11:56:00.000Z",
+  "place": "Bukit Tinggi, Klang",
+  "area": "Bandar Bukit Tinggi, Bandaraya Klang",
+  "lat": 3.006,
+  "lng": 101.4369,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Pengarah sebuah NGO antara direman beri rasuah kepada pegawai penguat kuasa",
+  "link": "https://www.utusan.com.my/nasional/2026/12/pengarah-sebuah-ngo-antara-direman-beri-rasuah-kepada-pegawai-penguat-kuasa/?utm_source=rss&utm_medium=rss&utm_campaign=pengarah-sebuah-ngo-antara-direman-beri-rasuah-kepada-pegawai-penguat-kuasa",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T11:35:51.000Z",
+  "place": "Putrajaya",
+  "area": "Putrajaya, Malaysia",
+  "lat": 2.9384,
+  "lng": 101.6922,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/806960/berita/semasa/pengarah-ngo-bergelar-datuk-direman-disyaki-rasuah-lindungi-jenayah",
+    "title": "Pengarah NGO bergelar Datuk direman, disyaki rasuah lindungi jenayah"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "TUDM serius tangani dadah, 48 ribu ujian saringan air kencing dijalankan dalam 6 tahun",
+  "link": "https://www.utusan.com.my/nasional/2026/12/tudm-serius-tangani-dadah-48-ribu-ujian-saringan-air-kencing-dijalankan-dalam-6-tahun/?utm_source=rss&utm_medium=rss&utm_campaign=tudm-serius-tangani-dadah-48-ribu-ujian-saringan-air-kencing-dijalankan-dalam-6-tahun",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T11:21:08.000Z",
+  "place": "Subang",
+  "area": "Subang, Shah Alam",
+  "lat": 3.1505,
+  "lng": 101.5312,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/806952/berita/semasa/panglima-tentera-udara-jawab-dakwaan-pegawai-kanan-terlibat-sindiket-dadah",
+    "title": "Panglima Tentera Udara jawab dakwaan pegawai kanan terlibat sindiket dadah"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/sindiket-dadah-tiada-seorang-pun-pegawai-tertinggi-tudm-terlibat-ptu/?utm_source=rss&utm_medium=rss&utm_campaign=sindiket-dadah-tiada-seorang-pun-pegawai-tertinggi-tudm-terlibat-ptu",
+    "title": "Sindiket dadah: Tiada seorang pun pegawai tertinggi TUDM terlibat – PTU"
+   }
+  ]
+ },
+ {
+  "type": "theft",
+  "title": "Lelaki 22 tahun ditahan, tiga suspek curi kabel telekomunikasi melarikan diri",
+  "link": "https://themalaysiapress.com/2026/12/01/lelaki-22-tahun-ditahan-tiga-suspek-curi-kabel-telekomunikasi-melarikan-diri/",
+  "outlet": "THE MALAYSIA PRESS",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T11:12:02.000Z",
+  "place": "Jalan Kepayan, Kota Kinabalu",
+  "area": "Jalan Kepayan, Taman Winley",
+  "lat": 5.9421,
+  "lng": 116.0564,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Seludup dadah guna aset TUDM: 'Tiada seorang pun pegawai kanan saya hilang' – PTU",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443188/seludup-dadah-guna-aset-tudm-tiada-seorang-pun-pegawai-kanan-saya-hilang-%E2%80%93",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T10:37:59.000Z",
+  "place": "Pangkalan Udara",
+  "area": "Persiaran Pangkalan Udara Sendayan, Bandar Sri Sendayan",
+  "lat": 2.6873,
+  "lng": 101.854,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Kes dadah TUDM: Polis cekup pengurus besar pula",
+  "link": "https://www.malaysiakini.com/news/890265-kes-dadah-tudm-polis-cekup-pengurus-besar-pula",
+  "outlet": "Malaysiakini BM",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T10:19:24.000Z",
+  "place": "TUDM Subang",
+  "area": "Tentera Udara Diraja Malaysia - Subang, Seksyen U7",
+  "lat": 3.1193,
+  "lng": 101.5416,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Mayat lelaki ditemui berulat dalam bilik, dipercayai dibunuh",
+  "link": "https://www.sinarharian.com.my/article/806949/berita/semasa/mayat-lelaki-ditemui-berulat-dalam-bilik-dipercayai-dibunuh",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T10:11:00.000Z",
+  "place": "Kampung Kwongsai",
+  "area": "Kampung Kwongsai, Segamat",
+  "lat": 2.4783,
+  "lng": 102.9228,
+  "precision": "area"
  }
 ]
