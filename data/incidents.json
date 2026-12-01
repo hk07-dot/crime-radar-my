@@ -8950,7 +8950,14 @@
   "area": "Tawau, Bahagian Tawau",
   "lat": 4.2435,
   "lng": 117.8853,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "TV Sabah News",
+    "link": "https://tvsabahnews.com/lelaki-ditahan-miliki-syabu-di-tawau/",
+    "title": "Lelaki Ditahan Miliki Syabu Di Tawau - TV Sabah"
+   }
+  ]
  },
  {
   "type": "theft",
