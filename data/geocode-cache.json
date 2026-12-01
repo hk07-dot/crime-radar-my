@@ -3482,5 +3482,21 @@
  "area4:prince william": null,
  "area4:florida": null,
  "area4:nexus, seremban": null,
- "area4:felda seberang tayor": null
+ "area4:felda seberang tayor": null,
+ "area4:pendang": {
+  "lat": 5.9721,
+  "lng": 100.5502,
+  "label": "Pendang, Kedah",
+  "kind": "district"
+ },
+ "area4:kampung paya mengkuang, pendang": null,
+ "area4:kampung paya mengkuang": null,
+ "area4:jempol": {
+  "lat": 2.8503,
+  "lng": 102.5082,
+  "label": "Jempol, Negeri Sembilan",
+  "kind": "district"
+ },
+ "area4:jalan yam tuan, seremban, jempol": null,
+ "area4:jalan yam tuan, jempol": null
 }
