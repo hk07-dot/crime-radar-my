@@ -9280,6 +9280,11 @@
     "outlet": "Sinar Harian",
     "link": "https://www.sinarharian.com.my/article/807063/edisi/perak/hampir-rm6-juta-kerugian-akibat-curi-kabel-telekomunikasi-di-perak",
     "title": "Hampir RM6 juta kerugian akibat curi kabel telekomunikasi di Perak"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443728/toreh-bawah-karung-taktik-licik-curi-dan-bocor-soalan-spm",
+    "title": "Toreh bawah karung, taktik licik curi dan bocor soalan SPM"
    }
   ]
  },
@@ -9985,6 +9990,34 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Pempengaruh ditahan disyaki ugut bunuh peniaga, isu roti tamat tempoh cetus perselisihan faham",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443758/pempengaruh-ditahan-disyaki-ugut-bunuh-peniaga-isu-roti-tamat-tempoh-cetus",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-02T15:03:55.000Z",
+  "place": "Alor Gajah",
+  "area": "Alor Gajah, Melaka",
+  "lat": 2.3835,
+  "lng": 102.2108,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "SPM bocor: Suspek guna kunci bilik kebal, salur soalan SPM kepada anak",
+  "link": "https://www.kosmo.com.my/2026/12/02/spm-bocor-suspek-guna-kunci-bilik-kebal-salur-soalan-spm-kepada-anak/?utm_source=rss&utm_medium=rss&utm_campaign=spm-bocor-suspek-guna-kunci-bilik-kebal-salur-soalan-spm-kepada-anak",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-02T11:46:22.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
   "precision": "town"
  }
 ]
