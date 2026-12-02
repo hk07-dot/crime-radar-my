@@ -3595,5 +3595,17 @@
   "lng": 100.4355,
   "label": "Kampung Kota, Permatang Pasir",
   "kind": "hamlet"
- }
+ },
+ "area4:kampung paya mengkuang, alor setar": null,
+ "area4:pendang, alor setar": null,
+ "area4:kampung paya mengkuang, pendang, alor setar": null,
+ "area4:richmond": {
+  "lat": 3.1732,
+  "lng": 101.6509,
+  "label": "The Richmond Mont Kiara, Mont Kiara",
+  "kind": "residential"
+ },
+ "area4:virginia, richmond": null,
+ "area4:virginia": null,
+ "area4:anwar": null
 }

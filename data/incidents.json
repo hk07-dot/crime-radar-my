@@ -9024,6 +9024,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/11/30/police-arrest-activist-another-man-over-viral-pasar-pudu-brawl-both-remanded-four-days/245404",
     "title": "Police arrest activist, another man over viral Pasar Pudu brawl; both remanded four days"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/02/ngo-director-with-datuk-title-among-two-remanded-over-alleged-bribery-to-protect-criminal-activities-land-dealings/245588",
+    "title": "NGO director with ‘Datuk’ title among two remanded over alleged bribery to protect criminal activities, land dealings"
    }
   ]
  },
@@ -9654,7 +9659,14 @@
   "area": "Kuching, Bahagian Kuching",
   "lat": 1.5598,
   "lng": 110.3454,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Dayak Daily",
+    "link": "https://dayakdaily.com/miri-prison-officers-arrest-caretaker-minister-stresses-zero-tolerance-for-misconduct/",
+    "title": "Miri prison officer’s arrest: Caretaker minister stresses zero tolerance for misconduct"
+   }
+  ]
  },
  {
   "type": "robbery",
@@ -9696,7 +9708,14 @@
   "area": "Taman Overseas Union, Taman OUG",
   "lat": 3.0723,
   "lng": 101.6752,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807011/berita/semasa/budak-8-tahun-dicabul-dalam-tandas-sekolah",
+    "title": "Budak 8 tahun dicabul dalam tandas sekolah"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -9711,5 +9730,33 @@
   "lat": 5.4297,
   "lng": 100.4355,
   "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Lelaki obses watak GTA 6 ditahan kes pecah rumah, curi kereta",
+  "link": "https://www.utusan.com.my/luar-negara/2026/12/lelaki-obses-watak-gta-6-ditahan-kes-pecah-rumah-curi-kereta/",
+  "outlet": "Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-02T02:30:00.000Z",
+  "place": "Richmond",
+  "area": "The Richmond Mont Kiara, Mont Kiara",
+  "lat": 3.1732,
+  "lng": 101.6509,
+  "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Warga emas maut dipercayai ditikam anak",
+  "link": "https://newswav.com/article/warga-emas-maut-dipercayai-ditikam-anak-A2611_BzQ5Mi",
+  "outlet": "Newswav",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-11-30T11:55:22.000Z",
+  "place": "Jalan Klebang Jaya, Taman Klebang",
+  "area": "Jalan Klebang Jaya 1, Taman Klebang Jaya",
+  "lat": 2.2182,
+  "lng": 102.2124,
+  "precision": "area"
  }
 ]
