@@ -3616,5 +3616,28 @@
   "lng": 101.7155,
   "label": "Pudu, Kuala Lumpur",
   "kind": "suburb"
- }
+ },
+ "area4:tanjung rambutan, ipoh": {
+  "lat": 4.6704,
+  "lng": 101.1569,
+  "label": "Tanjung Rambutan, Majlis Bandaraya Ipoh",
+  "kind": "village"
+ },
+ "area4:kampung kelubi, temerloh": null,
+ "area4:kampung kelubi": {
+  "lat": 6.1564,
+  "lng": 102.2816,
+  "label": "Kampung Kelubi, Pengkalan Chepa",
+  "kind": "neighbourhood"
+ },
+ "area4:kampung kelubi, mentakab, temerloh": null,
+ "area4:kampung kelubi, mentakab": null,
+ "area4:bukit kayu hitam, sungai petani": null,
+ "area4:bukit kayu hitam": {
+  "lat": 6.5053,
+  "lng": 100.4208,
+  "label": "Bukit Kayu Hitam, Bukit Kachi",
+  "kind": "town"
+ },
+ "area4:jalan yam tu": null
 }
