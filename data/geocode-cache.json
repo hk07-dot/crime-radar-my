@@ -3609,5 +3609,12 @@
  "area4:virginia": null,
  "area4:anwar": null,
  "area4:pantai balok, kuantan": null,
- "area4:narayanganj": null
+ "area4:narayanganj": null,
+ "area4:kota samarahan, kuching": null,
+ "area4:pudu": {
+  "lat": 3.1339,
+  "lng": 101.7155,
+  "label": "Pudu, Kuala Lumpur",
+  "kind": "suburb"
+ }
 }

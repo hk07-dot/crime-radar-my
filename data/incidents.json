@@ -8979,6 +8979,11 @@
     "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
     "link": "https://www.utusan.com.my/nasional/2026/11/jangan-nafikan-peluang-kedua-bekas-penagih-dadah/?utm_source=rss&utm_medium=rss&utm_campaign=jangan-nafikan-peluang-kedua-bekas-penagih-dadah",
     "title": "Jangan nafikan peluang kedua bekas penagih dadah"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/mengapa-dedah-kes-dadah-tudm-ketika-berada-di-luar-negara/?utm_source=rss&utm_medium=rss&utm_campaign=mengapa-dedah-kes-dadah-tudm-ketika-berada-di-luar-negara",
+    "title": "Mengapa dedah kes dadah TUDM ketika berada di luar negara?"
    }
   ]
  },
@@ -9270,6 +9275,11 @@
     "outlet": "Sinar Harian",
     "link": "https://www.sinarharian.com.my/article/806891/edisi/perak/152-ditangkap-curi-kabel-tm-di-perak",
     "title": "152 ditangkap curi kabel TM di Perak"
+   },
+   {
+    "outlet": "Sinar Harian",
+    "link": "https://www.sinarharian.com.my/article/807063/edisi/perak/hampir-rm6-juta-kerugian-akibat-curi-kabel-telekomunikasi-di-perak",
+    "title": "Hampir RM6 juta kerugian akibat curi kabel telekomunikasi di Perak"
    }
   ]
  },
@@ -9665,6 +9675,11 @@
     "outlet": "Dayak Daily",
     "link": "https://dayakdaily.com/miri-prison-officers-arrest-caretaker-minister-stresses-zero-tolerance-for-misconduct/",
     "title": "Miri prison officer’s arrest: Caretaker minister stresses zero tolerance for misconduct"
+   },
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/isu-penyeludupan-dadah-kawalan-dalaman-pangkalan-tentera-perlu-dipersoal-abdul-karim/?utm_source=rss&utm_medium=rss&utm_campaign=isu-penyeludupan-dadah-kawalan-dalaman-pangkalan-tentera-perlu-dipersoal-abdul-karim",
+    "title": "Isu penyeludupan dadah: Kawalan dalaman pangkalan tentera perlu dipersoal – Abdul Karim"
    }
   ]
  },
@@ -9694,7 +9709,14 @@
   "area": "Jalan Pasar Baharu, Maluri",
   "lat": 3.1339,
   "lng": 101.7151,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Berita Harian",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenNnWkZHUk5ydTFMbkctSnNoWGFIcHZKQXRRNXczV204YXd3Z05BZXk2WXJBZ3V5Y1hQYTRkWGFHZmxRNmhXcFJqcEdWTFZad216RVgzMmZSdmpISFhwbXJpa1UzYjVKd21iQjlOMzZKejFTc1hXcWQ3b241Qmloa2RhcnFBeUtDSXpaR0dLMDFOZmhKZmJpT1pqaUVUcEllWWhMeWEzekp0Qk52RndWQWRaV1BBU0lGbXI0Znl30gG-AUFVX3lxTE56c2daRkdSTnJ1MUxuRy1Kc2hYYUhwdkpBdFE1dzNXbThhd3dnTkFleTZZckFndXljWFBhNGRYYUdmbFE2aFdwUmpwR1ZMVlp3bXpFWDMyZlJ2akhIWHBtcmlrVTNiNUp3bWJCOU4zNkp6MVNzWFdxZDdvbjVCaWhrZGFycUF5S0NJelpHR0swMU5maEpmYmlPWmppRVRwSWVZaEx5YTN6SnRCTnZGd1ZBZFpXUEFTSUZtcjRmeXc?oc=5",
+    "title": "Gaduh ketika 'live' Facebook di Pudu: Tiga direman, seorang dibebas"
+   }
+  ]
  },
  {
   "type": "rape_sexual",
@@ -9771,6 +9793,34 @@
   "area": "Kuantan, Pahang",
   "lat": 3.7974,
   "lng": 103.3219,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "PGA rampas 7.457kg syabu, tahan lapan suspek dalam dua operasi di Sarawak",
+  "link": "https://utusansarawak.com.my/pga-rampas-7-457kg-syabu-tahan-lapan-suspek-dalam-dua-operasi-di-sarawak/?utm_source=rss&utm_medium=rss&utm_campaign=pga-rampas-7-457kg-syabu-tahan-lapan-suspek-dalam-dua-operasi-di-sarawak",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-02T08:12:32.000Z",
+  "place": "Kota Samarahan",
+  "area": "Kota Samarahan, Samarahan",
+  "lat": 1.4637,
+  "lng": 110.4891,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "SPRM buka siasatan kes penyeludupan dadah babitkan aset TUDM",
+  "link": "https://www.sinarharian.com.my/article/807059/berita/semasa/sprm-buka-siasatan-kes-penyeludupan-dadah-babitkan-aset-tudm",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-02T06:40:00.000Z",
+  "place": "Putrajaya",
+  "area": "Putrajaya, Malaysia",
+  "lat": 2.9384,
+  "lng": 101.6922,
   "precision": "town"
  }
 ]
