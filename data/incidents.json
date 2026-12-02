@@ -2984,180 +2984,6 @@
  },
  {
   "type": "murder",
-  "title": "Lelaki mati dibunuh, mayat ditanam selepas dipercayai diculik",
-  "link": "https://www.sinarharian.com.my/article/798462/berita/semasa/lelaki-mati-dibunuh-mayat-ditanam-selepas-dipercayai-diculik",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Ampang",
-  "area": "Ampang, Majlis Perbandaran Ampang Jaya",
-  "lat": 3.122,
-  "lng": 101.7635,
-  "precision": "town"
- },
- {
-  "type": "shooting",
-  "title": "Lelaki cedera ditembak di stesen minyak Bidor",
-  "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/lelaki-cedera-ditembak-di-stesen-minyak-bidor/",
-  "outlet": "Portal Berita RTM",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Ipoh",
-  "area": "Majlis Bandaraya Ipoh, Kinta",
-  "lat": 4.5987,
-  "lng": 101.09,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Kosmo Online",
-    "link": "https://www.kosmo.com.my/2026/10/01/tembak-di-stesen-minyak-polis-rakam-10-keterangan/",
-    "title": "Tembak di stesen minyak: Mangsa diekori, ditembak dari dua arah"
-   }
-  ]
- },
- {
-  "type": "assault",
-  "title": "Dua beradik ditikam: Konflik hubungan dipercayai punca serangan",
-  "link": "https://www.sinarharian.com.my/article/798447/berita/semasa/dua-beradik-ditikam-konflik-hubungan-dipercayai-punca-serangan",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Kuala Lumpur",
-  "area": "Kuala Lumpur, Malaysia",
-  "lat": 3.1517,
-  "lng": 101.6942,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "MalaysiaGazette",
-    "link": "https://malaysiagazette.com/2026/09/30/dua-beradik-ditikam-warga-asing-stabil-suspek-direman/",
-    "title": "Dua beradik ditikam warga asing stabil, suspek direman"
-   },
-   {
-    "outlet": "Portal Berita RTM",
-    "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/bahana-cemburu-dua-beradik-cedera-ditikam-lelaki/",
-    "title": "Bahana cemburu: Dua beradik cedera ditikam lelaki"
-   }
-  ]
- },
- {
-  "type": "robbery",
-  "title": "Remaja mengaku salah rompak nenek sendiri",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1417628/remaja-mengaku-salah-rompak-nenek-sendiri",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Pasir Puteh",
-  "area": "ڤاسير ڤوتيه / Pasir Puteh, Kelantan",
-  "lat": 5.8346,
-  "lng": 102.383,
-  "precision": "area"
- },
- {
-  "type": "shooting",
-  "title": "Lelaki naik Land Cruiser cedera ditembak ketika isi minyak",
-  "link": "https://www.kosmo.com.my/2026/09/30/lelaki-cedera-ditembak-dua-lelaki-di-bidor/",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Bidor, Tapah",
-  "area": "Jalan PR1MA Tapah 2, Residensi Tapah",
-  "lat": 4.1496,
-  "lng": 101.2693,
-  "precision": "area"
- },
- {
-  "type": "vandalism",
-  "title": "Tiga ditahan, 10 lagi dikenal pasti kes khianat kedai serbaneka",
-  "link": "https://www.tvsarawak.my/2026/09/30/tiga-ditahan-10-lagi-dikenal-pasti-kes-khianat-kedai-serbaneka/",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Kuching",
-  "area": "Kuching, Bahagian Kuching",
-  "lat": 1.5598,
-  "lng": 110.3454,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Sinar Harian",
-    "link": "https://www.sinarharian.com.my/article/798445/berita/semasa/khianat-kedai-serbaneka-polis-sarawak-dapatkan-bantuan-interpol-kesan-suspek",
-    "title": "Khianat kedai serbaneka: Polis Sarawak dapatkan bantuan Interpol kesan suspek"
-   },
-   {
-    "outlet": "Utusan Borneo",
-    "link": "https://www.utusanborneo.com.my/2026/09/30/polis-kenal-pasti-10-individu-disyaki-terlibat-kes-khianat-kedai-serbaneka",
-    "title": "Polis kenal pasti 10 individu disyaki terlibat kes khianat kedai serbaneka"
-   },
-   {
-    "outlet": "Astro Awani",
-    "link": "https://www.astroawani.com/berita-malaysia/khianat-kedai-serbaneka-polis-sarawak-dapatkan-bantuan-interpol-kesan-suspek",
-    "title": "Khianat kedai serbaneka: Polis Sarawak dapatkan bantuan Interpol kesan suspek"
-   },
-   {
-    "outlet": "THE MALAYSIA PRESS",
-    "link": "https://themalaysiapress.com/2026/09/30/perebutan-perniagaan-topup-judi-dalam-talian-punca-kedai-serbaneka-dibakar/",
-    "title": "Perebutan perniagaan ‘topup’ judi dalam talian punca kedai serbaneka dibakar"
-   }
-  ]
- },
- {
-  "type": "vandalism",
-  "title": "Tiada unsur khianat, punca belum dikenal pasti",
-  "link": "https://www.astroawani.com/video/tiada-unsur-khianat-punca-belum-dikenal-pasti",
-  "outlet": "Astro Awani",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Long Lellang",
-  "area": "Long Lellang, Bario",
-  "lat": 3.4207,
-  "lng": 115.1543,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Polis kejar lori curi, suspek ditahan bersama dadah",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/09/1417406/polis-kejar-lori-curi-suspek-ditahan-bersama-dadah?source=widget",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Plentong, Johor Bahru",
-  "area": "Plentong, Johor Bahru",
-  "lat": 1.5242,
-  "lng": 103.8227,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Buletin TV3",
-    "link": "https://www.buletintv3.my/jenayah/polis-kejar-lori-curi-suspek-ada-27-rekod-jenayah-ditahan-bersama-dadah/",
-    "title": "Polis kejar lori curi, suspek ada 27 rekod jenayah ditahan bersama dadah"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "[KEMASKINI] Lelaki 27 rekod jenayah ditahan curi lori hijau",
-  "link": "https://www.kosmo.com.my/2026/09/30/kemaskini-lelaki-27-rekod-jenayah-ditahan-curi-lori-hijau/",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-09-30T07:00:00.000Z",
-  "place": "Johor Bahru",
-  "area": "Johor Bahru, Johor",
-  "lat": 1.4582,
-  "lng": 103.7649,
-  "precision": "town"
- },
- {
-  "type": "murder",
   "title": "Nine-year-old boy killed in suspected crocodile attack in Kudat",
   "link": "https://www.malaymail.com/news/malaysia/2026/11/11/nine-year-old-boy-killed-in-suspected-crocodile-attack-in-kudat/242892",
   "outlet": "Malay Mail",
@@ -8936,7 +8762,14 @@
   "area": "Jalan Pasar Baharu, Maluri",
   "lat": 3.1339,
   "lng": 101.7151,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807007/berita/semasa/empat-lelaki-ditahan-susulan-dakwaan-aktivis-dipukul-ketika-live-facebook",
+    "title": "Empat lelaki ditahan susulan dakwaan aktivis dipukul ketika live Facebook"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -9836,5 +9669,47 @@
   "lat": 3.4237,
   "lng": 101.7934,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Gaduh ketika 'live' FB: Tiga lelaki direman",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443360/gaduh-ketika-live-fb-tiga-lelaki-direman",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-02T00:55:57.000Z",
+  "place": "Jalan Pasar Baharu, Pudu, Kuala Lumpur",
+  "area": "Jalan Pasar Baharu, Maluri",
+  "lat": 3.1339,
+  "lng": 101.7151,
+  "precision": "area"
+ },
+ {
+  "type": "rape_sexual",
+  "title": "Polis buru lelaki disyaki cabul budak 8 tahun di tandas sekolah",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443356/polis-buru-lelaki-disyaki-cabul-budak-8-tahun-di-tandas-sekolah",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-02T00:28:35.000Z",
+  "place": "Taman Overseas Union, Kuala Lumpur",
+  "area": "Taman Overseas Union, Taman OUG",
+  "lat": 3.0723,
+  "lng": 101.6752,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Budak 11 tahun dibunuh bapa dan ibu tiri, mayat ditanam di belakang rumah",
+  "link": "https://www.sinarharian.com.my/ampArticle/806987",
+  "outlet": "Sinar Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T23:50:00.000Z",
+  "place": "Kota Pinang",
+  "area": "Kampung Kota, Permatang Pasir",
+  "lat": 5.4297,
+  "lng": 100.4355,
+  "precision": "town"
  }
 ]

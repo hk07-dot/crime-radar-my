@@ -3583,5 +3583,17 @@
  "area4:kilometer 13, jalan bombalai, tawau": null,
  "area4:kilometer 13, jalan bombalai": null,
  "area4:kilometer 13, tawau": null,
- "area4:kilometer 13": null
+ "area4:kilometer 13": null,
+ "area4:taman overseas union, kuala lumpur": {
+  "lat": 3.0723,
+  "lng": 101.6752,
+  "label": "Taman Overseas Union, Taman OUG",
+  "kind": "residential"
+ },
+ "area4:kota pinang": {
+  "lat": 5.4297,
+  "lng": 100.4355,
+  "label": "Kampung Kota, Permatang Pasir",
+  "kind": "hamlet"
+ }
 }
