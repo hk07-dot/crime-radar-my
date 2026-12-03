@@ -10186,5 +10186,19 @@
   "lat": 5.7663,
   "lng": 102.0341,
   "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Malaysia’s new Cybercrimes Bill: What it means for your privacy, digital identity and online security",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/04/malaysias-new-cybercrimes-bill-what-it-means-for-your-privacy-digital-identity-and-online-security/245258",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T23:00:00.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
  }
 ]
