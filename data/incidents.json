@@ -10158,5 +10158,33 @@
   "lat": 2.7119,
   "lng": 101.9219,
   "precision": "area"
+ },
+ {
+  "type": "extortion",
+  "title": "13 individu ditahan peras ugut mangsa dengan gambar bogel",
+  "link": "https://www.sinarharian.com.my/article/807309/berita/semasa/13-individu-ditahan-peras-ugut-mangsa-dengan-gambar-bogel",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T16:21:00.000Z",
+  "place": "Johor Bahru",
+  "area": "Johor Bahru, Johor",
+  "lat": 1.4582,
+  "lng": 103.7649,
+  "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Perompak pecah masuk pejabat JKM di Tanah Merah, ikat pengawal, larikan kenderaan",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNck5vcE9TNkxFbklxejFjc0dzSlpCRlZURjJOcFBqRzdZWk12dTlGM3N6STFHWk5mVWRyamU1T29RVkRtYl80OU12aFlQc3YtYXY3UDkzSGJqNGFPVDliRGVwY3F5ZUZZSmtXMlBHYk82NlpmbVFzU1BvVWhHbHlxTGFFY1R6djRMTU5kYm0zdWo3bV9CbVNEOHhicE0tV1BNZ2hncUNOUVIwRy1EaklFRmZ2bU1YZDdkeG9iNXdhUQ?oc=5",
+  "outlet": "Astro Awani",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T14:42:41.000Z",
+  "place": "Tanah Merah",
+  "area": "Tanah Merah, Kelantan",
+  "lat": 5.7663,
+  "lng": 102.0341,
+  "precision": "area"
  }
 ]
