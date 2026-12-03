@@ -2898,91 +2898,6 @@
   ]
  },
  {
-  "type": "robbery",
-  "title": "Buruh mengaku rompak gelang emas RM15,000 milik nenek",
-  "link": "https://www.utusan.com.my/nasional/2026/10/buruh-mengaku-rompak-gelang-emas-rm15000-milik-nenek/",
-  "outlet": "Utusan Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-01T07:00:00.000Z",
-  "place": "Kampung Kedai Menanti, Pasir Puteh",
-  "area": "Kampung Kedai Menanti, ڤاسير ڤوتيه / Pasir Puteh",
-  "lat": 5.9347,
-  "lng": 102.3433,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Kosmo Online",
-    "link": "https://www.kosmo.com.my/2026/10/01/buruh-mengaku-rompak-gelang-emas-nenek-rm15000/",
-    "title": "Buruh mengaku rompak gelang emas nenek RM15,000"
-   }
-  ]
- },
- {
-  "type": "murder",
-  "title": "Amber Guyger, Ex-Police Officer Who Murdered Botham Jean, Granted Parole",
-  "link": "https://malaysia.news.yahoo.com/amber-guyger-ex-police-officer-182517584.html",
-  "outlet": "Yahoo",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-01T07:00:00.000Z",
-  "place": "Dallas",
-  "area": "Dallas, Bahagian Kudat",
-  "lat": 6.9742,
-  "lng": 117.1133,
-  "precision": "area"
- },
- {
-  "type": "police_case",
-  "title": "Man remanded after 100km police chase in Johor ends with lorry ramming patrol car, Malaysia News",
-  "link": "https://www.asiaone.com/malaysia/man-remanded-after-100km-police-chase-johor-ends-lorry-ramming-patrol-car",
-  "outlet": "AsiaOne.com",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-01T07:00:00.000Z",
-  "place": "Pasir Gudang, Johor Bahru",
-  "area": "Pasir Gudang, Johor Bahru",
-  "lat": 1.4953,
-  "lng": 103.9207,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Lelaki miliki 27 rekod jenayah tular curi lori, dikejar polis hingga 100km kini direman",
-  "link": "https://www.sinarharian.com.my/article/798616/berita/semasa/lelaki-miliki-27-rekod-jenayah-tular-curi-lori-dikejar-polis-hingga-100km-kini-direman",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-01T07:00:00.000Z",
-  "place": "Pasir Gudang, Johor Bahru",
-  "area": "Pasir Gudang, Johor Bahru",
-  "lat": 1.4953,
-  "lng": 103.9207,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Facebook",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXdSY3RrZjBseGdPQW1ITktDUTd2T2ljUzZPWmxvTTlCallvNWF5SmFkTkNTZjhQMWs5dFU3d1d4bnVYcDBqVXBfRXQ3UlplckVfV0xTVXp5dk95ZkJEUy1DcF85R05rT09kMm9hbUpjMEhNWmpHZklobWFDRzlja2M3cGQ0Qk90SFpZOVI5V0M5TG8zX3VaLWQ5bXZlclFmUGtkTGZaR1JHd3RnWkhOTEpRc21HTFhxSEhfd2FOYWhXQWFjMGxhckxGQXVQbGhTVW51d0JnV3M1SjhRTFJZ?oc=5",
-    "title": "Lori Hijau Dicuri, Pandu Agresif Hingga Ancam Nyawa Pengguna Sebuah lori warna hijau dipercayai dicuri, dikesan memandu secara berbahaya dan melawan arus di sekitar Pasir Gudang, Johor Bharu sehingga tular di media sosial hari ini."
-   },
-   {
-    "outlet": "MalaysiaGazette",
-    "link": "https://malaysiagazette.com/2026/09/30/tular-video-polis-kejar-lori-dicuri-pandu-lawan-arus/",
-    "title": "Tular video polis kejar lori dicuri, pandu lawan arus"
-   },
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1417612/suspek-curi-lori-direman-tiga-hari",
-    "title": "Suspek curi lori direman tiga hari"
-   },
-   {
-    "outlet": "Utusan Malaysia",
-    "link": "https://www.utusan.com.my/terkini/2026/10/suspek-curi-lori-berwarna-hijau-direman-tiga-hari/",
-    "title": "Suspek curi lori berwarna hijau direman tiga hari"
-   }
-  ]
- },
- {
   "type": "murder",
   "title": "Nine-year-old boy killed in suspected crocodile attack in Kudat",
   "link": "https://www.malaymail.com/news/malaysia/2026/11/11/nine-year-old-boy-killed-in-suspected-crocodile-attack-in-kudat/242892",
@@ -5733,20 +5648,6 @@
   "precision": "area"
  },
  {
-  "type": "murder",
-  "title": "Lelaki bunuh penebar roti canai dihukum penjara 35 tahun, 12 sebatan",
-  "link": "https://sayangsabah.com.my/home/2026/10/01/lelaki-bunuh-penebar-roti-canai-dihukum-penjara-35-tahun-12-sebatan/",
-  "outlet": "Sayang Sabah",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-01T07:00:00.000Z",
-  "place": "Lahad Datu",
-  "area": "Lahad Datu, Bahagian Tawau",
-  "lat": 5.1155,
-  "lng": 118.4306,
-  "precision": "area"
- },
- {
   "type": "theft",
   "title": "Jalan Bukit Bintang motorcycle theft probe leads to arrest of three, solving four cases",
   "link": "https://www.thestar.com.my/news/nation/2026/10/19/jalan-bukit-bintang-motorcycle-theft-probe-leads-to-arrest-of-three-solving-four-cases",
@@ -6604,20 +6505,6 @@
   "lat": 3.114,
   "lng": 101.5803,
   "precision": "area"
- },
- {
-  "type": "drugs",
-  "title": "Lapan anggota polis diberkas, terbabit aktiviti air ketum",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1417774/lapan-anggota-polis-diberkas-terbabit-aktiviti-air-ketum",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-01T07:00:00.000Z",
-  "place": "Kuala Lumpur",
-  "area": "Kuala Lumpur, Malaysia",
-  "lat": 3.1517,
-  "lng": 101.6942,
-  "precision": "town"
  },
  {
   "type": "extortion",
@@ -9720,6 +9607,21 @@
     "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
     "link": "https://utusansarawak.com.my/isu-penyeludupan-dadah-kawalan-dalaman-pangkalan-tentera-perlu-dipersoal-abdul-karim/?utm_source=rss&utm_medium=rss&utm_campaign=isu-penyeludupan-dadah-kawalan-dalaman-pangkalan-tentera-perlu-dipersoal-abdul-karim",
     "title": "Isu penyeludupan dadah: Kawalan dalaman pangkalan tentera perlu dipersoal – Abdul Karim"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807206/berita/semasa/seludup-dadah-guna-aset-tudm-khaled-sokong-pemeriksaan-ketat-vip-tidak-terkecuali",
+    "title": "Seludup dadah guna aset TUDM: Khaled sokong pemeriksaan ketat, VIP tidak terkecuali"
+   },
+   {
+    "outlet": "Dayak Daily",
+    "link": "https://dayakdaily.com/two-arrested-in-kuching-drug-bust-63-cannabis-liquid-cartridges-seized/",
+    "title": "Two arrested in Kuching drug bust, 63 cannabis liquid cartridges seized"
+   },
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/polis-kuching-tahan-dua-individu-rampas-63-kartrij-disyaki-mengandungi-minyak-ganja/?utm_source=rss&utm_medium=rss&utm_campaign=polis-kuching-tahan-dua-individu-rampas-63-kartrij-disyaki-mengandungi-minyak-ganja",
+    "title": "Polis Kuching tahan dua individu, rampas 63 kartrij disyaki mengandungi minyak ganja"
    }
   ]
  },
