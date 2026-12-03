@@ -3695,5 +3695,12 @@
  "area4:parlimen, perdan, kuala lumpur": null,
  "area4:parlimen, perdan": null,
  "area4:parlimen, kuala lumpur": null,
- "area4:thai": null
+ "area4:thai": null,
+ "area4:taman seremban jaya, senawang": null,
+ "area4:taman seremban jaya": {
+  "lat": 2.7119,
+  "lng": 101.9219,
+  "label": "Jalan Permai Jaya 2, Taman Permai",
+  "kind": "residential"
+ }
 }
