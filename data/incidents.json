@@ -9985,5 +9985,61 @@
   "lat": 4.5987,
   "lng": 101.09,
   "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Lelaki pecah rumah 'kantoi' miliki senjata api M4 tiruan",
+  "link": "https://www.sinarharian.com.my/article/807260/berita/semasa/lelaki-pecah-rumah-kantoi-miliki-senjata-api-m4-tiruan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T07:17:00.000Z",
+  "place": "Apartment Kasturi",
+  "area": "Seri Kasturi Apartment, Bandar Kinrara 3",
+  "lat": 3.0511,
+  "lng": 101.6386,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Pemandu lori dicekup bawa ribuan ayam susu, sosej disyaki seludup",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444000/pemandu-lori-dicekup-bawa-ribuan-ayam-susu-sosej-disyaki-seludup",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T06:29:23.000Z",
+  "place": "Kota Bharu",
+  "area": "Kota Bharu, Kelantan",
+  "lat": 6.1248,
+  "lng": 102.2378,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Guru direman 9 hari bantu siasatan kes seksual murid lelaki",
+  "link": "https://www.sinarharian.com.my/article/807246/berita/semasa/guru-direman-9-hari-bantu-siasatan-kes-seksual-murid-lelaki",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T05:34:00.000Z",
+  "place": "Bayan Lepas, George Town",
+  "area": "Bayan Lepas, Barat Daya",
+  "lat": 5.2948,
+  "lng": 100.2596,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Rakaman CCTV bilik kebal tular: Tiada aduan rasmi diterima MCMC",
+  "link": "https://www.sinarharian.com.my/article/807242/berita/nasional/rakaman-cctv-bilik-kebal-tular-tiada-aduan-rasmi-diterima-mcmc",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T05:19:00.000Z",
+  "place": "Damansara",
+  "area": "Kota Damansara, Petaling Jaya",
+  "lat": 3.1537,
+  "lng": 101.5935,
+  "precision": "town"
  }
 ]
