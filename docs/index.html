@@ -509,10 +509,10 @@ const STR = {
     k_reports: 'Reports', k_news: 'News report', k_social: 'Social post (unverified)', k_town: 'Report placed by town only',
     k_police: y => `Police district HQ, sized by ${y} cases`, k_route: 'Route', k_route_low: 'Route, low density', k_route_hi: 'Route through high density',
     k_ends: 'Start and destination', k_warn: 'Crime reported near the route',
-    layers_aria: 'Layers to show', l_official: 'Official', l_news: 'News', l_social: 'Social', l_heat: 'Density (police data)',
-    density_here: 'Density here (police data):', official_cases: y => `official cases ${y}`, news_reports: 'news reports', social_posts: 'social posts',
+    layers_aria: 'Layers to show', l_official: 'Official', l_news: 'News', l_social: 'Social', l_heat: 'Crime density (news)',
+    density_here: 'Crime density here (news):', official_cases: y => `official cases ${y}`, news_reports: 'news reports', social_posts: 'social posts',
     recent: 'Recent reports', loading: 'Loading…', shading: 'Crime density shading', nearby: 'Police districts nearby · official figures',
-    footnote: 'Official figures are annual totals per police district from the Royal Malaysia Police, published on data.gov.my (CC BY 4.0). They count crimes where a conviction was secured, not every report. News and social items are placed at neighbourhood level from the article text and can be wrong. Hollow pins marked town-level only give the town where the story was filed. Social posts are unverified. The red shading spreads each police district\'s annual case count around its HQ and ranks areas nationally: "very high" is the densest ground that together holds 10% of all cases in Malaysia. It shows case counts, not crime per person, and can\'t tell one street from the next. In an emergency call 999.',
+    footnote: 'Official figures are annual totals per police district from the Royal Malaysia Police, published on data.gov.my (CC BY 4.0). They count crimes where a conviction was secured, not every report. News and social items are placed at neighbourhood level from the article text and can be wrong. Hollow pins marked town-level only give the town where the story was filed. Social posts are unverified. The red shading is built from the news and social reports in the selected period: each report adds heat around where it happened, reports placed only by town spread wider, and unverified social posts count for less. Levels are ranked across Malaysia: "very high" is among the 3% most densely reported spots. It shows how much crime is being reported, not crime per person, and quiet areas may just be less covered by the news. In an emergency call 999.',
     search_ph: 'Search a town, taman or address', search_aria: 'Search a place in Malaysia', clear_search: 'Clear search',
     no_match: q => `No places in Malaysia match "${q}".`, search_down: 'Search is unavailable. Check that the server is running.',
     finding_loc: 'Finding your location…', loc_denied_ph: 'Location not shared. Type a start instead.',
@@ -525,9 +525,9 @@ const STR = {
     strip_aria: 'Crime density along the route', along: 'Reported crime along the route', unnamed: 'Unnamed road',
     no_reports_route: (m, a, b) => `No news or social reports within ${m} m of the route between ${a} and ${b}.`,
     town_near: n => `${n} more report${n > 1 ? 's' : ''} near the route only give${n > 1 ? '' : 's'} the town, so ${n > 1 ? 'they aren\'t' : 'it isn\'t'} listed by road.`,
-    route_note: m => `Roads are matched to reports within ${m} m. Report locations are approximate and the shading comes from police-district totals, so treat this as a guide, not a safety rating.`,
+    route_note: m => `Roads are matched to reports within ${m} m. Report locations are approximate and the colours come from how densely crime is reported in the news, so treat this as a guide, not a safety rating.`,
     levels: ['Low', 'Moderate', 'Elevated', 'High', 'Very high'],
-    level_note: p => `densest areas holding ${p}% of cases`, per_km2: n => `${n}+ a year per km²`, no_shading: 'no shading',
+    level_note: p => `among the ${p}% most densely reported spots in Malaysia`, no_shading: 'no shading',
     heat_unavail: 'Density shading unavailable.',
     range_text: (a, b) => `Reports from ${a} to ${b}, by this device's date.`, to_date: d => `to ${d}`, updated: x => ` Data updated ${x}.`,
     ago_min: n => `${n} min ago`, ago_h: n => `${n}h ago`, ago_d: n => `${n}d ago`,
@@ -622,10 +622,10 @@ const STR = {
     k_reports: 'Laporan', k_news: 'Laporan berita', k_social: 'Hantaran sosial (belum disahkan)', k_town: 'Laporan diletakkan mengikut bandar sahaja',
     k_police: y => `IPD, saiz mengikut kes ${y}`, k_route: 'Laluan', k_route_low: 'Laluan, kepadatan rendah', k_route_hi: 'Laluan melalui kepadatan tinggi',
     k_ends: 'Mula dan destinasi', k_warn: 'Jenayah dilaporkan berhampiran laluan',
-    layers_aria: 'Lapisan untuk dipaparkan', l_official: 'Rasmi', l_news: 'Berita', l_social: 'Sosial', l_heat: 'Kepadatan (data polis)',
-    density_here: 'Kepadatan di sini (data polis):', official_cases: y => `kes rasmi ${y}`, news_reports: 'laporan berita', social_posts: 'hantaran sosial',
+    layers_aria: 'Lapisan untuk dipaparkan', l_official: 'Rasmi', l_news: 'Berita', l_social: 'Sosial', l_heat: 'Kepadatan jenayah (berita)',
+    density_here: 'Kepadatan jenayah di sini (berita):', official_cases: y => `kes rasmi ${y}`, news_reports: 'laporan berita', social_posts: 'hantaran sosial',
     recent: 'Laporan terkini', loading: 'Memuatkan…', shading: 'Petunjuk kepadatan jenayah', nearby: 'Daerah polis berhampiran · angka rasmi',
-    footnote: 'Angka rasmi ialah jumlah tahunan bagi setiap daerah polis daripada Polis Diraja Malaysia, diterbitkan di data.gov.my (CC BY 4.0). Angka ini mengira jenayah yang mendapat sabitan, bukan setiap laporan. Laporan berita dan media sosial diletakkan di peringkat kejiranan berdasarkan teks artikel dan mungkin tersilap. Pin berongga bertanda peringkat bandar hanya menunjukkan bandar tempat berita itu ditulis. Hantaran media sosial belum disahkan. Warna merah menyebarkan jumlah kes tahunan setiap daerah polis di sekitar ibu pejabatnya dan menyusun kawasan di peringkat kebangsaan: "sangat tinggi" ialah kawasan terpadat yang bersama-sama merangkumi 10% daripada semua kes di Malaysia. Ia menunjukkan bilangan kes, bukan jenayah bagi setiap orang, dan tidak dapat membezakan satu jalan dengan jalan lain. Dalam kecemasan, hubungi 999.',
+    footnote: 'Angka rasmi ialah jumlah tahunan bagi setiap daerah polis daripada Polis Diraja Malaysia, diterbitkan di data.gov.my (CC BY 4.0). Angka ini mengira jenayah yang mendapat sabitan, bukan setiap laporan. Laporan berita dan media sosial diletakkan di peringkat kejiranan berdasarkan teks artikel dan mungkin tersilap. Pin berongga bertanda peringkat bandar hanya menunjukkan bandar tempat berita itu ditulis. Hantaran media sosial belum disahkan. Warna merah dibina daripada laporan berita dan media sosial dalam tempoh yang dipilih: setiap laporan menambah warna di sekitar lokasi kejadian, laporan yang hanya diletakkan mengikut bandar tersebar lebih luas, dan hantaran media sosial yang belum disahkan diberi wajaran lebih rendah. Tahap disusun di seluruh Malaysia: "sangat tinggi" ialah antara 3% tempat yang paling banyak dilaporkan. Ia menunjukkan banyaknya jenayah yang dilaporkan, bukan jenayah bagi setiap orang, dan kawasan yang lengang mungkin hanya kurang diliputi berita. Dalam kecemasan, hubungi 999.',
     search_ph: 'Cari bandar, taman atau alamat', search_aria: 'Cari tempat di Malaysia', clear_search: 'Kosongkan carian',
     no_match: q => `Tiada tempat di Malaysia yang sepadan dengan "${q}".`, search_down: 'Carian tidak tersedia. Pastikan pelayan sedang berjalan.',
     finding_loc: 'Mencari lokasi anda…', loc_denied_ph: 'Lokasi tidak dikongsi. Taip titik mula.',
@@ -638,9 +638,9 @@ const STR = {
     strip_aria: 'Kepadatan jenayah di sepanjang laluan', along: 'Jenayah yang dilaporkan di sepanjang laluan', unnamed: 'Jalan tanpa nama',
     no_reports_route: (m, a, b) => `Tiada laporan berita atau media sosial dalam lingkungan ${m} m dari laluan antara ${a} dan ${b}.`,
     town_near: n => `${n} lagi laporan berhampiran laluan hanya menyebut bandar, jadi tidak disenaraikan mengikut jalan.`,
-    route_note: m => `Jalan dipadankan dengan laporan dalam lingkungan ${m} m. Lokasi laporan hanya anggaran dan warnanya berdasarkan jumlah kes daerah polis, jadi gunakan ini sebagai panduan, bukan penarafan keselamatan.`,
+    route_note: m => `Jalan dipadankan dengan laporan dalam lingkungan ${m} m. Lokasi laporan hanya anggaran dan warnanya berdasarkan kepadatan jenayah yang dilaporkan dalam berita, jadi gunakan ini sebagai panduan, bukan penarafan keselamatan.`,
     levels: ['Rendah', 'Sederhana', 'Agak tinggi', 'Tinggi', 'Sangat tinggi'],
-    level_note: p => `kawasan terpadat yang merangkumi ${p}% kes`, per_km2: n => `${n}+ setahun bagi setiap km²`, no_shading: 'tiada warna',
+    level_note: p => `antara ${p}% tempat paling banyak dilaporkan di Malaysia`, no_shading: 'tiada warna',
     heat_unavail: 'Petunjuk kepadatan tidak tersedia.',
     range_text: (a, b) => `Laporan dari ${a} hingga ${b}, mengikut tarikh peranti ini.`, to_date: d => `hingga ${d}`, updated: x => ` Data dikemas kini ${x}.`,
     ago_min: n => `${n} minit lalu`, ago_h: n => `${n} jam lalu`, ago_d: n => `${n} hari lalu`,
@@ -817,7 +817,95 @@ map.createPane('heat');
 map.getPane('heat').style.zIndex = 350;
 map.getPane('heat').style.pointerEvents = 'none';
 map.getPane('heat').classList.add('leaflet-heat-pane');
-let heatLayer = null, heatData = null;
+let heatLayer = null, heatData = null, newsHeat = null;
+
+// ---------- Crime density from news and social reports ----------
+// Every report in the selected period, across Malaysia, adds a soft spot of heat around where it
+// happened. Reports placed only by town spread wider and weigh less; unverified social posts weigh
+// less than news. Levels are ranked nationally: a level's cut-off is the density at which only that
+// share of report locations in Malaysia is denser (very high = the densest 3%).
+const NEWS_HEAT = {
+  precise: { sigmaKm: 0.8, weight: 1 },
+  town: { sigmaKm: 2.5, weight: 0.6 },
+  socialWeight: 0.6,
+  shares: [50, 25, 10, 3],           // Moderate, Elevated, High, Very high: top % of report locations
+};
+const allReports = { key: null, promise: null };
+function reportsForRange() {
+  const { from, to } = deviceRange(rangeVal());
+  const key = `${from.toISOString()}|${to.toISOString()}`;
+  if (allReports.key !== key) {
+    allReports.key = key;
+    allReports.promise = api(`/api/dashboard?from=${encodeURIComponent(from.toISOString())}&to=${encodeURIComponent(to.toISOString())}`)
+      .then(r => r.incidents || [])
+      .catch(e => { allReports.key = null; throw e; });
+  }
+  return allReports.promise;
+}
+function newsModel(items) {
+  const pts = items.filter(i => Number.isFinite(i.lat) && Number.isFinite(i.lng)).map(i => {
+    const k = i.precision === 'town' ? NEWS_HEAT.town : NEWS_HEAT.precise;
+    return { lat: i.lat, lng: i.lng, s: k.sigmaKm, w: k.weight * (i.source === 'social' ? NEWS_HEAT.socialWeight : 1) };
+  });
+  const density = (lat, lng) => {
+    const cos = Math.cos(lat * Math.PI / 180);
+    let v = 0;
+    for (const p of pts) {
+      const dy = (p.lat - lat) * 111.2;
+      if (Math.abs(dy) > 4 * p.s) continue;
+      const dx = (p.lng - lng) * 111.2 * cos;
+      if (Math.abs(dx) > 4 * p.s) continue;
+      v += p.w * Math.exp(-(dx * dx + dy * dy) / (2 * p.s * p.s));
+    }
+    return v;
+  };
+  // National cut-offs from the density at each distinct report location (many reports share one
+  // town-centre point, which would otherwise take up most of the top few per cent on its own).
+  const places = new Map();
+  for (const p of pts) places.set(`${p.lat.toFixed(3)},${p.lng.toFixed(3)}`, p);
+  const at = [...places.values()].map(p => density(p.lat, p.lng)).sort((a, b) => a - b);
+  const q = share => at.length ? at[Math.min(at.length - 1, Math.floor(at.length * (1 - share / 100)))] : Infinity;
+  const breaks = NEWS_HEAT.shares.map(q);
+  for (let i = 1; i < breaks.length; i++) if (breaks[i] <= breaks[i - 1]) breaks[i] = breaks[i - 1] * 1.0001 + 1e-6;
+  // 0–1 below the first cut-off (faded in by the drawing code), then 1–4 between cut-offs.
+  const levelOf = v => {
+    if (!(v > 0) || !pts.length) return 0;
+    if (v < breaks[0]) return v / breaks[0];
+    for (let i = 0; i < 3; i++) if (v < breaks[i + 1]) return i + 1 + (v - breaks[i]) / (breaks[i + 1] - breaks[i]);
+    return 4;
+  };
+  return { density, levelAt: (lat, lng) => levelOf(density(lat, lng)), count: pts.length };
+}
+// Same shape as the old police grid: rows from north to south, columns from west to east.
+function newsGrid(m, center) {
+  const halfKm = Math.max(6, radiusKm * 1.6), n = 80;
+  const dLat = halfKm / 111, dLng = halfKm / (111 * Math.cos(center.lat * Math.PI / 180));
+  const south = center.lat - dLat, north = center.lat + dLat, west = center.lng - dLng, east = center.lng + dLng;
+  const levels = new Array(n * n);
+  for (let row = 0; row < n; row++) {
+    const lat = north - (row + 0.5) * (north - south) / n;
+    for (let col = 0; col < n; col++) levels[row * n + col] = +m.levelAt(lat, west + (col + 0.5) * (east - west) / n).toFixed(2);
+  }
+  return { bounds: [[south, west], [north, east]], size: n, levels, here: { level: m.levelAt(center.lat, center.lng) }, legend: [1, 2, 3, 4].map(level => ({ level })) };
+}
+// Recolours a route by news density: each stretch of road takes the level at its midpoint.
+function recolourRoute(r, m) {
+  const out = [], km = [0, 0, 0, 0, 0];
+  for (const st of r.stretches) {
+    for (let i = 1; i < st.coords.length; i++) {
+      const a = st.coords[i - 1], b = st.coords[i];
+      const lv = Math.floor(m.levelAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2));
+      const level = lv < 1 ? 0 : Math.min(4, lv);
+      km[level] += kmBetween({ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] });
+      const last = out[out.length - 1];
+      if (last && last.level === level) { last.coords.push(b); st.roads.forEach(x => last.roads.add(x)); }
+      else out.push({ coords: [a, b], level, roads: new Set(st.roads) });
+    }
+  }
+  const stretches = out.map(s => ({ ...s, roads: [...s.roads] }));
+  const highRoads = [...new Set(stretches.filter(s => s.level >= 3).flatMap(s => s.roads))];
+  return { ...r, stretches, highRoads, kmByLevel: km.map((v, level) => ({ level, km: +v.toFixed(2) })) };
+}
 const heatColor = lvl => css(`--heat-${Math.min(4, Math.max(1, Math.floor(lvl)))}`);
 
 // Place search, top right of the map.
@@ -934,6 +1022,7 @@ async function checkTrip() {
   try { r = await api(`/api/route?${qs}`); }
   catch { out.innerHTML = `<p class="note">${esc(t('no_server'))}</p>`; return; }
   if (r.error) { out.innerHTML = `<p class="note">${esc(apiText(r.error))}</p>`; return; }
+  if (newsHeat) r = recolourRoute(r, newsHeat);
   lastRoute = r;
   drawRoute(r, true);
 }
@@ -1113,13 +1202,14 @@ async function load() {
   if (window.STATIC_API) api('/api/meta').then(m => { if (m?.generatedAt) { metaAt = m.generatedAt; showRange(); renderSources(); } }).catch(() => {});
   $('list').innerHTML = `<li class="empty">${esc(t('loading'))}</li>`;
   try {
-    const [off, inc, ht] = await Promise.all([
+    const [off, inc, all] = await Promise.all([
       api(`/api/official?${q}`),
       api(`/api/incidents?${q}&from=${encodeURIComponent(from.toISOString())}&to=${encodeURIComponent(to.toISOString())}`),
-      api(`/api/heat?${q}`).catch(() => null),
+      reportsForRange().catch(() => null),
     ]);
     if (off.error) throw new Error(apiText(off.error));
-    heatData = ht && !ht.error ? ht : null;
+    newsHeat = all ? newsModel(all) : null;
+    heatData = newsHeat ? newsGrid(newsHeat, here) : null;
     data = { districts: off.districts || [], year: off.year, incidents: inc.incidents || [] };
   } catch (e) {
     $('list').innerHTML = `<li class="empty">${esc(t('load_fail', e.message))}</li>`;
@@ -1167,9 +1257,8 @@ function drawHeat() {
   const h = heatData.here;
   $('area-sw').style.background = h.level < 1 ? 'transparent' : heatColor(h.level);
   $('area-l').textContent = levelName(h.level);
-  const shares = [75, 50, 25, 10];
   $('legend').innerHTML = heatData.legend.slice().reverse().map(l =>
-    `<div><i style="background:${css(`--heat-${l.level}`)}"></i><span><b>${esc(levelName(l.level))}</b>: ${esc(t('level_note', shares[l.level - 1]))} (${esc(t('per_km2', num(l.minCasesPerKm2)))})</span></div>`).join('') +
+    `<div><i style="background:${css(`--heat-${l.level}`)}"></i><span><b>${esc(levelName(l.level))}</b>: ${esc(t('level_note', NEWS_HEAT.shares[l.level - 1]))}</span></div>`).join('') +
     `<div><i style="border:1px solid var(--line)"></i><span><b>${esc(levelName(0))}</b>: ${esc(t('no_shading'))}</span></div>`;
 }
 
