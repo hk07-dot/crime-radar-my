@@ -3644,5 +3644,11 @@
  "area4:jhajjar": null,
  "area4:gst": null,
  "area4:malaysian armed forces, kuching": null,
- "area4:malaysian armed forces": null
+ "area4:malaysian armed forces": null,
+ "area4:machang": {
+  "lat": 5.7677,
+  "lng": 102.2381,
+  "label": "ماچڠ / Machang, Kelantan",
+  "kind": "district"
+ }
 }
