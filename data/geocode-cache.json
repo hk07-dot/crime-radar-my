@@ -3661,5 +3661,35 @@
  },
  "area4:jalan pasar wakaf che yeh, kota bharu": null,
  "area4:jalan pasar wakaf che yeh": null,
- "area4:new jersey": null
+ "area4:new jersey": null,
+ "area4:kampung sum-sum, semporna": null,
+ "area4:kampung sum-sum": {
+  "lat": 3.3457,
+  "lng": 101.8513,
+  "label": "Kampung Sum Sum Hilir, Bukit Tinggi",
+  "kind": "hamlet"
+ },
+ "area4:desa jaya, gombak": null,
+ "area4:desa jaya": {
+  "lat": 1.5562,
+  "lng": 103.8069,
+  "label": "Desa Jaya, Taman Desa Cemerlang",
+  "kind": "quarter"
+ },
+ "area4:kampung sum sum, semporna": null,
+ "area4:kampung sum sum": {
+  "lat": 3.3457,
+  "lng": 101.8513,
+  "label": "Kampung Sum Sum Hilir, Bukit Tinggi",
+  "kind": "hamlet"
+ },
+ "area4:kampung sumsum, semporna": null,
+ "area4:kampung sumsum": {
+  "lat": 6.3928,
+  "lng": 116.5074,
+  "label": "Jalan Kampung Bangkahak Sumsum, Kampung Rosok",
+  "kind": "residential"
+ },
+ "area4:apartment kasturi, bandar sri, kuala lumpur": null,
+ "area4:apartment kasturi, kuala lumpur": null
 }

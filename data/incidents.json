@@ -9955,6 +9955,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1443920/sindiket-dadah-guna-aset-tudm-seorang-lagi-ditahan",
     "title": "Sindiket dadah guna aset TUDM: Seorang lagi ditahan"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/03/another-suspect-remanded-in-rmaf-drug-smuggling-probe",
+    "title": "Another suspect remanded in RMAF drug smuggling probe"
    }
   ]
  },
@@ -9998,7 +10003,14 @@
   "area": "Seri Kasturi Apartment, Bandar Kinrara 3",
   "lat": 3.0511,
   "lng": 101.6386,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/03/lelaki-curi-cctv-simpan-m4-tiruan-kerambit-ditahan/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-curi-cctv-simpan-m4-tiruan-kerambit-ditahan",
+    "title": "Lelaki curi CCTV simpan M4 tiruan, kerambit ditahan"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -10041,5 +10053,57 @@
   "lat": 3.1537,
   "lng": 101.5935,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "PGA rampas 126.56kg syabu di Semporna, siasat kaitan kes TUDM",
+  "link": "https://www.utusan.com.my/nasional/2026/12/pga-rampas-126-56kg-syabu-di-semporna-siasat-kaitan-kes-tudm/?utm_source=rss&utm_medium=rss&utm_campaign=pga-rampas-126-56kg-syabu-di-semporna-siasat-kaitan-kes-tudm",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T09:39:42.000Z",
+  "place": "Semporna",
+  "area": "Semporna, Bahagian Tawau",
+  "lat": 4.4791,
+  "lng": 118.4298,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/03/syabu-rm6-3-juta-dalam-but-mpv/?utm_source=rss&utm_medium=rss&utm_campaign=syabu-rm6-3-juta-dalam-but-mpv",
+    "title": "Syabu RM6.3 juta dalam but MPV"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444062/rampas-dadah-bernilai-rm6328-juta",
+    "title": "Rampas dadah bernilai RM6.328 juta"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807269/berita/semasa/lebih-120kg-syabu-bernilai-rm6-4-juta-dirampas",
+    "title": "Lebih 120kg syabu bernilai RM6.4 juta dirampas"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Penyewa OKU kelar diri selepas tetak tuan rumah",
+  "link": "https://www.utusan.com.my/terkini/2026/12/penyewa-oku-kelar-diri-selepas-tetak-tuan-rumah/?utm_source=rss&utm_medium=rss&utm_campaign=penyewa-oku-kelar-diri-selepas-tetak-tuan-rumah",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-03T09:36:04.000Z",
+  "place": "Gombak",
+  "area": "Gombak, Selangor",
+  "lat": 3.3,
+  "lng": 101.7,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444100/lelaki-maut-ditetak-penyewa-oku",
+    "title": "Lelaki maut ditetak penyewa OKU"
+   }
+  ]
  }
 ]
