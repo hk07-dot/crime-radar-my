@@ -3797,5 +3797,22 @@
  },
  "area4:ipoh, sungai siput, kuala kangsar": null,
  "area4:ipoh, sungai siput": null,
- "area4:ipoh, kuala kangsar": null
+ "area4:ipoh, kuala kangsar": null,
+ "area4:jalan belfield": {
+  "lat": 3.1358,
+  "lng": 101.6963,
+  "label": "Jalan Belfield, Kampung Attap",
+  "kind": "residential"
+ },
+ "area4:apartment indah jaya, sandakan": null,
+ "area4:apartment indah jaya": {
+  "lat": 2.9995,
+  "lng": 101.6642,
+  "label": "Pangsapuri Sri Indah, Taman Lestari Perdana",
+  "kind": "residential"
+ },
+ "area4:davao, the hague": null,
+ "area4:davao": null,
+ "area4:simpang sk lichok": null,
+ "area4:km434": null
 }
