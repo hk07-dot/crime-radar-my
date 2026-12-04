@@ -3713,5 +3713,33 @@
  "area4:rajiv gandhi international airport, hyderabad": null,
  "area4:rajiv gandhi international airport": null,
  "area4:shamshabad, hyderabad": null,
- "area4:shamshabad": null
+ "area4:shamshabad": null,
+ "area4:serdang": null,
+ "area4:bandar puteri puchong, selangor, serdang": null,
+ "area4:bandar puteri puchong, selangor": {
+  "lat": 3.0177,
+  "lng": 101.6245,
+  "label": "Bandar Puteri Puchong, Puchong",
+  "kind": "suburb"
+ },
+ "area4:pasir mas, kota bharu": {
+  "lat": 6.0353,
+  "lng": 102.1492,
+  "label": "Kampung Pasir Mas, Kota Bharu",
+  "kind": "village"
+ },
+ "area4:meranti": null,
+ "area4:meranti, pasir mas": {
+  "lat": 6.1,
+  "lng": 102.1061,
+  "label": "Meranti, Pasir Mas",
+  "kind": "village"
+ },
+ "area4:meranti, kuala lumpur": {
+  "lat": 3.2089,
+  "lng": 101.7109,
+  "label": "Residensi Wangsa Meranti, Kampung Lee Kong Chian",
+  "kind": "residential"
+ },
+ "area4:fukuoka": null
 }
