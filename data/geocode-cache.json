@@ -3747,5 +3747,21 @@
  "area4:lapangan terbang antarabangsa rajiv gandhi, hyderabad": null,
  "area4:lapangan terbang antarabangsa rajiv gandhi, serdang": null,
  "area4:lapangan terbang antarabangsa rajiv gandhi": null,
- "area4:johor bahru, petaling jaya": null
+ "area4:johor bahru, petaling jaya": null,
+ "area4:tawau, kota kinabalu": null,
+ "area4:suphan buri": null,
+ "area4:petaling jaya, serdang": {
+  "lat": 3.0341,
+  "lng": 101.7056,
+  "label": "Seri Kembangan, Majlis Bandaraya Subang Jaya",
+  "kind": "town"
+ },
+ "area4:bandar puteri puchong, serdang": null,
+ "area4:bandar puteri puchong": {
+  "lat": 3.0177,
+  "lng": 101.6245,
+  "label": "Bandar Puteri Puchong, Puchong",
+  "kind": "suburb"
+ },
+ "area4:june 2024": null
 }

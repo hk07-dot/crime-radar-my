@@ -10185,7 +10185,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/04/alhamdulillah-i-am-fine-kelantan-mb-reassures-public-after-alleged-assault-at-mosque/245939",
+    "title": "‘Alhamdulillah, I am fine’: Kelantan MB reassures public after alleged assault at mosque"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -10199,7 +10206,14 @@
   "area": "Bandar Puteri Puchong, Puchong",
   "lat": 3.0177,
   "lng": 101.6245,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807385/berita/semasa/rumah-teres-diserbu-dadah-rm77-juta-dirampas",
+    "title": "Rumah teres diserbu, dadah RM77 juta dirampas"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -10304,6 +10318,60 @@
   "area": "Genting Highlands, Bentong",
   "lat": 3.4237,
   "lng": 101.7934,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Lelaki didakwa bunuh Mohamad Soberi",
+  "link": "https://www.sinarharian.com.my/article/807391/berita/semasa/lelaki-didakwa-bunuh-mohamad-soberi",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T07:50:00.000Z",
+  "place": "Tawau",
+  "area": "Tawau, Bahagian Tawau",
+  "lat": 4.2435,
+  "lng": 117.8853,
+  "precision": "area"
+ },
+ {
+  "type": "break_in",
+  "title": "Polis terpaksa pecah masuk kediaman tahan Mubarak",
+  "link": "https://www.utusan.com.my/nasional/2026/12/polis-terpaksa-pecah-masuk-kediaman-tahan-mubarak/?utm_source=rss&utm_medium=rss&utm_campaign=polis-terpaksa-pecah-masuk-kediaman-tahan-mubarak",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T07:33:39.000Z",
+  "place": "Seremban",
+  "area": "Seremban, Negeri Sembilan",
+  "lat": 2.7231,
+  "lng": 101.9401,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444482/polis-pecah-masuk-kediaman-rasmi-balai-undang-luak-sungei-ujong-tahan",
+    "title": "Polis pecah masuk kediaman rasmi Balai Undang Luak Sungei Ujong tahan Mubarak"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807380/berita/semasa/mubarak-gagal-bagi-kerjasama-polis-terpaksa-pecah-masuk-balai-luak-sungei-ujong",
+    "title": "Mubarak gagal bagi kerjasama, polis terpaksa pecah masuk Balai Luak Sungei Ujong"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Behind the doors of a Puchong terraced house: RM77m worth of drugs",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/04/behind-the-doors-of-a-puchong-terraced-house-rm77m-worth-of-drugs/245928",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T07:22:00.000Z",
+  "place": "Petaling Jaya, Serdang",
+  "area": "Seri Kembangan, Majlis Bandaraya Subang Jaya",
+  "lat": 3.0341,
+  "lng": 101.7056,
   "precision": "area"
  }
 ]
