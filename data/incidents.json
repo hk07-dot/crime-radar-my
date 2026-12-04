@@ -9701,7 +9701,14 @@
   "area": "Kuantan, Pahang",
   "lat": 3.7974,
   "lng": 103.3219,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444434/kecederaan-kanak-kanak-4-tahun-diserang-6-anjing-semakin-baik",
+    "title": "Kecederaan kanak-kanak 4 tahun diserang 6 anjing semakin baik"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -10157,7 +10164,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/04/the-maths-is-mathing-malaysians-turn-spm-paper-theft-suspect-into-a-mock-trigonometry-question/245905",
+    "title": "The maths is mathing: Malaysians turn SPM paper theft suspect into a mock trigonometry question"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -10255,6 +10269,41 @@
   "area": "Pasir Mas, Kelantan",
   "lat": 6.0081,
   "lng": 102.0925,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/04/mb-kelantan-diserang-penagih-dadah-lepas-solat-maghrib/?utm_source=rss&utm_medium=rss&utm_campaign=mb-kelantan-diserang-penagih-dadah-lepas-solat-maghrib",
+    "title": "MB Kelantan diserang penagih dadah lepas solat maghrib"
+   }
+  ]
+ },
+ {
+  "type": "theft",
+  "title": "Empat tayar, rim kereta lesap di parkir pusat beli-belah",
+  "link": "https://www.kosmo.com.my/2026/12/04/empat-tayar-rim-kereta-lesap-di-parkir-pusat-beli-belah/?utm_source=rss&utm_medium=rss&utm_campaign=empat-tayar-rim-kereta-lesap-di-parkir-pusat-beli-belah",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T03:59:36.000Z",
+  "place": "Johor Bahru",
+  "area": "Johor Bahru, Johor",
+  "lat": 1.4582,
+  "lng": 103.7649,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Polis menahan dua lelaki warga asing bagi membantu siasatan penemuan mayat seorang lelaki berusia 60 tahun di sebuah hotel di Genting Highlands pada 29 November. Menurut polis, kedua-dua suspek ditahan di Kuala Lumpur dan direman sehingga 7 Disember. Kes disiasat mengikut Seksyen 302 Kanun Keseksaan. Sumber berita lanjut layari www.malaysiagazette.com #malaysiagazette #GentingHighlands #Bentong #SiasatanPolis",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc05KSjJTYXJmYzEwUW1rb0JSQ2N2dlZxVGZPQUNRc3pid21HOV9oZHhTREZaVGNJQUotX0U5Q25TSV92b250RjkycGh0bmVSYnFyQTA4U3NmVUdTc3pjS0l0aVNqaTdPdDFGTkhzT3hXUGR6c3MyLUdfUkxKTVlwbVNvRDh1VXlITm83a1BPTlAtN2VKa3phYl9QUEloLW9obDBGLUs2WGo0bmFybG9SdXVrdDJ0eHk4TXM3azJkX3Q4TVRhZjJJWFJOeUhuYW5OTWZYSi1wR1c3dXFtNXc?oc=5",
+  "outlet": "Facebook",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-01T15:33:05.000Z",
+  "place": "Genting Highlands",
+  "area": "Genting Highlands, Bentong",
+  "lat": 3.4237,
+  "lng": 101.7934,
+  "precision": "area"
  }
 ]
