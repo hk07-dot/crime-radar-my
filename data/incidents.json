@@ -10507,5 +10507,33 @@
   "lat": 2.1943,
   "lng": 102.2487,
   "precision": "area"
+ },
+ {
+  "type": "break_in",
+  "title": "Tiga lelaki disyaki terbabit 18 kes pecah masuk sekolah ditahan",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444650/tiga-lelaki-disyaki-terbabit-18-kes-pecah-masuk-sekolah-ditahan",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T13:20:45.000Z",
+  "place": "Ipoh",
+  "area": "Majlis Bandaraya Ipoh, Kinta",
+  "lat": 4.5987,
+  "lng": 101.09,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Dalang utama 18 kes pecah sekolah akhirnya dicekup polis",
+  "link": "https://www.sinarharian.com.my/article/807439/berita/semasa/dalang-utama-18-kes-pecah-sekolah-akhirnya-dicekup-polis",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T12:58:00.000Z",
+  "place": "Kuala Kangsar",
+  "area": "Kuala Kangsar, Perak",
+  "lat": 4.7721,
+  "lng": 100.9409,
+  "precision": "town"
  }
 ]
