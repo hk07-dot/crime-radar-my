@@ -2863,41 +2863,6 @@
   "precision": "area"
  },
  {
-  "type": "robbery",
-  "title": "Dua minggu ‘intip’ rumah sebelum samun warga emas",
-  "link": "https://www.kosmo.com.my/2026/10/02/dua-minggu-intip-rumah-sebelum-samun-warga-emas/",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-02T07:00:00.000Z",
-  "place": "Taman Seri Jerai, Gurun",
-  "area": "Taman Seri Jerai, Gurun",
-  "lat": 5.8034,
-  "lng": 100.4799,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Ilmu bekas pekerja kontraktor 'buka jalan' tujuh geng curi kabel di Nilai",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPelhueVNTNDFDM1o3VGZsMmpGclEtOEFrbnlNbXRwT0ZDQVFrck4xVE9NTlBsYlJsUEM1aWE5Y0FHSEh6cUVJS0YxT2xEYUYwb09kUHg3YnZ3VnpROFJHREFBMnc3Slc0Vmlydk1VSUdOV2xiRlJxLUVXSTVSZDMtWFNoY0tXSDdRRHFzdF9COUJGamdzS1o0ZXNUeEtwV0hMR0NQaW52SC1GVjlzbHd1dU5odHRxS1RZWkhmOEpWbU1fWlZzdnZxUS1yalFrSFRJQWfSAcQBQVVfeXFMTU05bmp6X2tJVzF4dXlJYUkwNjRNZ3NaRjBWcnNJMEtQOVQwR2ZhaFE1dGtYaVVxcURYZ1RPUXhHR0RoM3U2dGdvNmVmdlEtTllvcUlpVnhuaDluOXFvWUJfVVREa3hoTWhDTGRqWlQtdnNsZVd1WTk4NTk1VVFtVjJoMzNPc2lWVWJxTnRsVk04WEZSYktGOWNlM2d0MEhGYmxqMWk1SVRwVkQ4V05HWVZIcEVXUFR6cDRQQ2d5bEdYMGxTbg?oc=5",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-02T07:00:00.000Z",
-  "place": "Nilai",
-  "area": "Nilai, Seremban",
-  "lat": 2.8021,
-  "lng": 101.7982,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Sinar Harian",
-    "link": "https://www.sinarharian.com.my/article/798710/berita/semasa/tujuh-geng-curi-kabel-tumpas-remaja-17-tahun-antara-ditahan",
-    "title": "Tujuh geng curi kabel tumpas, remaja 17 tahun antara ditahan"
-   }
-  ]
- },
- {
   "type": "murder",
   "title": "Nine-year-old boy killed in suspected crocodile attack in Kudat",
   "link": "https://www.malaymail.com/news/malaysia/2026/11/11/nine-year-old-boy-killed-in-suspected-crocodile-attack-in-kudat/242892",
@@ -6053,20 +6018,6 @@
   "area": "Yong Peng, Batu Pahat",
   "lat": 2.0132,
   "lng": 103.0571,
-  "precision": "area"
- },
- {
-  "type": "scam",
-  "title": "Pesara rugi RM237,000 diperdaya scam menyamar pihak",
-  "link": "https://www.astroawani.com/video/pesara-rugi-rm237000-diperdaya-scam-menyamar-pihak",
-  "outlet": "Astro Awani",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-02T07:00:00.000Z",
-  "place": "Perak Tengah",
-  "area": "Perak Tengah, Perak",
-  "lat": 4.25,
-  "lng": 100.9167,
   "precision": "area"
  },
  {
@@ -9917,7 +9868,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/04/bukit-aman-hunt-continues-for-suspected-mastermind-of-rm156m-rmaf-linked-drug-syndicate-as-arrests-hit-24/245828",
+    "title": "Bukit Aman: Hunt continues for suspected mastermind of RM156m RMAF-linked drug syndicate as arrests hit 24"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -10195,6 +10153,20 @@
   "source": "news",
   "verified": true,
   "publishedAt": "2026-12-03T23:00:00.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Man killed in suspected debt dispute in Gombak, injured suspect arrested",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/04/man-killed-in-suspected-debt-dispute-in-gombak-injured-suspect-arrested/245825",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T00:32:00.000Z",
   "place": "Kuala Lumpur",
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
