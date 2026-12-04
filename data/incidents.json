@@ -10493,5 +10493,19 @@
   "lat": 6.1,
   "lng": 102.1061,
   "precision": "area"
+ },
+ {
+  "type": "vandalism",
+  "title": "Lelaki mabuk pecah pintu kaca utama hotel didenda RM2,000",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444628/lelaki-mabuk-pecah-pintu-kaca-utama-hotel-didenda-rm2000",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T11:59:36.000Z",
+  "place": "Bandaraya Melaka",
+  "area": "Bandaraya Melaka, Melaka Tengah",
+  "lat": 2.1943,
+  "lng": 102.2487,
+  "precision": "area"
  }
 ]
