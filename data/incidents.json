@@ -10415,6 +10415,83 @@
   "area": "Kampung Pasir Mas, Kota Bharu",
   "lat": 6.0353,
   "lng": 102.1492,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/04/mb-kelantan-sihat-cedera-tidak-serius-selepas-diserang/?utm_source=rss&utm_medium=rss&utm_campaign=mb-kelantan-sihat-cedera-tidak-serius-selepas-diserang",
+    "title": "MB Kelantan sihat, cedera tidak serius selepas diserang"
+   }
+  ]
+ },
+ {
+  "type": "murder",
+  "title": "Woman killed in crash with turning pickup truck",
+  "link": "https://www.sarawaktribune.com/woman-killed-in-crash-with-turning-pickup-truck/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T09:56:42.000Z",
+  "place": "KM434, Saratok",
+  "area": "Saratok, Bahagian Betong",
+  "lat": 1.7408,
+  "lng": 111.3374,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Suspek kebas rim, tayar ditahan di Skudai",
+  "link": "https://www.kosmo.com.my/2026/12/04/suspek-kebas-rim-tayar-ditahan-di-skudai/?utm_source=rss&utm_medium=rss&utm_campaign=suspek-kebas-rim-tayar-ditahan-di-skudai",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T09:56:17.000Z",
+  "place": "Skudai, Johor Bahru",
+  "area": "Skudai, Iskandar Puteri",
+  "lat": 1.537,
+  "lng": 103.6621,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Lelaki serang MB Kelantan positif ganja",
+  "link": "https://www.kosmo.com.my/2026/12/04/lelaki-serang-mb-kelantan-positif-ganja/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-serang-mb-kelantan-positif-ganja",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T09:36:53.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Serang MB Kelantan: Lelaki positif dadah, direman empat hari",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444572/serang-mb-kelantan-lelaki-positif-dadah-direman-empat-hari",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T09:25:06.000Z",
+  "place": "Kota Bharu",
+  "area": "Kota Bharu, Kelantan",
+  "lat": 6.1248,
+  "lng": 102.2378,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Tendang MB Kelantan: Suspek positif ganja direman empat hari",
+  "link": "https://www.sinarharian.com.my/article/807413/berita/semasa/tendang-mb-kelantan-suspek-positif-ganja-direman-empat-hari",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T09:02:00.000Z",
+  "place": "Kampung Meranti",
+  "area": "Meranti, Pasir Mas",
+  "lat": 6.1,
+  "lng": 102.1061,
   "precision": "area"
  }
 ]

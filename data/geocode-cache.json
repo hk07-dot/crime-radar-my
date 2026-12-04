@@ -3764,5 +3764,27 @@
   "kind": "suburb"
  },
  "area4:june 2024": null,
- "area4:rajiv gandhi international airport, serdang": null
+ "area4:rajiv gandhi international airport, serdang": null,
+ "area4:km434, saratok": {
+  "lat": 1.7408,
+  "lng": 111.3374,
+  "label": "Saratok, Bahagian Betong",
+  "kind": "town"
+ },
+ "area4:skudai, johor bahru": {
+  "lat": 1.537,
+  "lng": 103.6621,
+  "label": "Skudai, Iskandar Puteri",
+  "kind": "town"
+ },
+ "area4:surau maahad tahfiz daril ulum, kampung meranti, petaling jaya": null,
+ "area4:surau maahad tahfiz daril ulum, kampung meranti": null,
+ "area4:surau maahad tahfiz daril ulum, petaling jaya": null,
+ "area4:surau maahad tahfiz daril ulum": null,
+ "area4:kampung meranti": {
+  "lat": 6.1,
+  "lng": 102.1061,
+  "label": "Meranti, Pasir Mas",
+  "kind": "village"
+ }
 }
