@@ -10497,6 +10497,11 @@
     "outlet": "Free Malaysia Today",
     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/04/3-men-nabbed-over-school-break-ins-and-thefts",
     "title": "3 men nabbed over school break-ins and thefts"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/05/three-suspects-nabbed-over-school-burglaries-in-ipoh-kuala-kangsar-sungai-siput/245998",
+    "title": "Three suspects nabbed over school burglaries in Ipoh, Kuala Kangsar, Sungai Siput"
    }
   ]
  },
@@ -10534,5 +10539,19 @@
     "title": "Kontraktor elektrik diserang lelaki bersenjatakan pisau pemotong daging"
    }
   ]
+ },
+ {
+  "type": "murder",
+  "title": "NST CRIME WATCH: SPM paper leak, RM14.1 million jewellery heist and murder among major crimes",
+  "link": "https://www.nst.com.my/amp/news/nation/2026/12/1592589/nst-crime-watch-spm-paper-leak-rm141-million-jewellery-heist-and-murder",
+  "outlet": "NST Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-04T23:01:00.000Z",
+  "place": "Puchong",
+  "area": "Puchong, Majlis Bandaraya Subang Jaya",
+  "lat": 3.0342,
+  "lng": 101.617,
+  "precision": "area"
  }
 ]
