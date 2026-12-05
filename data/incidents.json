@@ -10687,5 +10687,19 @@
   "lat": 5.6435,
   "lng": 100.487,
   "precision": "town"
+ },
+ {
+  "type": "robbery",
+  "title": "Three nabbed in connection with Nov 27 goldsmith robbery in Kajang",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYzVVbmhVUjdKc3Ftd21fSURZaU5qRWtnbnFwYnpXek1sTWFvajE1T0l6Rm9wUGhjSGV1R2ZzX1RiLTRpaThnWE83emtlYzFTcEptV1RySVR4aDNHSDBpR1JaMWhmc205UXpocVNSOWQ0V1gwZVBlcExXaGc1WTloelRheFZ0aXJTR3p1NDVLSXdlX21DdHF6cHByWUNtUlJsQTJyVTBQN2xndkwyd2dPdnRPTUdlRjA?oc=5",
+  "outlet": "The Star",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T14:42:00.000Z",
+  "place": "Kajang",
+  "area": "Majlis Perbandaran Kajang, Hulu Langat",
+  "lat": 2.9948,
+  "lng": 101.7897,
+  "precision": "area"
  }
 ]
