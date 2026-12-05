@@ -10641,6 +10641,13 @@
   "area": "Wangsa Maju, Kuala Lumpur",
   "lat": 3.2024,
   "lng": 101.7395,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1444987/tiga-suspek-curi-kabel-pecut-lari-selepas-dikejar-penunggang-motosikal",
+    "title": "Tiga suspek curi kabel pecut lari selepas dikejar penunggang motosikal"
+   }
+  ]
  }
 ]
