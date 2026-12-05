@@ -3834,5 +3834,11 @@
   "lng": 103.7525,
   "label": "Kampung Melayu Majidee, Pandan",
   "kind": "neighbourhood"
+ },
+ "area4:jalan 4": {
+  "lat": 3.1804,
+  "lng": 101.7607,
+  "label": "Jalan 4, Taman Sri Ukay",
+  "kind": "residential"
  }
 }

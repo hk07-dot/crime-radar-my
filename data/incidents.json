@@ -10600,5 +10600,19 @@
   "lat": 3.0989,
   "lng": 101.6454,
   "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Tular dikejar sekumpulan penunggang motosikal, tiga suspek curi kabel diburu polis",
+  "link": "https://www.sinarharian.com.my/article/807521/berita/semasa/tular-dikejar-sekumpulan-penunggang-motosikal-tiga-suspek-curi-kabel-diburu-polis",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T08:54:00.000Z",
+  "place": "Jalan 4",
+  "area": "Jalan 4, Taman Sri Ukay",
+  "lat": 3.1804,
+  "lng": 101.7607,
+  "precision": "area"
  }
 ]
