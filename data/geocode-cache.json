@@ -3828,5 +3828,11 @@
   "lng": 100.4305,
   "label": "Batu Kawan, Seberang Perai Selatan",
   "kind": "town"
+ },
+ "area4:majidee": {
+  "lat": 1.5111,
+  "lng": 103.7525,
+  "label": "Kampung Melayu Majidee, Pandan",
+  "kind": "neighbourhood"
  }
 }

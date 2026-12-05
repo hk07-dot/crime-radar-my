@@ -10586,5 +10586,19 @@
   "lat": 5.2626,
   "lng": 100.4305,
   "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Pecah masuk rumah Undang: Tindakan polis berdasarkan undang-undang",
+  "link": "https://www.utusan.com.my/nasional/2026/12/pecah-masuk-rumah-undang-tindakan-polis-berdasarkan-undang-undang/?utm_source=rss&utm_medium=rss&utm_campaign=pecah-masuk-rumah-undang-tindakan-polis-berdasarkan-undang-undang",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T07:55:08.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
  }
 ]
