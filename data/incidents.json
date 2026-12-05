@@ -10572,5 +10572,19 @@
   "lat": 2.9995,
   "lng": 101.6642,
   "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Foreign worker killed after drill rod slips from sling at construction site",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/05/foreign-worker-killed-after-drill-rod-slips-from-sling-at-construction-site/246028",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T03:29:00.000Z",
+  "place": "Batu Kawan",
+  "area": "Batu Kawan, Seberang Perai Selatan",
+  "lat": 5.2626,
+  "lng": 100.4305,
+  "precision": "town"
  }
 ]

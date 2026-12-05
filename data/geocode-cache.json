@@ -3822,5 +3822,11 @@
  "area4:pasar pudu, nst crime watch": null,
  "area4:puchong, nst crime watch": null,
  "area4:apartment indah jaya, sandangkan": null,
- "area4:west bank": null
+ "area4:west bank": null,
+ "area4:batu kawan": {
+  "lat": 5.2626,
+  "lng": 100.4305,
+  "label": "Batu Kawan, Seberang Perai Selatan",
+  "kind": "town"
+ }
 }
