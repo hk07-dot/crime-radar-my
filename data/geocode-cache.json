@@ -3840,5 +3840,13 @@
   "lng": 101.7607,
   "label": "Jalan 4, Taman Sri Ukay",
   "kind": "residential"
+ },
+ "area4:jalan 4, wangsa maju": null,
+ "area4:wangsa maju, petaling jaya": null,
+ "area4:wangsa maju": {
+  "lat": 3.2024,
+  "lng": 101.7395,
+  "label": "Wangsa Maju, Kuala Lumpur",
+  "kind": "suburb"
  }
 }
