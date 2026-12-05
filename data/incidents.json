@@ -10502,6 +10502,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/05/three-suspects-nabbed-over-school-burglaries-in-ipoh-kuala-kangsar-sungai-siput/245998",
     "title": "Three suspects nabbed over school burglaries in Ipoh, Kuala Kangsar, Sungai Siput"
+   },
+   {
+    "outlet": "Astro Awani",
+    "link": "https://www.astroawani.com/berita-malaysia/tiga-lelaki-aktif-pecah-samun-sekolah-ditahan",
+    "title": "Tiga lelaki aktif pecah, samun sekolah ditahan"
    }
   ]
  },
@@ -10552,6 +10557,20 @@
   "area": "Puchong, Majlis Bandaraya Subang Jaya",
   "lat": 3.0342,
   "lng": 101.617,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Lelaki Guna Pisau Serang Pekerja Sabah Electricity Potong Sambungan Meter #MGFlash Seorang lelaki bertindak menyerang pekerjaSabah Electricity (SE) menggunakan pisau ketika mangsa melakukan kerja memotong sambungan meter elektrik di Apartment Indah Jaya, Sandangkan, kelmarin. #malaysiagazette #seranganpisau #sabahelectricity",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZTg2TzJTOWlodkpaM2QzRVFfcGhNODF0WVdQVmZOZDRCMHVsaWxXOUdOek1aampnc1otaW9oU3BYTjVXYWNMbXlnRHFvSENfZGtoSlNZOVNZWlpMZUc5RGZ0LVRLLXpjVTZSYjl6Wlk3TEVEN0xxY1RBVTVJMFk3TjVVN1ZjWVhydkVxemFiSGxXVlRIclZoRDFKSk5WbDB1bUJWeWdrZk1WZndqUmFIa3N2VlFTZzA5TlVnZEFTQzdqTVF0Z29IeTJHNUZvVWloaWpCX1p0SVpveU94QWc?oc=5",
+  "outlet": "Facebook",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T02:18:50.000Z",
+  "place": "Apartment Indah Jaya",
+  "area": "Pangsapuri Sri Indah, Taman Lestari Perdana",
+  "lat": 2.9995,
+  "lng": 101.6642,
   "precision": "area"
  }
 ]
