@@ -10244,12 +10244,17 @@
   "area": "Pasir Mas, Kelantan",
   "lat": 6.0081,
   "lng": 102.0925,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/04/mb-kelantan-diserang-penagih-dadah-lepas-solat-maghrib/?utm_source=rss&utm_medium=rss&utm_campaign=mb-kelantan-diserang-penagih-dadah-lepas-solat-maghrib",
     "title": "MB Kelantan diserang penagih dadah lepas solat maghrib"
+   },
+   {
+    "outlet": "Astro Awani",
+    "link": "https://www.astroawani.com/video/suspek-serang-mb-kelantan-direman-empat-hari",
+    "title": "Suspek serang MB Kelantan direman empat hari"
    }
   ]
  },
@@ -10654,5 +10659,33 @@
     "title": "3 lelaki naik Honda Stream diburu polis, curi kabel di Wangsa Maju"
    }
   ]
+ },
+ {
+  "type": "robbery",
+  "title": "Tiga lelaki ditahan kes samun kedai emas",
+  "link": "https://www.sinarharian.com.my/article/807536/berita/semasa/tiga-lelaki-ditahan-kes-samun-kedai-emas",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T14:36:00.000Z",
+  "place": "Bandar Teknologi Kajang",
+  "area": "Bandar Teknologi Kajang, Semenyih",
+  "lat": 2.9692,
+  "lng": 101.8234,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Peluang kerja terhad punca penagihan dadah tinggi di sesetengah negeri",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445050/peluang-kerja-terhad-punca-penagihan-dadah-tinggi-di-sesetengah-negeri",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T14:01:35.000Z",
+  "place": "Sungai Petani",
+  "area": "Sungai Petani, Kuala Muda",
+  "lat": 5.6435,
+  "lng": 100.487,
+  "precision": "town"
  }
 ]
