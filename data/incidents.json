@@ -977,55 +977,6 @@
   "precision": "town"
  },
  {
-  "type": "assault",
-  "title": "Bedridden mother, 70, fatally stabbed by daughter; 49-year-old charged in Malaysia",
-  "link": "https://www.asiaone.com/malaysia/malaysia-daughter-charged-fatal-stabbing-bedridden-mother",
-  "outlet": "AsiaOne.com",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-03T07:00:00.000Z",
-  "place": "Menglembu, Ipoh",
-  "area": "Menglembu, Majlis Bandaraya Ipoh",
-  "lat": 4.5704,
-  "lng": 101.0413,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1417999/suri-rumah-didakwa-bunuh-ibu",
-    "title": "Suri rumah didakwa bunuh ibu"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "“Geng Lobo” dan “Geng Man Che Lah” curi Kabel TM tumpas",
-  "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/geng-lobo-dan-geng-man-che-lah-curi-kabel-tm-tumpas/",
-  "outlet": "Portal Berita RTM",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-03T07:00:00.000Z",
-  "place": "Alor Setar",
-  "area": "Alor Setar, Kota Setar",
-  "lat": 6.1232,
-  "lng": 100.3684,
-  "precision": "town"
- },
- {
-  "type": "theft",
-  "title": "Tiga lelaki ditahan disyaki curi kabel di Kampung Siol Kandis",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanZXVElzeVJlOWpHTk43QVdqYjJtamhYQVk0ZzVDVGhUbHhTTURzLW1jemoyM1JFc3kyRjRjODNXZlVRSGFrUVNvd3hUdDd0YllqRG9xZHVvdXI3WnhsTFJ6c05hc3c3cXpjOTVEbVdWODZnNWpnTHBFNDVWUVZHdlBXLU5nd2hBV2tuZnlyUHNoaVJ5YlMtQkJjNi1sRU0?oc=5",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-03T07:00:00.000Z",
-  "place": "Kampung Siol Kandis",
-  "area": "Jalan Kampung Siol Kandis, Petra Jaya",
-  "lat": 1.5772,
-  "lng": 110.359,
-  "precision": "area"
- },
- {
   "type": "theft",
   "title": "Kes dera: Amah didakwa curi, rosakkan barang",
   "link": "https://www.sinarharian.com.my/article/801593/berita/semasa/kes-dera-amah-didakwa-curi-rosakkan-barang",
