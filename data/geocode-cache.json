@@ -3849,5 +3849,13 @@
   "label": "Wangsa Maju, Kuala Lumpur",
   "kind": "suburb"
  },
- "area4:nepali": null
+ "area4:nepali": null,
+ "area4:kajang, kuala lumpur": null,
+ "area4:bukit payong, marang, petaling jaya": null,
+ "area4:bukit payong, marang": {
+  "lat": 5.2335,
+  "lng": 103.1013,
+  "label": "Bukit Payong, Marang",
+  "kind": "town"
+ }
 }
