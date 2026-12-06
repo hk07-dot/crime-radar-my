@@ -10090,7 +10090,14 @@
   "area": "Johor Bahru, Johor",
   "lat": 1.4582,
   "lng": 103.7649,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "联合早报",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1l5d3d1NnY4U24ySTh5RmQyVjVEc3lnMGxMQjFocU4xcEVwWHpmdVctN0piRzNGYVhMUkp4dzJyeGpJN2lmNTd1Wm1laFQ2aEItVm5QQ2tNUmNybWlVMUxodWgxckN6azZkbldtVUtieHlNd2NEeGtaM1ZiSkQ0aFd2RVZhaU5HTmtsdHdLNTU4UElfMHBrbUFiSU5Dd1RzYlVuM3d5c21OdlVHZUE?oc=5",
+    "title": "Theft of all four wheels from car at Johor Bahru’s Mid Valley Southkey worries Singapore motorists"
+   }
+  ]
  },
  {
   "type": "police_case",

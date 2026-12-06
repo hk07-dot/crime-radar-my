@@ -3899,5 +3899,9 @@
   "lng": 101.6156,
   "label": "Jalan Damansara, Taman Tun Dr Ismail",
   "kind": "residential"
- }
+ },
+ "area4:bukit": null,
+ "area4:tpo": null,
+ "area4:kepulauan truong sa, tpo": null,
+ "area4:kampung gajah": null
 }
