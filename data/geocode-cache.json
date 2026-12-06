@@ -3926,5 +3926,11 @@
   "lng": 101.781,
   "label": "Bandar Baru Bangi, Majlis Perbandaran Kajang",
   "kind": "town"
+ },
+ "area4:kampung cheras baru": {
+  "lat": 3.1103,
+  "lng": 101.7485,
+  "label": "Kampung Cheras Baru, Ampang",
+  "kind": "hamlet"
  }
 }
