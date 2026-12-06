@@ -10634,6 +10634,11 @@
     "outlet": "Newswav",
     "link": "https://newswav.com/article/suspek-tumbuk-imam-positif-dadah-tiada-kaitan-dengan-ajaran-sesat-A2612_dSJjSf",
     "title": "Suspek tumbuk imam positif dadah, tiada kaitan dengan ajaran sesat"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/06/empat-tahun-jual-air-ketum-baru-kantoi-sebungkus-rm10/?utm_source=rss&utm_medium=rss&utm_campaign=empat-tahun-jual-air-ketum-baru-kantoi-sebungkus-rm10",
+    "title": "Empat tahun jual air ketum baru kantoi, sebungkus RM10"
    }
   ]
  },
@@ -10843,6 +10848,20 @@
   "area": "Marudi, Bahagian Miri",
   "lat": 4.1766,
   "lng": 114.3605,
+  "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Remaja 14 tahun dibaham buaya ketika mandi bersama keluarga",
+  "link": "https://www.kosmo.com.my/2026/12/06/remaja-14-tahun-dibaham-buaya-ketika-mandi-bersama-keluarga/?utm_source=rss&utm_medium=rss&utm_campaign=remaja-14-tahun-dibaham-buaya-ketika-mandi-bersama-keluarga",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T14:40:05.000Z",
+  "place": "Lahad Datu",
+  "area": "Lahad Datu, Bahagian Tawau",
+  "lat": 5.1155,
+  "lng": 118.4306,
   "precision": "town"
  }
 ]
