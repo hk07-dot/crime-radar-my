@@ -3865,5 +3865,13 @@
   "kind": "quarter"
  },
  "area4:mukim tanyong mas, ran": null,
- "area4:mukim tanyong mas": null
+ "area4:mukim tanyong mas": null,
+ "area4:kampung baru subang": {
+  "lat": 3.1382,
+  "lng": 101.5362,
+  "label": "Kampung Baru Subang, Shah Alam",
+  "kind": "hamlet"
+ },
+ "area4:bukit payung mosque, marang": null,
+ "area4:bukit payung mosque": null
 }

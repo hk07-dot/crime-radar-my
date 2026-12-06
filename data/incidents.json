@@ -10493,6 +10493,11 @@
     "outlet": "Malaysia Tribune",
     "link": "https://malaysiatribune.news/tiga-lelaki-ditahan-kes-samun-kedai-emas-rugi-rm280000/",
     "title": "Tiga lelaki ditahan kes samun kedai emas rugi RM280,000"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/06/three-raids-across-two-states-net-suspects-in-rm280000-kajang-goldsmith-robbery/246139",
+    "title": "Three raids across two states net suspects in RM280,000 Kajang goldsmith robbery"
    }
   ]
  },
@@ -10559,5 +10564,61 @@
   "lat": 5.2335,
   "lng": 103.1013,
   "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "SPM candidate among two dead in suspected head-on motorcycle collision in Dungun",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/06/spm-candidate-among-two-dead-in-suspected-head-on-motorcycle-collision-in-dungun/246150",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T02:05:00.000Z",
+  "place": "Dungun",
+  "area": "Dungun, Terengganu",
+  "lat": 4.7644,
+  "lng": 103.4184,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Suspek edar dadah guna aset TUDM selesai reman kedua",
+  "link": "https://www.utusan.com.my/nasional/jenayah/2026/12/suspek-edar-dadah-guna-aset-tudm-selesai-reman-kedua/?utm_source=rss&utm_medium=rss&utm_campaign=suspek-edar-dadah-guna-aset-tudm-selesai-reman-kedua",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T01:55:10.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Polis cari suspek kes bunuh",
+  "link": "https://www.sinarharian.com.my/article/807568/berita/semasa/polis-cari-suspek-kes-bunuh",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T01:39:00.000Z",
+  "place": "Kampung Baru Subang",
+  "area": "Kampung Baru Subang, Shah Alam",
+  "lat": 3.1382,
+  "lng": 101.5362,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Unhappy with Quranic recitation, man allegedly punches imam at Terengganu mosque, police say",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/06/unhappy-with-quranic-recitation-man-allegedly-punches-imam-at-terengganu-mosque-police-say/246134",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T01:07:00.000Z",
+  "place": "Marang",
+  "area": "Marang, Terengganu",
+  "lat": 5.1667,
+  "lng": 103.1667,
+  "precision": "town"
  }
 ]
