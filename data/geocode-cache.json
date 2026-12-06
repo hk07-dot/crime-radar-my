@@ -3932,5 +3932,26 @@
   "lng": 101.7485,
   "label": "Kampung Cheras Baru, Ampang",
   "kind": "hamlet"
+ },
+ "area4:kuala penyu, beaufort": null,
+ "area4:kuala penyu": {
+  "lat": 5.4402,
+  "lng": 115.4949,
+  "label": "Kuala Penyu, Bahagian Pedalaman",
+  "kind": "county"
+ },
+ "area4:marudi": {
+  "lat": 4.1766,
+  "lng": 114.3605,
+  "label": "Marudi, Bahagian Miri",
+  "kind": "county"
+ },
+ "area4:quartararo burglary": null,
+ "area4:andorra, quartararo burglary": null,
+ "area4:andorra": {
+  "lat": 3.0271,
+  "lng": 101.5368,
+  "label": "Pangsapuri Andorra, Seksyen 25",
+  "kind": "residential"
  }
 }

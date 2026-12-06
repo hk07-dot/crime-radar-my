@@ -10809,7 +10809,40 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445466/polis-siasat-kes-curi-kabel-di-bandar-baru-bangi-sahkan-sudah-terima",
     "title": "Polis siasat kes curi kabel di Bandar Baru Bangi, sahkan sudah terima laporan"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jVXBvTFVCUzVMa3VwS0pRSEhXSjRnam1SM1U5S08tYzcwSm12UkVWdDlhYWJ6clVGRXZqNnBXNjM2cmFYbXYtS2VINzRxMkFfdTJhVnhaUzh1N2Q0UHc?oc=5",
+    "title": "Polis siasat kes curi kabel di Bandar Baru Bangi, sahkan sudah terima laporan"
    }
   ]
+ },
+ {
+  "type": "police_case",
+  "title": "Polis buru suspek pecah tabung masjid di Kuala Penyu",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445498/polis-buru-suspek-pecah-tabung-masjid-di-kuala-penyu",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T16:43:41.000Z",
+  "place": "Kuala Penyu",
+  "area": "Kuala Penyu, Bahagian Pedalaman",
+  "lat": 5.4402,
+  "lng": 115.4949,
+  "precision": "area"
+ },
+ {
+  "type": "shooting",
+  "title": "Guru besar SK Sungai Setapang maut dalam kejadian tembakan",
+  "link": "https://utusansarawak.com.my/guru-besar-sk-sungai-setapang-maut-dalam-kejadian-tembakan/?utm_source=rss&utm_medium=rss&utm_campaign=guru-besar-sk-sungai-setapang-maut-dalam-kejadian-tembakan",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T16:04:32.000Z",
+  "place": "Marudi",
+  "area": "Marudi, Bahagian Miri",
+  "lat": 4.1766,
+  "lng": 114.3605,
+  "precision": "town"
  }
 ]
