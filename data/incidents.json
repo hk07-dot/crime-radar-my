@@ -10769,5 +10769,19 @@
   "lat": 2.9474,
   "lng": 101.846,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Aksi meniarap, zig-zag bawa padah, dua lelaki ditahan",
+  "link": "https://www.kosmo.com.my/2026/12/06/aksi-meniarap-zig-zag-bawa-padah-dua-lelaki-ditahan/?utm_source=rss&utm_medium=rss&utm_campaign=aksi-meniarap-zig-zag-bawa-padah-dua-lelaki-ditahan",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T09:51:33.000Z",
+  "place": "Port Dickson",
+  "area": "Port Dickson, Negeri Sembilan",
+  "lat": 2.5262,
+  "lng": 101.8106,
+  "precision": "town"
  }
 ]

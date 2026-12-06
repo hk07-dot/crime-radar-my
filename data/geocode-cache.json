@@ -3907,5 +3907,12 @@
  "area4:jalan sungai lalang": null,
  "area4:jalan sungai lalang, semenyih": null,
  "area4:jalan sungai lalang, semenyih, kajang": null,
- "area4:jalan sungai lalang, kajang": null
+ "area4:jalan sungai lalang, kajang": null,
+ "area4:port dickson": {
+  "lat": 2.5262,
+  "lng": 101.8106,
+  "label": "Port Dickson, Negeri Sembilan",
+  "kind": "city"
+ },
+ "area4:lebuh raya seremban-port dickson": null
 }
