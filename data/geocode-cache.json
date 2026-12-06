@@ -3914,5 +3914,17 @@
   "label": "Port Dickson, Negeri Sembilan",
   "kind": "city"
  },
- "area4:lebuh raya seremban-port dickson": null
+ "area4:lebuh raya seremban-port dickson": null,
+ "area4:bandar baru bangi": {
+  "lat": 2.9541,
+  "lng": 101.781,
+  "label": "Bandar Baru Bangi, Majlis Perbandaran Kajang",
+  "kind": "town"
+ },
+ "area4:bandar baru bangi, kajang": {
+  "lat": 2.9541,
+  "lng": 101.781,
+  "label": "Bandar Baru Bangi, Majlis Perbandaran Kajang",
+  "kind": "town"
+ }
 }

@@ -10783,5 +10783,26 @@
   "lat": 2.5262,
   "lng": 101.8106,
   "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Polis siasat kes curi kabel di Bandar Baru Bangi",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnEzNGJneXd0b0syRDBYQjZjc1J2QWhoanVGVGhyOGhyNTN6c0duRVdLLVR0ZlU1cVY3c0R5UXA3aHJOWUlxOW9fTnFSZUx5OW9rdFZodmtuUnplSmxfd25JSTdfcHo1NENmTFR2d29zemhyMlNFdkhwRHR4bE1DcVd4cnpkRWd6dHJJ?oc=5",
+  "outlet": "Buletin TV3",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T14:05:19.000Z",
+  "place": "Bandar Baru Bangi",
+  "area": "Bandar Baru Bangi, Majlis Perbandaran Kajang",
+  "lat": 2.9541,
+  "lng": 101.781,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445466/polis-siasat-kes-curi-kabel-di-bandar-baru-bangi-sahkan-sudah-terima",
+    "title": "Polis siasat kes curi kabel di Bandar Baru Bangi, sahkan sudah terima laporan"
+   }
+  ]
  }
 ]
