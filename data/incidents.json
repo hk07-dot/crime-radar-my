@@ -10723,6 +10723,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/807638/berita/semasa/kedai-makan-jadi-pusat-jual-air-ketum-sejak-empat-tahun-terbongkar",
     "title": "Kedai makan jadi pusat jual air ketum sejak empat tahun terbongkar"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445538/aadk-gempur-kedai-ketum",
+    "title": "AADK gempur kedai ketum"
    }
   ]
  },
@@ -10862,6 +10867,20 @@
   "area": "Lahad Datu, Bahagian Tawau",
   "lat": 5.1155,
   "lng": 118.4306,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "'Pandu-lalu' air ketum jana RM130k sebulan",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445542/pandu-lalu-air-ketum-jana-rm130k-sebulan",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T23:05:30.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
   "precision": "town"
  }
 ]
