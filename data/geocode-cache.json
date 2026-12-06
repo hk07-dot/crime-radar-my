@@ -3881,5 +3881,23 @@
   "lng": 101.534,
   "label": "Paya Jaras Hilir, Sungai Buloh",
   "kind": "hamlet"
+ },
+ "area4:asajaya": {
+  "lat": 1.5422,
+  "lng": 110.6127,
+  "label": "Asajaya, Bahagian Samarahan",
+  "kind": "town"
+ },
+ "area4:bukit katil, ayer keroh": {
+  "lat": 2.2292,
+  "lng": 102.2984,
+  "label": "Bukit Katil, Ayer Keroh",
+  "kind": "quarter"
+ },
+ "area4:jalan damansara, taman tun, kuala lumpur": {
+  "lat": 3.1535,
+  "lng": 101.6156,
+  "label": "Jalan Damansara, Taman Tun Dr Ismail",
+  "kind": "residential"
  }
 }

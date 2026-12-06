@@ -10693,5 +10693,33 @@
   "lat": 3.1929,
   "lng": 101.534,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Dirempuh SUV, penunggang motosikal tercampak 45 meter",
+  "link": "https://www.kosmo.com.my/2026/12/06/dirempuh-suv-penunggang-motosikal-tercampak-45-meter/?utm_source=rss&utm_medium=rss&utm_campaign=dirempuh-suv-penunggang-motosikal-tercampak-45-meter",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T05:48:04.000Z",
+  "place": "Bukit Katil, Ayer Keroh",
+  "area": "Bukit Katil, Ayer Keroh",
+  "lat": 2.2292,
+  "lng": 102.2984,
+  "precision": "area"
+ },
+ {
+  "type": "robbery",
+  "title": "Buruh Rohingya didakwa rompak rumah Datuk Razif Sidek",
+  "link": "https://www.astroawani.com/berita-malaysia/buruh-rohingya-didakwa-rompak-rumah-datuk-razif-sidek",
+  "outlet": "Astro Awani",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T20:33:16.000Z",
+  "place": "Jalan Damansara, Taman Tun, Kuala Lumpur",
+  "area": "Jalan Damansara, Taman Tun Dr Ismail",
+  "lat": 3.1535,
+  "lng": 101.6156,
+  "precision": "area"
  }
 ]
