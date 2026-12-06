@@ -3873,5 +3873,13 @@
   "kind": "hamlet"
  },
  "area4:bukit payung mosque, marang": null,
- "area4:bukit payung mosque": null
+ "area4:bukit payung mosque": null,
+ "area4:masjid bukit payong": null,
+ "area4:marang, kuala berang": null,
+ "area4:paya jaras hilir": {
+  "lat": 3.1929,
+  "lng": 101.534,
+  "label": "Paya Jaras Hilir, Sungai Buloh",
+  "kind": "hamlet"
+ }
 }

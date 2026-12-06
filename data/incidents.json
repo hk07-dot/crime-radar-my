@@ -10657,6 +10657,41 @@
   "area": "Kuala Berang, Terengganu",
   "lat": 5.0743,
   "lng": 103.0172,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/06/man-accused-of-punching-terengganu-imam-over-quran-recitation-remanded-until-dec-9/246177",
+    "title": "Man accused of punching Terengganu imam over Quran recitation remanded until Dec 9"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Minum ketum cara dine-in",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1445222/minum-ketum-cara-dine",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T04:00:25.000Z",
+  "place": "Cheras",
+  "area": "Cheras, Kuala Lumpur",
+  "lat": 3.0992,
+  "lng": 101.7374,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Lari dari pemeriksaan polis, suspek tinggalkan kereta selepas terbabas",
+  "link": "https://www.sinarharian.com.my/article/807577/berita/semasa/lari-dari-pemeriksaan-polis-suspek-tinggalkan-kereta-selepas-terbabas",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T03:46:00.000Z",
+  "place": "Paya Jaras Hilir",
+  "area": "Paya Jaras Hilir, Sungai Buloh",
+  "lat": 3.1929,
+  "lng": 101.534,
+  "precision": "area"
  }
 ]
