@@ -10618,7 +10618,14 @@
   "area": "Petaling Jaya, Petaling",
   "lat": 3.0989,
   "lng": 101.6454,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/suspek-tumbuk-imam-positif-dadah-tiada-kaitan-dengan-ajaran-sesat/?utm_source=rss&utm_medium=rss&utm_campaign=suspek-tumbuk-imam-positif-dadah-tiada-kaitan-dengan-ajaran-sesat",
+    "title": "Suspek tumbuk imam positif dadah, tiada kaitan dengan ajaran sesat"
+   }
+  ]
  },
  {
   "type": "murder",
