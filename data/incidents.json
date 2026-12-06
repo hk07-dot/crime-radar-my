@@ -9941,6 +9941,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/04/the-maths-is-mathing-malaysians-turn-spm-paper-theft-suspect-into-a-mock-trigonometry-question/245905",
     "title": "The maths is mathing: Malaysians turn SPM paper theft suspect into a mock trigonometry question"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/06/three-raids-across-two-states-net-suspects-in-rm280000-kajang-goldsmith-robbery/246139",
+    "title": "Three raids across two states net suspects in RM280,000 Kajang goldsmith robbery"
    }
   ]
  },
@@ -10498,6 +10503,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/three-raids-across-two-states-net-suspects-in-rm280000-kajang-goldsmith-robbery/246139",
     "title": "Three raids across two states net suspects in RM280,000 Kajang goldsmith robbery"
+   },
+   {
+    "outlet": "Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMlFvU1ZoaTViRGs4cHBaM1F0MFQtbVB2RzN6UXY1RUYwcGMwcDI3bW9QOEpiRmZpOGlQNjlNeF9hYXV5VGRJUnMtdm40ZGFQUjA0UmwydTkxb3lXNW90V3FpOEwwTFB2aXQ5YXk3OF9pV0czSmRpbFNHTmk3QV8zLXhpSUFDT2MxSDlzb3U3ZGxrU2dJejFuRkZSZmVDYTFtOEM0bkFNOWdSbzM1QWY5ck1Peml5T2pUQWNTRG9UNWdJdnpoZXhYUnJYZjlPbThVeG5vQmdiUTBNeWpPVXc?oc=5",
+    "title": "Malaysia Gazette. . 3 Lelaki Dicekup Kes Samun Kedai Emas #MGFlash Tiga lelaki ditahan bagi membantu siasatan kes samun sebuah kedai emas di Bandar Teknologi Kajang, pada 27 November lalu yang mengakibatkan kerugian kira-kira RM280,000."
    }
   ]
  },
@@ -10619,6 +10629,34 @@
   "area": "Marang, Terengganu",
   "lat": 5.1667,
   "lng": 103.1667,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Security guard killed, two injured in six-vehicle crash in Ayer Keroh",
+  "link": "https://www.sarawaktribune.com/security-guard-killed-two-injured-in-six-vehicle-crash-in-ayer-keroh/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T03:14:41.000Z",
+  "place": "Ayer Keroh",
+  "area": "Ayer Keroh, Majlis Perbandaran Hang Tuah Jaya",
+  "lat": 2.256,
+  "lng": 102.2915,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Lelaki tumbuk imam selepas solat direman 4 hari",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445197/lelaki-tumbuk-imam-selepas-solat-direman-4-hari",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T03:00:23.000Z",
+  "place": "Kuala Berang",
+  "area": "Kuala Berang, Terengganu",
+  "lat": 5.0743,
+  "lng": 103.0172,
   "precision": "town"
  }
 ]
