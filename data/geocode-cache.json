@@ -3857,5 +3857,13 @@
   "lng": 103.1013,
   "label": "Bukit Payong, Marang",
   "kind": "town"
- }
+ },
+ "area4:valencia": {
+  "lat": 3.2133,
+  "lng": 101.5874,
+  "label": "Valencia, Majlis Perbandaran Selayang",
+  "kind": "quarter"
+ },
+ "area4:mukim tanyong mas, ran": null,
+ "area4:mukim tanyong mas": null
 }
