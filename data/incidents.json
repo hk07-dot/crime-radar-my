@@ -10575,6 +10575,11 @@
     "outlet": "The Sun Malaysia",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcVR0VVhQa2JxcmVFUFhTOVlINWpPRDNmSVZHYlBtV3JTMDllQ2JnR005Y1dRdW5xVEdEWHl2cmJKbGpfV3d3VFZhTUhEQVBoUjRIQUtXc1FwTW5YRXNKSVRtOHhENzNqMkNSTE5fNTh1SDNEUFJqQ1M2MkRhMWFJUm9HMFdFWEdfXzZjaExCR09ENkZwcTFxRHFlSkxlYV9nSldQWUw2RQ?oc=5",
     "title": "Three men held over goldsmith shop robbery in Kajang"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445425/polis-buru-penjenayah-berparang-cuba-pecah-masuk-rumah",
+    "title": "Polis buru penjenayah berparang cuba pecah masuk rumah"
    }
   ]
  },
@@ -10623,6 +10628,11 @@
    {
     "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
     "link": "https://www.utusan.com.my/nasional/2026/12/suspek-tumbuk-imam-positif-dadah-tiada-kaitan-dengan-ajaran-sesat/?utm_source=rss&utm_medium=rss&utm_campaign=suspek-tumbuk-imam-positif-dadah-tiada-kaitan-dengan-ajaran-sesat",
+    "title": "Suspek tumbuk imam positif dadah, tiada kaitan dengan ajaran sesat"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/suspek-tumbuk-imam-positif-dadah-tiada-kaitan-dengan-ajaran-sesat-A2612_dSJjSf",
     "title": "Suspek tumbuk imam positif dadah, tiada kaitan dengan ajaran sesat"
    }
   ]
@@ -10745,5 +10755,19 @@
   "lat": 3.1535,
   "lng": 101.6156,
   "precision": "area"
+ },
+ {
+  "type": "break_in",
+  "title": "Dua lelaki berparang cuba pecah masuk rumah",
+  "link": "https://www.sinarharian.com.my/article/807625/berita/jenayah/dua-lelaki-berparang-cuba-pecah-masuk-rumah",
+  "outlet": "Sinar Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-06T11:17:00.000Z",
+  "place": "Semenyih",
+  "area": "Semenyih, Majlis Perbandaran Kajang",
+  "lat": 2.9474,
+  "lng": 101.846,
+  "precision": "town"
  }
 ]
