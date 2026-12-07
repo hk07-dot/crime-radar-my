@@ -10739,16 +10739,21 @@
   "source": "news",
   "verified": true,
   "publishedAt": "2026-12-06T16:04:32.000Z",
-  "place": "Marudi",
+  "place": "Marudi, Sarawak",
   "area": "Marudi, Bahagian Miri",
   "lat": 4.1766,
   "lng": 114.3605,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/807668/berita/semasa/guru-maut-terkena-tembakan-senapang-buatan-sendiri",
     "title": "Guru maut terkena tembakan senapang buatan sendiri"
+   },
+   {
+    "outlet": "Astro Awani",
+    "link": "https://www.astroawani.com/video/guru-ditemukan-maut-dipercayai-ditembak-di-kuarters-sekolah",
+    "title": "Guru ditemukan maut dipercayai ditembak di kuarters sekolah"
    }
   ]
  },
@@ -10943,6 +10948,75 @@
   "area": "Kluang, Johor",
   "lat": 2.0323,
   "lng": 103.3191,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "SPRM mula siasatan di Pangkalan Udara Subang",
+  "link": "https://www.utusan.com.my/nasional/2026/12/sprm-mula-siasatan-di-pangkalan-udara-subang/?utm_source=rss&utm_medium=rss&utm_campaign=sprm-mula-siasatan-di-pangkalan-udara-subang",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T09:02:23.000Z",
+  "place": "Subang",
+  "area": "Subang, Shah Alam",
+  "lat": 3.1505,
+  "lng": 101.5312,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807773/berita/semasa/seludup-dadah-guna-aset-tudm-polis-siasat-kemungkinan-sindiket-dadah-guna-aset-tentera-berkait-geng-upik",
+    "title": "Seludup dadah guna aset TUDM: Polis siasat kemungkinan sindiket dadah guna aset tentera berkait Geng Upik"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445776/seludup-dadah-guna-aset-tudm-sprm-siasat-aspek-tadbir-urus-dan-integriti",
+    "title": "Seludup dadah guna aset TUDM: SPRM siasat aspek tadbir urus dan integriti"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/07/26-ditahan-tiga-sindiket-dadah-guna-aset-tudm-tumpas/?utm_source=rss&utm_medium=rss&utm_campaign=26-ditahan-tiga-sindiket-dadah-guna-aset-tudm-tumpas",
+    "title": "26 ditahan, tiga sindiket dadah guna aset TUDM tumpas"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807764/berita/semasa/seludup-dadah-guna-aset-tudm-upah-rm5000-setiap-beg",
+    "title": "Seludup dadah guna aset TUDM: Upah RM5,000 setiap beg"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/07/dadah-tudm-upah-rm5000-seludup-setiap-beg/?utm_source=rss&utm_medium=rss&utm_campaign=dadah-tudm-upah-rm5000-seludup-setiap-beg",
+    "title": "Dadah TUDM: Upah RM5,000 seludup setiap beg"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "IGP: Drugs worth RM56.8m seized after police bust syndicate that exploited RMAF flights; 26 arrested",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-drugs-worth-rm568m-seized-after-police-bust-syndicate-that-exploited-rmaf-flights-26-arrested/246340",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T08:54:00.000Z",
+  "place": "Igp",
+  "area": "Jalan IGP 4, Kampung Besut",
+  "lat": 4.2422,
+  "lng": 103.4252,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Tiga termasuk ahli politik dalang sindiket dadah guna aset TUDM",
+  "link": "https://www.utusan.com.my/nasional/2026/12/tiga-termasuk-ahli-politik-dalang-sindiket-dadah-guna-aset-tudm/?utm_source=rss&utm_medium=rss&utm_campaign=tiga-termasuk-ahli-politik-dalang-sindiket-dadah-guna-aset-tudm",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T08:28:30.000Z",
+  "place": "Subang Jaya",
+  "area": "Majlis Bandaraya Subang Jaya, Petaling",
+  "lat": 3.0515,
+  "lng": 101.5823,
   "precision": "town"
  }
 ]

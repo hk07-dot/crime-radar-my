@@ -3987,5 +3987,20 @@
   "lng": 114.3605,
   "label": "Marudi, Bahagian Miri",
   "kind": "county"
+ },
+ "area4:igp": {
+  "lat": 4.2422,
+  "lng": 103.4252,
+  "label": "Jalan IGP 4, Kampung Besut",
+  "kind": "residential"
+ },
+ "area4:lembah klang, sabah, subang": null,
+ "area4:lembah klang, sabah": null,
+ "area4:lembah klang, subang": null,
+ "area4:marudi, sarawak": {
+  "lat": 4.1766,
+  "lng": 114.3605,
+  "label": "Marudi, Bahagian Miri",
+  "kind": "county"
  }
 }
