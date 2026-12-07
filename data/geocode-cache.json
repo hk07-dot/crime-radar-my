@@ -3961,5 +3961,24 @@
  "area4:bangi, kajang": null,
  "area4:bagel shop": null,
  "area4:jalan kuari, cheras baru": null,
- "area4:jalan kuari, cheras": null
+ "area4:jalan kuari, cheras": null,
+ "area4:kampung meranti, pasir mas": {
+  "lat": 6.1,
+  "lng": 102.1061,
+  "label": "Meranti, Pasir Mas",
+  "kind": "village"
+ },
+ "area4:damansara, petaling jaya, kuala lumpur": null,
+ "area4:damansara, petaling jaya": {
+  "lat": 3.1537,
+  "lng": 101.5935,
+  "label": "Kota Damansara, Petaling Jaya",
+  "kind": "suburb"
+ },
+ "area4:proton waja-toyota camry, kota tinggi": null,
+ "area4:proton waja-toyota camry": null,
+ "area4:hormuz'": null,
+ "area4:kampung peng, lahad datu": null,
+ "area4:kampung peng": null,
+ "area4:marudi, kuching": null
 }

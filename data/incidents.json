@@ -10729,7 +10729,14 @@
   "area": "Marudi, Bahagian Miri",
   "lat": 4.1766,
   "lng": 114.3605,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807668/berita/semasa/guru-maut-terkena-tembakan-senapang-buatan-sendiri",
+    "title": "Guru maut terkena tembakan senapang buatan sendiri"
+   }
+  ]
  },
  {
   "type": "assault",
@@ -10743,7 +10750,19 @@
   "area": "Lahad Datu, Bahagian Tawau",
   "lat": 5.1155,
   "lng": 118.4306,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807676/berita/semasa/ibu-saksi-anak-diseret-buaya-ketika-mandi-di-pantai",
+    "title": "Ibu saksi anak diseret buaya ketika mandi di pantai"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/07/family-watches-helplessly-as-crocodile-drags-teen-into-water-in-lahad-datu/246261",
+    "title": "Family watches helplessly as crocodile drags teen into water in Lahad Datu"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -10758,5 +10777,80 @@
   "lat": 3.1517,
   "lng": 101.6942,
   "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Suspek serang MB Kelantan disambung reman 2 hari",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445589/suspek-serang-mb-kelantan-disambung-reman-2-hari",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T02:04:29.000Z",
+  "place": "Kampung Meranti, Pasir Mas",
+  "area": "Meranti, Pasir Mas",
+  "lat": 6.1,
+  "lng": 102.1061,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807670/berita/semasa/reman-suspek-serang-mb-kelantan-disambung-dua-hari",
+    "title": "Reman suspek serang MB Kelantan disambung dua hari"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445574/suspek-serang-mb-kelantan-tiba-di-mahkamah-untuk-sambung-reman",
+    "title": "Suspek serang MB Kelantan tiba di mahkamah untuk sambung reman"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Polis rampas pistol, peluru, tiga termasuk dua warga asing ditahan di kondominium",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445585/polis-rampas-pistol-peluru-tiga-termasuk-dua-warga-asing-ditahan-di",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T01:56:50.000Z",
+  "place": "Damansara, Petaling Jaya",
+  "area": "Kota Damansara, Petaling Jaya",
+  "lat": 3.1537,
+  "lng": 101.5935,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Two women killed in Proton Waja-Toyota Camry crash in Kota Tinggi",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/07/two-women-killed-in-proton-waja-toyota-camry-crash-in-kota-tinggi/246265",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T01:47:00.000Z",
+  "place": "Kota Tinggi",
+  "area": "Kota Tinggi, Johor",
+  "lat": 1.7337,
+  "lng": 103.9007,
+  "precision": "town"
+ },
+ {
+  "type": "shooting",
+  "title": "Guru maut dipercayai ditembak di kuarters sekolah",
+  "link": "https://www.bharian.com.my/berita/kes/2026/12/1747637/guru-maut-dipercayai-ditembak-di-kuarters-sekolah",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T01:15:09.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/utama/2026/12/1445566/guru-maut-dipercayai-akibat-tembakan-di-kuarters-sekolah",
+    "title": "Guru maut dipercayai akibat tembakan di kuarters sekolah"
+   }
+  ]
  }
 ]
