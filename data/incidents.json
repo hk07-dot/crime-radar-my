@@ -10668,7 +10668,14 @@
   "area": "Semenyih, Majlis Perbandaran Kajang",
   "lat": 2.9474,
   "lng": 101.846,
-  "precision": "town"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Berita Harian",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1FtNTR5b3pPX01tMzhMeG1SS2E2d3QtWHlOSzZsVVlpX2d6T3lOdXdCSlo0dHptelFJSXdybGtGRFk0RDBiS2h1b2lva1dIX0ZMM043N0RvSU5PcHJyUmxpaHlvOFktLVNPNWNoRi11ZGRKRUNSd01PSDdiWF9VT0NZUDFYR01yY09lUW1rZnBMSXZWMEN6d0lRZFFyRkNMeVdRdGVxT0cwTUxGLUtQM0VtRlZMY29LLXAzSVJrb3ppSS1G0gHEAUFVX3lxTE1XUW01NHlvek9fTW0zOEx4bVJLYTZ3dC1YeU5LNmxVWWlfZ3pPeU51d0JKWjR0em16UUlJd3Jsa0ZEWTREMGJLaHVvaW9rV0hfRkwzTjc3RG9JTk9wcnJSbGloeW84WS0tU081Y2hGLXVkZEpFQ1J3TU9IN2JYX1VPQ1lQMVhHTXJjT2VRbWtmcExJdlYwQ3p3SVFkUXJGQ0x5V1F0ZXFPRzBNTEYtS1AzRW1GVkxjb0stcDNJUmtvemlJLUY?oc=5",
+    "title": "Polis buru 2 penjenayah berparang cuba pecah masuk rumah di Semenyih"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -10794,6 +10801,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445702/kes-dadah-tudm-mindef-kaji-sop-penerbangan-elak-penyeludupan-barang",
     "title": "Kes dadah TUDM: MINDEF kaji SOP penerbangan elak penyeludupan barang terlarang"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/07/khaled-nordin-mindef-to-assess-if-rules-on-military-flights-work-in-practice-after-rmaf-drug-case/246323",
+    "title": "Khaled Nordin: Mindef to assess if rules on military flights work in practice after RMAF drug case"
    }
   ]
  },
@@ -10904,5 +10916,33 @@
     "title": "Aktivis terjah peniaga ayam serah diri, direman empat hari"
    }
   ]
+ },
+ {
+  "type": "shooting",
+  "title": "Guru ditemukan maut di kuarters sekolah di Marudi",
+  "link": "https://www.utusan.com.my/nasional/2026/12/guru-ditemukan-maut-di-kuarters-sekolah-di-marudic/?utm_source=rss&utm_medium=rss&utm_campaign=guru-ditemukan-maut-di-kuarters-sekolah-di-marudic",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T07:27:08.000Z",
+  "place": "Miri",
+  "area": "Miri, Bahagian Miri",
+  "lat": 4.394,
+  "lng": 113.988,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "'Dia takut tinggal sendirian' - Alasan duda temankan janda kena cekup khalwat",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445726/dia-takut-tinggal-sendirian-alasan-duda-temankan-janda-kena-cekup-khalwat",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T07:01:52.000Z",
+  "place": "Kluang",
+  "area": "Kluang, Johor",
+  "lat": 2.0323,
+  "lng": 103.3191,
+  "precision": "town"
  }
 ]

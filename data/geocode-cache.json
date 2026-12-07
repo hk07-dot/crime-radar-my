@@ -3981,5 +3981,11 @@
  "area4:kampung peng, lahad datu": null,
  "area4:kampung peng": null,
  "area4:marudi, kuching": null,
- "area4:bukit bintang, kuala lumpur": null
+ "area4:bukit bintang, kuala lumpur": null,
+ "area4:marudi, miri": {
+  "lat": 4.1766,
+  "lng": 114.3605,
+  "label": "Marudi, Bahagian Miri",
+  "kind": "county"
+ }
 }
