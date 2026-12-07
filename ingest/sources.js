@@ -127,7 +127,7 @@ function parseFeed(xml) {
       summary: summary.slice(0, 400),
       publishedAt: tag('pubDate') || tag('published') || tag('updated') || tag('dc:date'),
     };
-  }).filter(i => i.title && i.link);
+  }).filter(i => i.title && /^https?:\/\//i.test(i.link)); // only web links; drops javascript:, data: and the like
 }
 
 async function fetchFeed(url, { timeoutMs = 15000 } = {}) {

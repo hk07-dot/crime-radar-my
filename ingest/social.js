@@ -34,7 +34,7 @@ function toItem({ text, link, createdAt, outlet }) {
   const clean = text.replace(/\s+/g, ' ').trim();
   const cut = clean.length <= 140 ? clean.length : (clean.slice(0, 140).lastIndexOf(' ') > 60 ? clean.slice(0, 140).lastIndexOf(' ') : 140);
   return { title: clean.slice(0, cut) + (cut < clean.length ? '…' : ''), summary: clean.slice(cut, 600).trim(), fullText: clean,
-    link, publishedAt: createdAt, source: 'social', outlet };
+    link: /^https?:\/\//i.test(link || '') ? link : null, publishedAt: createdAt, source: 'social', outlet };
 }
 
 // ---------- Bluesky ----------

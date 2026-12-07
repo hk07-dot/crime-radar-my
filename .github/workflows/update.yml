@@ -10,9 +10,7 @@ on:
     branches: [main]          # publish straight away when you change the code
 
 permissions:
-  contents: write   # save collected data back to the repository
-  pages: write      # publish the site
-  id-token: write
+  contents: read    # default for every job; jobs below ask for more only where needed
 
 concurrency:
   group: update-and-publish
@@ -22,6 +20,9 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: write   # save collected data back to the repository
+      pages: write      # lets configure-pages read the Pages settings
     steps:
       - uses: actions/checkout@v4
 
@@ -66,6 +67,9 @@ jobs:
     needs: update
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      pages: write      # publish the site
+      id-token: write   # proves to Pages that the deploy comes from this workflow
     environment:
       name: github-pages
       url: ${{ steps.retry.outputs.page_url || steps.deploy.outputs.page_url }}

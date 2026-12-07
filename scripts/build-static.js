@@ -38,7 +38,7 @@ window.CR = { heat: require('./heat'), route: require('./route'), haversineKm };
 const fingerprint = text => require('crypto').createHash('sha1').update(text).digest('hex').slice(0, 10);
 function buildPage(core, staticApi) {
   const html = read('public/index.html');
-  const marker = '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>';
+  const marker = '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>';
   if (!html.includes(marker)) throw new Error('build-static: Leaflet script tag not found in public/index.html');
   return html.replace(marker, `${marker}\n<script src="js/core.js?v=${fingerprint(core)}"></script>\n<script src="js/static-api.js?v=${fingerprint(staticApi)}"></script>`);
 }
