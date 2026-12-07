@@ -4021,5 +4021,14 @@
   "lng": 100.7593,
   "label": "Kampung Sungai Tembak, Baling",
   "kind": "village"
+ },
+ "area4:todarpur bhukdi": null,
+ "area4:uttar pradesh": null,
+ "area4:sungai ara": null,
+ "area4:kampung gelam, port dickson": {
+  "lat": 2.5362,
+  "lng": 101.7979,
+  "label": "Kampung Gelam, Port Dickson",
+  "kind": "suburb"
  }
 }

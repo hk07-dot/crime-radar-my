@@ -10611,6 +10611,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445538/aadk-gempur-kedai-ketum",
     "title": "AADK gempur kedai ketum"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/07/lelaki-jual-air-ketum-di-cheras-ditahan-polis/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-jual-air-ketum-di-cheras-ditahan-polis",
+    "title": "Lelaki jual air ketum di Cheras ditahan polis"
    }
   ]
  },
@@ -10685,11 +10690,18 @@
   "source": "news",
   "verified": true,
   "publishedAt": "2026-12-06T09:51:33.000Z",
-  "place": "Port Dickson",
-  "area": "Port Dickson, Negeri Sembilan",
-  "lat": 2.5262,
-  "lng": 101.8106,
-  "precision": "town"
+  "place": "Kampung Gelam, Port Dickson",
+  "area": "Kampung Gelam, Port Dickson",
+  "lat": 2.5362,
+  "lng": 101.7979,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/07/lelaki-bawa-gunting-di-gerai-makan-tular-ditangkap/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-bawa-gunting-di-gerai-makan-tular-ditangkap",
+    "title": "Lelaki bawa gunting di gerai makan tular ditangkap"
+   }
+  ]
  },
  {
   "type": "theft",
@@ -10924,6 +10936,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/807818/berita/semasa/145-serbuan-seluruh-negara-954-individu-dicekup-dalam-ops-mega-noda",
     "title": "145 serbuan seluruh negara, 954 individu dicekup dalam Ops Mega Noda"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807818/berita/semasa/147-serbuan-seluruh-negara-954-individu-dicekup-dalam-ops-mega-noda",
+    "title": "147 serbuan seluruh negara, 954 individu dicekup dalam Ops Mega Noda"
    }
   ]
  },
@@ -11050,7 +11067,14 @@
   "area": "Taiping, Larut",
   "lat": 4.8547,
   "lng": 100.7439,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/07/muslihat-beg-kertas-especially-for-you-pasangan-kekasih/?utm_source=rss&utm_medium=rss&utm_campaign=muslihat-beg-kertas-especially-for-you-pasangan-kekasih",
+    "title": "Muslihat beg kertas ‘Especially For You’ pasangan kekasih"
+   }
+  ]
  },
  {
   "type": "kidnap",
@@ -11099,6 +11123,20 @@
   "area": "Petaling Jaya, Petaling",
   "lat": 3.0989,
   "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Pasangan kekasih dicekup bersama dadah RM913,953",
+  "link": "https://www.sinarharian.com.my/article/807819/berita/semasa/pasangan-kekasih-dicekup-bersama-dadah-rm913953",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T15:04:00.000Z",
+  "place": "Ipoh",
+  "area": "Majlis Bandaraya Ipoh, Kinta",
+  "lat": 4.5987,
+  "lng": 101.09,
   "precision": "town"
  }
 ]
