@@ -10816,7 +10816,14 @@
   "area": "Kota Damansara, Petaling Jaya",
   "lat": 3.1537,
   "lng": 101.5935,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807685/berita/semasa/kondominium-diserbu-tiga-individu-ditahan-dengan-rampasan-pistol-peluru",
+    "title": "Kondominium diserbu, tiga individu ditahan dengan rampasan pistol, peluru"
+   }
+  ]
  },
  {
   "type": "murder",
