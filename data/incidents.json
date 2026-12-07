@@ -11018,5 +11018,19 @@
   "lat": 3.0515,
   "lng": 101.5823,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Upah RM1,000 jaga stor ketum, lelaki ditahan",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445844/upah-rm1000-jaga-stor-ketum-lelaki-ditahan",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T10:58:05.000Z",
+  "place": "Kampung Cherang Ruku, Pasir Puteh",
+  "area": "Kampung Lembah, Cherang Ruku",
+  "lat": 5.8705,
+  "lng": 102.469,
+  "precision": "area"
  }
 ]

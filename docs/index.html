@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Crime Radar MY</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Archivo+Narrow:wght@600&display=swap">
 <style>
@@ -479,7 +479,7 @@ header { display: flex; gap: 12px; justify-content: space-between; align-items: 
   </div>
 </section>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="js/core.js?v=285ae56da0"></script>
 <script src="js/static-api.js?v=c094cdacfa"></script>
 <script>
@@ -777,6 +777,7 @@ const showTitle = () => { $('h1').textContent = t('h1', radiusKm); };
 const KL = [3.1478, 101.6953];
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const $ = id => document.getElementById(id);
+const safeUrl = u => (/^https?:\/\//i.test(String(u || '')) ? String(u) : '#'); // never put a javascript: link in href
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // The report range, counted from this device's date and time zone.
 // "Last 2 months" on 11 Nov runs from 11 Sep; a day that doesn't exist (30 Feb) becomes the month's last day.
@@ -1041,7 +1042,7 @@ function drawRoute(r, fit) {
   pin(all[0], `${t('from_pin')}: ${trip.from?.label || ''}`); pin(all[all.length - 1], `${t('to_pin')}: ${trip.to?.label || ''}`);
   for (const w of r.warnings) {
     L.marker([w.lat, w.lng], { icon: L.divIcon({ className: 'pin pin-warn', html: '', iconSize: [20, 20], iconAnchor: [10, 10] }) })
-      .bindPopup(`<b>${esc(nice(w.type))}</b> ${t('near')} ${esc(w.road || t('the_route'))}${w.source === 'social' ? ` <span class="tag unverified">${t('unverified')}</span>` : ''}<br>${esc(w.title)}<br><small>${t('m_from_route', w.distanceM)} · ${ago(w.publishedAt)} · ${esc(w.outlet)}</small><br><a href="${esc(w.link)}" target="_blank" rel="noopener">${t('open_source')}</a>`)
+      .bindPopup(`<b>${esc(nice(w.type))}</b> ${t('near')} ${esc(w.road || t('the_route'))}${w.source === 'social' ? ` <span class="tag unverified">${t('unverified')}</span>` : ''}<br>${esc(w.title)}<br><small>${t('m_from_route', w.distanceM)} · ${ago(w.publishedAt)} · ${esc(w.outlet)}</small><br><a href="${esc(safeUrl(w.link))}" target="_blank" rel="noopener">${t('open_source')}</a>`)
       .addTo(routeLayer);
   }
   if (fit) map.fitBounds(L.latLngBounds(all), { padding: [30, 30] });
@@ -1293,14 +1294,14 @@ function render() {
   for (const i of visible) {
     const social = i.source === 'social';
     const approx = i.precision === 'town';
-    const more = (i.alsoReported || []).map(r => `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.outlet)}</a>`).join(', ');
+    const more = (i.alsoReported || []).map(r => `<a href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">${esc(r.outlet)}</a>`).join(', ');
     // Square pins: filled for news, dashed for unverified social posts. Town-level pins (placed only by the
     // article's dateline) are larger and hollow, to read as approximate.
     const size = approx ? 16 : 10;
     const m = L.marker([i.lat, i.lng], {
       icon: L.divIcon({ className: `pin ${approx ? 'pin-town' : social ? 'pin-social' : 'pin-news'}`, html: '', iconSize: [size, size], iconAnchor: [size / 2, size / 2] }),
       keyboard: false,
-    }).bindPopup(`<b>${esc(nice(i.type))}</b>${social ? ` <span class="tag unverified">${t('unverified')}</span>` : ''}${approx ? ` <span class="tag approx">${t('town_level')}</span>` : ''}<br>${esc(i.title)}<br><small>${esc(i.area)} · ${ago(i.publishedAt)} · ${esc(i.outlet)}</small>${approx ? `<br><small>${esc(t('town_note'))}</small>` : ''}<br><a href="${esc(i.link)}" target="_blank" rel="noopener">${t('open_source')}</a>${more ? `<br><small>${t('also_by')} ${more}</small>` : ''}`);
+    }).bindPopup(`<b>${esc(nice(i.type))}</b>${social ? ` <span class="tag unverified">${t('unverified')}</span>` : ''}${approx ? ` <span class="tag approx">${t('town_level')}</span>` : ''}<br>${esc(i.title)}<br><small>${esc(i.area)} · ${ago(i.publishedAt)} · ${esc(i.outlet)}</small>${approx ? `<br><small>${esc(t('town_note'))}</small>` : ''}<br><a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener">${t('open_source')}</a>${more ? `<br><small>${t('also_by')} ${more}</small>` : ''}`);
     layers[i.source].addLayer(m);
     markerFor.set(`i:${i.link}`, m);
   }
@@ -1406,7 +1407,7 @@ function refsList(items) {
   if (!items?.length) return `<div class="refs"><p class="note">${esc(t('refs_none'))}</p></div>`;
   const shown = items.slice(0, 10);
   return `<div class="refs"><ol>${shown.map(i => `<li>
-      <a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener">${esc(i.title)}</a>
       <div class="m">${esc(nice(i.type))} · ${esc(i.area || i.district)} · ${ago(i.publishedAt)} · ${esc(i.outlet)}${i.source === 'social' ? ` · ${esc(t('unverified'))}` : ''}</div></li>`).join('')}</ol>
     ${items.length > shown.length ? `<p class="note">${esc(t('refs_more', items.length - shown.length))}</p>` : ''}</div>`;
 }
@@ -1483,7 +1484,7 @@ function renderDash() {
   if (tab === 'dosm') renderDosm();
   const d = dash.dosm;
   $('src-list').innerHTML = [t('src_pdrm', dash.year),
-    d ? `${esc(t('src_dosm', fmtDay(d.released), d.year))} <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(t('dosm_links'))}</a> · <a href="${esc(d.pdf)}" target="_blank" rel="noopener">${esc(t('dosm_pdf'))}</a>` : '',
+    d ? `${esc(t('src_dosm', fmtDay(d.released), d.year))} <a href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener">${esc(t('dosm_links'))}</a> · <a href="${esc(safeUrl(d.pdf))}" target="_blank" rel="noopener">${esc(t('dosm_pdf'))}</a>` : '',
     t('src_news')].filter(Boolean).map((s, i) => i === 1 ? s : esc(s)).join('<br>');
 }
 
@@ -1671,7 +1672,7 @@ function renderNews() {
       <div><p class="label">${esc(t('n_states'))}</p>${barRows(states.map(([k, list]) => [esc(k), list.length, share(list.length, items.length), `ns:${k}`, list]), states[0][1].length, 'ink')}</div>
       <div><p class="label">${esc(t('n_areas'))}</p>${barRows(areas, areas[0][1], 'ink')}</div>
       <div><p class="label">${esc(t('n_latest'))}</p><ul class="latest">${items.slice(0, 10).map(i => `<li>
-          <a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+          <a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener">${esc(i.title)}</a>
           <div class="m" style="color:var(--muted);font:600 10.5px/1.4 var(--narrow);letter-spacing:.06em;text-transform:uppercase;margin-top:3px">${esc(nice(i.type))} · ${esc(i.area || i.district)} · ${ago(i.publishedAt)} · ${esc(i.outlet)}${i.source === 'social' ? ` · ${esc(t('unverified'))}` : ''}</div></li>`).join('')}</ul></div>
     </div>
     <p class="note">${esc(t('n_note', fmtDay(from), fmtDay(to)))}</p>`;

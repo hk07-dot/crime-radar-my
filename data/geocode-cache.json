@@ -4003,5 +4003,11 @@
   "label": "Marudi, Bahagian Miri",
   "kind": "county"
  },
- "area4:khulna": null
+ "area4:khulna": null,
+ "area4:kampung cherang ruku, pasir puteh": {
+  "lat": 5.8705,
+  "lng": 102.469,
+  "label": "Kampung Lembah, Cherang Ruku",
+  "kind": "hamlet"
+ }
 }
