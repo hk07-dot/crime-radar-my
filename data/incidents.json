@@ -10919,6 +10919,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445671/aktivis-terjah-peniaga-ayam-serah-diri-direman-empat-hari",
     "title": "Aktivis terjah peniaga ayam serah diri, direman empat hari"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807818/berita/semasa/145-serbuan-seluruh-negara-954-individu-dicekup-dalam-ops-mega-noda",
+    "title": "145 serbuan seluruh negara, 954 individu dicekup dalam Ops Mega Noda"
    }
   ]
  },
@@ -11032,5 +11037,68 @@
   "lat": 5.8705,
   "lng": 102.469,
   "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Polis tumpas pasangan kekasih edar dadah bernilai hampir RM1 juta",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445903/polis-tumpas-pasangan-kekasih-edar-dadah-bernilai-hampir-rm1-juta",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T14:29:09.000Z",
+  "place": "Taiping",
+  "area": "Taiping, Larut",
+  "lat": 4.8547,
+  "lng": 100.7439,
+  "precision": "town"
+ },
+ {
+  "type": "kidnap",
+  "title": "Dakwaan cubaan culik budak di Sungai Ara tidak benar - Polis",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445891/dakwaan-cubaan-culik-budak-di-sungai-ara-tidak-benar-polis",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T14:09:47.000Z",
+  "place": "Sungai Ara, Bayan Lepas",
+  "area": "Kampung Baru Sungai Ara, Bayan Lepas",
+  "lat": 5.3198,
+  "lng": 100.2748,
+  "precision": "area"
+ },
+ {
+  "type": "shooting",
+  "title": "WhatsApp tidak dibalas, rupanya suami meninggal dunia di rumah",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445882/whatsapp-tidak-dibalas-rupanya-suami-meninggal-dunia-di-rumah",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T13:58:23.000Z",
+  "place": "Kampung Tembak, Baling",
+  "area": "Kampung Sungai Tembak, Baling",
+  "lat": 5.7051,
+  "lng": 100.7593,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/07/suami-tidak-balas-whatsapp-rupanya-sudah-meninggal-dunia/?utm_source=rss&utm_medium=rss&utm_campaign=suami-tidak-balas-whatsapp-rupanya-sudah-meninggal-dunia",
+    "title": "Suami tidak balas WhatsApp rupanya sudah meninggal dunia"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "109 wanita terlibat pelacuran, 591 GRO dicekup",
+  "link": "https://www.kosmo.com.my/2026/12/07/109-wanita-terlibat-pelacuran-591-gro-dicekup/?utm_source=rss&utm_medium=rss&utm_campaign=109-wanita-terlibat-pelacuran-591-gro-dicekup",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T11:56:49.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
  }
 ]

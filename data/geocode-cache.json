@@ -4009,5 +4009,17 @@
   "lng": 102.469,
   "label": "Kampung Lembah, Cherang Ruku",
   "kind": "hamlet"
+ },
+ "area4:sungai ara, bayan lepas": {
+  "lat": 5.3198,
+  "lng": 100.2748,
+  "label": "Kampung Baru Sungai Ara, Bayan Lepas",
+  "kind": "residential"
+ },
+ "area4:kampung tembak, baling": {
+  "lat": 5.7051,
+  "lng": 100.7593,
+  "label": "Kampung Sungai Tembak, Baling",
+  "kind": "village"
  }
 }
