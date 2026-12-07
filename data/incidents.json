@@ -9898,7 +9898,14 @@
   "area": "Meranti, Pasir Mas",
   "lat": 6.1,
   "lng": 102.1061,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malaysiakini BM",
+    "link": "https://www.malaysiakini.com/news/890640-reman-suspek-tendang-mb-kelantan-disambung-dua-hari",
+    "title": "Reman suspek tendang MB Kelantan disambung dua hari"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -10761,6 +10768,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/07/family-watches-helplessly-as-crocodile-drags-teen-into-water-in-lahad-datu/246261",
     "title": "Family watches helplessly as crocodile drags teen into water in Lahad Datu"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/07/man-killed-six-children-among-seven-hurt-as-oil-palm-lorry-overturns-onto-car-in-lahad-datu/246297",
+    "title": "Man killed, six children among seven hurt as oil palm lorry overturns onto car in Lahad Datu"
    }
   ]
  },
@@ -10776,7 +10788,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445702/kes-dadah-tudm-mindef-kaji-sop-penerbangan-elak-penyeludupan-barang",
+    "title": "Kes dadah TUDM: MINDEF kaji SOP penerbangan elak penyeludupan barang terlarang"
+   }
+  ]
  },
  {
   "type": "assault",
@@ -10801,6 +10820,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445574/suspek-serang-mb-kelantan-tiba-di-mahkamah-untuk-sambung-reman",
     "title": "Suspek serang MB Kelantan tiba di mahkamah untuk sambung reman"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807670/berita/semasa/video-reman-suspek-serang-mb-kelantan-disambung-dua-hari",
+    "title": "[VIDEO] Reman suspek serang MB Kelantan disambung dua hari"
    }
   ]
  },
@@ -10857,6 +10881,27 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/utama/2026/12/1445566/guru-maut-dipercayai-akibat-tembakan-di-kuarters-sekolah",
     "title": "Guru maut dipercayai akibat tembakan di kuarters sekolah"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Isu terjah peniaga ayam: Aktivis tampil serah diri, direman 4 hari",
+  "link": "https://www.sinarharian.com.my/article/807718/berita/semasa/isu-terjah-peniaga-ayam-aktivis-tampil-serah-diri-direman-4-hari",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-07T05:43:00.000Z",
+  "place": "Bukit Bintang",
+  "area": "Bukit Bintang, Kuala Lumpur",
+  "lat": 3.1471,
+  "lng": 101.7086,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1445671/aktivis-terjah-peniaga-ayam-serah-diri-direman-empat-hari",
+    "title": "Aktivis terjah peniaga ayam serah diri, direman empat hari"
    }
   ]
  }
