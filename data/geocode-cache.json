@@ -4061,5 +4061,12 @@
  "area4:lingkaran tengah utama, kuantan": null,
  "area4:lingkaran tengah utama": null,
  "area4:ibu": null,
- "area4:yet another school stabbing case": null
+ "area4:yet another school stabbing case": null,
+ "area4:daerah tak bai, sungai golok": null,
+ "area4:daerah tak bai": {
+  "lat": 5.8807,
+  "lng": 118.0565,
+  "label": "Taman Pak Tak, Batu 7",
+  "kind": "neighbourhood"
+ }
 }

@@ -11198,5 +11198,19 @@
   "lat": 3.7974,
   "lng": 103.3219,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Tiga sindiket seludup RM3 juta dadah ke Malaysia tumpas",
+  "link": "https://www.utusan.com.my/nasional/2026/12/tiga-sindiket-seludup-rm3-juta-dadah-ke-malaysia-tumpas/?utm_source=rss&utm_medium=rss&utm_campaign=tiga-sindiket-seludup-rm3-juta-dadah-ke-malaysia-tumpas",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T09:32:14.000Z",
+  "place": "Daerah Tak Bai",
+  "area": "Taman Pak Tak, Batu 7",
+  "lat": 5.8807,
+  "lng": 118.0565,
+  "precision": "area"
  }
 ]
