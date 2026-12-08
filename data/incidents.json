@@ -10665,6 +10665,11 @@
     "outlet": "Bernama",
     "link": "http://www.bernama.com/en/news.php?id=2645425",
     "title": "KLIA Drug Seizures Surge Nearly Fourfold To RM42.38 Mln"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/08/klia-drug-seizure-value-nearly-quadruples-to-rm42m-following-tighter-security-measures/246457",
+    "title": "KLIA drug seizure value nearly quadruples to RM42m following tighter security measures"
    }
   ]
  },
@@ -11178,6 +11183,20 @@
   "area": "Dungun, Terengganu",
   "lat": 4.7644,
   "lng": 103.4184,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Syabu 178 kg bernilai RM8.89 juta dirampas",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446191/syabu-178-kg-bernilai-rm889-juta-dirampas",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T08:13:30.000Z",
+  "place": "Kuantan",
+  "area": "Kuantan, Pahang",
+  "lat": 3.7974,
+  "lng": 103.3219,
   "precision": "town"
  }
 ]
