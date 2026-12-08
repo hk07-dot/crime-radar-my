@@ -11078,7 +11078,7 @@
   "area": "Kota Marudu, Bahagian Kudat",
   "lat": 6.4466,
   "lng": 116.8283,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Harian Metro Mutakhir",
@@ -11089,6 +11089,16 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446021/menyamar-polis-samun-peniaga-tiga-lelaki-ditahan-dalam-masa-87-minit",
     "title": "Menyamar polis, samun peniaga, tiga lelaki ditahan dalam masa 87 minit"
+   },
+   {
+    "outlet": "Sayang Sabah",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNXhZOGRudnZRbWZOU1dlV01CZktoekRUb2o4c3RoQnVrTmRJNFRfQVZibHphamx0SDJkRzRKRUF6eGZfVHB6WEwwc09KZnp4eXp5Y0Q5OUxVRVJXcVl3WnJ5YzZ2Rk9Rd3ctZndpeTZ2dnEtRHYyOXdSbTNYUE5HOEFEXzhpbVVoS2tyYXMtdE53XzR4NDdWLV9rN01XRFcxR1BZZUVKZFRqc1g0RElHRFYtMHJHV2VjYkFsZzlXekp1VnJTbEltNlNjQ0lEdw?oc=5",
+    "title": "Menyamar sebagai polis sebelum pukul dan samun peniaga, tiga lelaki ditahan di Kota Marudu"
+   },
+   {
+    "outlet": "Saluran 122",
+    "link": "https://www.tvsarawak.my/2026/12/08/tiga-lelaki-menyamar-polis-samun-kedai-runcit-ditahan/",
+    "title": "Tiga lelaki menyamar polis samun kedai runcit ditahan"
    }
   ]
  },
@@ -11126,5 +11136,19 @@
     "title": "Sabah Umno: Alleged RMAF drug syndicate mastermind no longer a member"
    }
   ]
+ },
+ {
+  "type": "snatch_theft",
+  "title": "Program Bandar Selamat: Lorong Haji Taib bebas kes ragut, 152 lagi 'hotspot' jenayah berjaya ditangani",
+  "link": "https://www.bharian.com.my/berita/nasional/2026/12/1749899/program-bandar-selamat-lorong-haji-taib-bebas-kes-ragut-152-lagi?source=widget",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T05:15:26.000Z",
+  "place": "Klang",
+  "area": "Bandaraya Klang, Klang",
+  "lat": 3.0448,
+  "lng": 101.4447,
+  "precision": "town"
  }
 ]
