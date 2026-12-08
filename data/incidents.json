@@ -10767,6 +10767,11 @@
     "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
     "link": "https://utusansarawak.com.my/kematian-guru-di-marudi-polis-belum-kesan-unsur-jenayah/?utm_source=rss&utm_medium=rss&utm_campaign=kematian-guru-di-marudi-polis-belum-kesan-unsur-jenayah",
     "title": "Kematian guru di Marudi: Polis belum kesan unsur jenayah"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807941/berita/semasa/polis-belum-kesan-unsur-jenayah-dalam-kematian-guru-di-marudi",
+    "title": "Polis belum kesan unsur jenayah dalam kematian guru di Marudi"
    }
   ]
  },
@@ -11169,6 +11174,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/08/sabah-umno-alleged-rmaf-drug-syndicate-mastermind-no-longer-a-member/246428",
     "title": "Sabah Umno: Alleged RMAF drug syndicate mastermind no longer a member"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807945/berita/semasa/bot-langgar-batu-karang-dua-suspek-tinggal-dadah-rm4-13-juta",
+    "title": "Bot langgar batu karang, dua suspek tinggal dadah RM4.13 juta"
    }
   ]
  },
@@ -11218,6 +11228,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/08/police-nab-man-with-178kg-of-syabu-worth-nearly-rm9m-after-car-chase-in-lipis/246486",
     "title": "Police nab man with 178kg of syabu worth nearly RM9m after car chase in Lipis"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/08/rm10000-upah-hantar-syabu-ke-lipis/?utm_source=rss&utm_medium=rss&utm_campaign=rm10000-upah-hantar-syabu-ke-lipis",
+    "title": "RM10,000 upah hantar syabu ke Lipis"
    }
   ]
  },
@@ -11247,6 +11262,41 @@
   "area": "Saratok, Bahagian Betong",
   "lat": 1.7636,
   "lng": 111.4441,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Saluran 122",
+    "link": "https://www.tvsarawak.my/2026/12/08/lolos-beberapa-kali-lelaki-52-tahun-akhirnya-tumpas-curi-23-tandan-sawit/",
+    "title": "Lolos beberapa kali, lelaki 52 tahun akhirnya tumpas curi 23 tandan sawit"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Seludup dadah guna aset ketenteraan: Devid Udin dikenali di Tawau, dua lagi suspek lebih menyendiri - Penduduk",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446311/seludup-dadah-guna-aset-ketenteraan-devid-udin-dikenali-di-tawau-dua-lagi",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T13:38:40.000Z",
+  "place": "Tawau",
+  "area": "Tawau, Bahagian Tawau",
+  "lat": 4.2435,
+  "lng": 117.8853,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Lelaki maut ditetak berhampiran pondok, dua lelaki diberkas polis",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446299/lelaki-maut-ditetak-berhampiran-pondok-dua-lelaki-diberkas-polis",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T12:47:08.000Z",
+  "place": "Taman Sentosa, Klang",
+  "area": "Bandar Sentosa, Bandaraya Klang",
+  "lat": 3.0092,
+  "lng": 101.4676,
+  "precision": "area"
  }
 ]

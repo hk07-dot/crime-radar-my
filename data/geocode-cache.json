@@ -4075,5 +4075,15 @@
   "lng": 101.9086,
   "label": "Lipis, Pahang",
   "kind": "district"
- }
+ },
+ "area4:taman sentosa, klang": {
+  "lat": 3.0092,
+  "lng": 101.4676,
+  "label": "Bandar Sentosa, Bandaraya Klang",
+  "kind": "suburb"
+ },
+ "area4:nanga sungai anak, seblak, saratok": null,
+ "area4:nanga sungai anak, seblak": null,
+ "area4:nanga sungai anak, saratok": null,
+ "area4:nanga sungai anak": null
 }
