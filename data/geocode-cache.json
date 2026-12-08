@@ -4068,5 +4068,12 @@
   "lng": 118.0565,
   "label": "Taman Pak Tak, Batu 7",
   "kind": "neighbourhood"
+ },
+ "area4:lipis, kuantan": null,
+ "area4:lipis": {
+  "lat": 4.3243,
+  "lng": 101.9086,
+  "label": "Lipis, Pahang",
+  "kind": "district"
  }
 }

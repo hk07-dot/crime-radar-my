@@ -10670,6 +10670,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/08/klia-drug-seizure-value-nearly-quadruples-to-rm42m-following-tighter-security-measures/246457",
     "title": "KLIA drug seizure value nearly quadruples to RM42m following tighter security measures"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/807925/berita/semasa/geng-captain-praba-geng-adik-labu-besar-antara-11-kumpulan-tumpas",
+    "title": "Geng Captain Praba, Geng Adik Labu Besar antara 11 kumpulan tumpas"
    }
   ]
  },
@@ -10757,6 +10762,11 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/utama/2026/12/1445566/guru-maut-dipercayai-akibat-tembakan-di-kuarters-sekolah",
     "title": "Guru maut dipercayai akibat tembakan di kuarters sekolah"
+   },
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/kematian-guru-di-marudi-polis-belum-kesan-unsur-jenayah/?utm_source=rss&utm_medium=rss&utm_campaign=kematian-guru-di-marudi-polis-belum-kesan-unsur-jenayah",
+    "title": "Kematian guru di Marudi: Polis belum kesan unsur jenayah"
    }
   ]
  },
@@ -10793,6 +10803,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/08/ops-mega-noda-police-raid-147-entertainment-outlets-and-vice-dens-954-arrested-in-12-days/246384",
     "title": "Ops Mega Noda: Police raid 147 entertainment outlets and vice dens, 954 arrested in 12 days"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/amp/berita/kes/2026/12/1750578/11-kumpulan-jenayah-terancang-tumpas-143-ditahan-bawah-sosma",
+    "title": "11 kumpulan jenayah terancang tumpas, 143 ditahan bawah SOSMA"
    }
   ]
  },
@@ -11197,7 +11212,14 @@
   "area": "Kuantan, Pahang",
   "lat": 3.7974,
   "lng": 103.3219,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/08/police-nab-man-with-178kg-of-syabu-worth-nearly-rm9m-after-car-chase-in-lipis/246486",
+    "title": "Police nab man with 178kg of syabu worth nearly RM9m after car chase in Lipis"
+   }
+  ]
  },
  {
   "type": "drugs",
