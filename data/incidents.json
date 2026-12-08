@@ -11234,5 +11234,19 @@
   "lat": 5.8807,
   "lng": 118.0565,
   "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Lelaki 52 tahun ditahan curi 23 tandan sawit milik Salcra",
+  "link": "https://utusansarawak.com.my/lelaki-52-tahun-ditahan-curi-23-tandan-sawit-milik-salcra/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-52-tahun-ditahan-curi-23-tandan-sawit-milik-salcra",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T12:33:59.000Z",
+  "place": "Saratok",
+  "area": "Saratok, Bahagian Betong",
+  "lat": 1.7636,
+  "lng": 111.4441,
+  "precision": "town"
  }
 ]
