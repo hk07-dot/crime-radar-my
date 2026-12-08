@@ -10598,6 +10598,11 @@
     "outlet": "Astro Awani",
     "link": "https://www.astroawani.com/video/guru-ditemukan-maut-dipercayai-ditembak-di-kuarters-sekolah",
     "title": "Guru ditemukan maut dipercayai ditembak di kuarters sekolah"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/guru-maut-terkena-tembakan-senapang-buatan-sendiri-A2612_xbUVNZ",
+    "title": "Guru maut terkena tembakan senapang buatan sendiri"
    }
   ]
  },
@@ -10655,6 +10660,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/07/khaled-nordin-mindef-to-assess-if-rules-on-military-flights-work-in-practice-after-rmaf-drug-case/246323",
     "title": "Khaled Nordin: Mindef to assess if rules on military flights work in practice after RMAF drug case"
+   },
+   {
+    "outlet": "Bernama",
+    "link": "http://www.bernama.com/en/news.php?id=2645425",
+    "title": "KLIA Drug Seizures Surge Nearly Fourfold To RM42.38 Mln"
    }
   ]
  },
@@ -11037,6 +11047,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446101/lelaki-didakwa-membunuh-kes-langgar-lari-berkaitan-kes-curi-kabel",
     "title": "Lelaki didakwa membunuh kes langgar lari berkaitan kes curi kabel"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446101/lelaki-didakwa-membunuh-kes-langgar-lari-berkaitan-kes-curi-kabel",
+    "title": "Lelaki didakwa membunuh kes langgar lari berkaitan kes curi kabel"
    }
   ]
  },
@@ -11149,6 +11164,20 @@
   "area": "Bandaraya Klang, Klang",
   "lat": 3.0448,
   "lng": 101.4447,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Pemuda terbabit buli jalan raya direman empat hari",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446174/pemuda-terbabit-buli-jalan-raya-direman-empat-hari",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T06:56:34.000Z",
+  "place": "Dungun",
+  "area": "Dungun, Terengganu",
+  "lat": 4.7644,
+  "lng": 103.4184,
   "precision": "town"
  }
 ]
