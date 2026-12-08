@@ -598,132 +598,6 @@
   ]
  },
  {
-  "type": "robbery",
-  "title": "Lelaki bersenjatakan kapak samun kedai runcit",
-  "link": "https://www.sinarharian.com.my/article/799280/berita/semasa/lelaki-bersenjatakan-kapak-samun-kedai-runcit",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Kampung Rantau Panjang, Klang",
-  "area": "Kampung Rantau Panjang, Kampung Batu 3",
-  "lat": 3.0636,
-  "lng": 101.4182,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Sinar Harian",
-    "link": "https://www.sinarharian.com.my/article/798951/berita/semasa/lelaki-warga-asing-cuba-pecah-masuk-rumah-ditahan",
-    "title": "Lelaki warga asing cuba pecah masuk rumah ditahan"
-   }
-  ]
- },
- {
-  "type": "break_in",
-  "title": "Ingatkan rumah kena pecah masuk, rupanya ‘Cik M’ buat kerja",
-  "link": "https://www.kosmo.com.my/2026/10/06/ingatkan-rumah-kena-pecah-masuk-rupanya-cik-m-buat-kerja/",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Petaling Jaya",
-  "area": "Petaling Jaya, Petaling",
-  "lat": 3.0989,
-  "lng": 101.6454,
-  "precision": "town"
- },
- {
-  "type": "assault",
-  "title": "Cobbler pleads not guilty to charges of assault, vehicle theft and public nudity",
-  "link": "https://www.thestar.com.my/news/nation/2026/10/06/cobbler-pleads-not-guilty-to-charges-of-assault-vehicle-theft-and-public-nudity",
-  "outlet": "The Star",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Ayer Keroh",
-  "area": "Ayer Keroh, Majlis Perbandaran Hang Tuah Jaya",
-  "lat": 2.256,
-  "lng": 102.2915,
-  "precision": "area"
- },
- {
-  "type": "murder",
-  "title": "Cemburu kekasih jumpa lelaki lain, motif pelajar POLISAS dibunuh",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1419965/cemburu-kekasih-jumpa-lelaki-lain-motif-pelajar-polisas-dibunuh",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Bentong",
-  "area": "Bentong, Pahang",
-  "lat": 3.3625,
-  "lng": 102.0173,
-  "precision": "town"
- },
- {
-  "type": "police_case",
-  "title": "Suspek tikam lelaki sehingga maut diburu polis",
-  "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/suspek-tikam-lelaki-sehingga-maut-diburu-polis/",
-  "outlet": "Portal Berita RTM",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Perak Tengah",
-  "area": "Perak Tengah, Perak",
-  "lat": 4.25,
-  "lng": 100.9167,
-  "precision": "town"
- },
- {
-  "type": "murder",
-  "title": "Jiran tidak sangka pelajar wanita 19 tahun jadi mangsa bunuh teman lelaki",
-  "link": "https://www.utusan.com.my/berita/2026/10/jiran-tidak-sangka-pelajar-wanita-19-tahun-jadi-mangsa-bunuh-teman-lelaki/",
-  "outlet": "Utusan Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Air Putih",
-  "area": "Ayer Puteh, Bandar Baharu",
-  "lat": 5.1816,
-  "lng": 100.6005,
-  "precision": "area"
- },
- {
-  "type": "murder",
-  "title": "Seorang pelajar perempuan berusia 19 tahun ditemui maut dalam sebuah bilik sewa di sebuah rumah di Jalan Air Putih, Kuantan, Pahang, awal pagi tadi selepas dipercayai dibunuh teman lelakinya. Ketua Polis Daerah Kuantan, Asisten Komisioner Ashari A",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44TzFiaFRPenFKZl9xSjg4b183M0h2YU9SNEo2V3AwdDZPam0ya2NwME1mQThWUnF6c0NNV3h6aHZBdUZ1aE5LTFJkQkE0YWxFcHc?oc=5",
-  "outlet": "Instagram",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Jalan Air Putih",
-  "area": "Lorong Air Putih, Taman Setar",
-  "lat": 6.1114,
-  "lng": 100.3587,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Malaysiakini",
-    "link": "https://www.malaysiakini.com/news/886352-pelajar-19-tahun-maut-dipercayai-dibunuh-teman-lelaki-di-rumah-sewa",
-    "title": "Pelajar 19 tahun maut dipercayai dibunuh teman lelaki di rumah sewa"
-   }
-  ]
- },
- {
-  "type": "robbery",
-  "title": "Suspek ketujuh samun kedai emas Genting Highlands ditahan di KLIA",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEpid3ZwRG5sY09kYkU5bmgwUVRKeVhaU1pkZzVWTzBrUjkzbkNDUHNkN1M4OW9aX0VMcUJ2Mkt6T09LQnZYWlJSblBOVDd2YTJneDdSQjZEcHk5Tm5IZnV0MFVuS2RYU3BGdXhhLTI2akJ5dHFBVEg4ODRqdkdrbDFBWmo0Wjk4ZUgzQXdHSThUcVNNOWpMNlBVQUVpRHdQNHNTSEtxWEhIWU0xdHRSN2k3SjhSa0HSAbwBQVVfeXFMUDlINU85Q29UWVFlLXJ6MXM4MEJsUWxiUnlfQXJhRXA3aFR5ejZZVGpSdDFpTXV3b0lITlZjOGl3NW1BS1p3aFR0Yk9VM3BEdUpYaTZyaklFV2RmNklnazJtZ290ZlE5c3kzUzVCclVQaGxzZ1hQaFNVbHpERUNqVFhtOXYwb3JqNlFaeWVveExpT3h1aU9Ob1Rjek5ucm1mY1BjUElwclBkeHA0aU5DMTB1MUlOWjZEeldodDY?oc=5",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Sepang",
-  "area": "Sepang, Selangor",
-  "lat": 2.8009,
-  "lng": 101.7094,
-  "precision": "area"
- },
- {
   "type": "theft",
   "title": "Kes dera: Amah didakwa curi, rosakkan barang",
   "link": "https://www.sinarharian.com.my/article/801593/berita/semasa/kes-dera-amah-didakwa-curi-rosakkan-barang",
@@ -4175,34 +4049,6 @@
   "precision": "town"
  },
  {
-  "type": "theft",
-  "title": "Two men claim trial to Johor lorry theft after 100km police chase; one faces three more charges",
-  "link": "https://malaysia.news.yahoo.com/two-men-claim-trial-johor-072605985.html",
-  "outlet": "Yahoo",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Malay",
-  "area": "Kampung Melayu Sungai Lembing, Sungai Lembing",
-  "lat": 3.9202,
-  "lng": 103.0367,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "2 lelaki mengaku tidak bersalah curi lori di Masai",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2NRXzJoWjZfNlRlQ1BId2ZvclBVWTFoRTQwSDNBQkJrUFpuVUlXOS1MZ0FydGJRQkpzaU5XNFppVVhyLTlhLXV1WDVHSUxDWkdRMmpNQ1pmZU1kR3JkWjBzTkVuNHBNdGM3S3FpX2IwNXA2aTVyUHQtUFdKYkwwbEhVaHpHdkhGVy1qeV91Zw?oc=5",
-  "outlet": "Buletin TV3",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Masai",
-  "area": "Masai, Johor Bahru",
-  "lat": 1.4865,
-  "lng": 103.8854,
-  "precision": "area"
- },
- {
   "type": "drugs",
   "title": "Upah RM600 angkut dadah, lelaki ditahan dengan ganja bernilai RM29,000",
   "link": "https://www.sinarharian.com.my/article/805353/berita/semasa/upah-rm600-angkut-dadah-lelaki-ditahan-dengan-ganja-bernilai-rm29000",
@@ -4501,20 +4347,6 @@
   "lat": 6.1232,
   "lng": 100.3684,
   "precision": "town"
- },
- {
-  "type": "police_case",
-  "title": "“Suspek sendiri hubungi polis” – Pelajar 19 Tahun Ditemui M*ut Di Bilik Sewa",
-  "link": "https://lobakmerah.com/suspek-sendiri-hubungi-polis-pelajar-19-tahun-ditemui-mut-di-bilik-sewa/",
-  "outlet": "Lobak Merah",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-06T07:00:00.000Z",
-  "place": "Jalan Air Putih",
-  "area": "Lorong Air Putih, Taman Setar",
-  "lat": 6.1114,
-  "lng": 100.3587,
-  "precision": "area"
  },
  {
   "type": "police_case",
@@ -10941,6 +10773,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/807818/berita/semasa/147-serbuan-seluruh-negara-954-individu-dicekup-dalam-ops-mega-noda",
     "title": "147 serbuan seluruh negara, 954 individu dicekup dalam Ops Mega Noda"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/08/ops-mega-noda-police-raid-147-entertainment-outlets-and-vice-dens-954-arrested-in-12-days/246384",
+    "title": "Ops Mega Noda: Police raid 147 entertainment outlets and vice dens, 954 arrested in 12 days"
    }
   ]
  },
@@ -11137,6 +10974,34 @@
   "area": "Majlis Bandaraya Ipoh, Kinta",
   "lat": 4.5987,
   "lng": 101.09,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "‘Especially for you’: Drug haul worth almost RM1m found in car in Taiping, two held",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/08/especially-for-you-drug-haul-worth-almost-rm1m-found-in-car-in-taiping-two-held/246387",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T00:44:00.000Z",
+  "place": "Taiping, Ipoh",
+  "area": "Taman Taiping, Kampung Kuchai",
+  "lat": 4.583,
+  "lng": 101.0807,
+  "precision": "area"
+ },
+ {
+  "type": "vandalism",
+  "title": "Rumah musnah dipercayai dibakar jiran",
+  "link": "https://www.bharian.com.my/berita/kes/2022/07/974240/rumah-musnah-dipercayai-dibakar-jiran?fbclid=IwAR1bVQAj4ss0NXTSLIe219IE5FNYU4GgnyMbzdcYbmdYpdQ0HwD9feqwTds",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-05T14:58:00.000Z",
+  "place": "Tumpat",
+  "area": "Tumpat, Kelantan",
+  "lat": 6.1764,
+  "lng": 102.1663,
   "precision": "town"
  }
 ]
