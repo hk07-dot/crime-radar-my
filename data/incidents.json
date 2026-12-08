@@ -11032,6 +11032,11 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446007/suspek-insiden-langgar-lari-terkait-kes-curi-kabel-akan-didakwa-membunuh",
     "title": "Suspek insiden langgar lari terkait kes curi kabel akan didakwa membunuh"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446101/lelaki-didakwa-membunuh-kes-langgar-lari-berkaitan-kes-curi-kabel",
+    "title": "Lelaki didakwa membunuh kes langgar lari berkaitan kes curi kabel"
    }
   ]
  },
@@ -11047,7 +11052,19 @@
   "area": "Kampung Bedukan, Ranau",
   "lat": 5.8982,
   "lng": 116.6548,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTVdWd0o4eDVDN3NGQjVsQ1UzSXdhYW5EM2x5NVBmalBYcUhTYUZhUW54TGIwRVZfTHZoQmkwdV9qdlEwMk9ST3pwU3pvOUlWbkVMX0pKaFBMVlUxWFpuTVVCdjhweU0tRTBhR0NDNTZkLW9vN2JzeGppMVE2YUhsNXFWSHlkaGRWNkxmN2MwbWJiWS1mNGZwZGx6b3RmbEU5d0xoMjZXcWNxNzFWWVRDcERiV2wyaEZVdUpfbjRKYUl3LU9IZ283ZW55N2NjSjZUVkpBcjNoaDFXenJCRGc?oc=5",
+    "title": "Tiga Lelaki Menyamar Polis, Samun Peniaga Dicekup #mgflash Tiga lelaki yang menyamar sebagai pegawai polis dan menyamun serta memukul seorang peniaga kedai runcit 24 jam di Kampung Ranau, di Kota Marudu, ditahan polis hanya 87 minit selepas kejadian, awal pagi tadi. #malaysiagazette #Samun #MenyamarSebagaiPolis"
+   },
+   {
+    "outlet": "Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWjE4ZlcwWnJuWmFsUld4VVlGQmZkUC16VVIzV1loTmZFdHppYXBRVVZnbkhLaDhkbEI4T2Z4TWE0N2xDck15UURoU3Z1MW1sdld6cXI4SExhTE5RVHJxbzQzZEhaQlJkNmZVcXYwMng4d2xlU19yNnNCYXhFQmRlMkJKelN5S19KUUZuSDkzemRGXzlHV2g0MVN1d21KbXZCUjlFNGtMc3NtbU52VllFMklIY2oyaUwwb3lCRVFhR0ZnOXR2bnRCeGczUU9jUk5yWmRBMzV2eXM5dDh6a1Nv?oc=5",
+    "title": "Malaysia Gazette. . Tiga Lelaki Menyamar Polis, Samun Peniaga Dicekup #mgflash Tiga lelaki yang menyamar sebagai pegawai polis dan menyamun serta memukul seorang peniaga kedai runcit 24 jam di Kampung Ranau, di Kota Marudu, ditahan polis hanya 87 minit selepas kejadian, awal pagi tadi. #malaysiagazette #Samun #MenyamarSebagaiPolis"
+   }
+  ]
  },
  {
   "type": "robbery",
@@ -11067,6 +11084,46 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446021/menyamar-polis-samun-peniaga-tiga-lelaki-ditahan-dalam-masa-87-minit",
     "title": "Menyamar polis, samun peniaga, tiga lelaki ditahan dalam masa 87 minit"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446021/menyamar-polis-samun-peniaga-tiga-lelaki-ditahan-dalam-masa-87-minit",
+    "title": "Menyamar polis, samun peniaga, tiga lelaki ditahan dalam masa 87 minit"
+   }
+  ]
+ },
+ {
+  "type": "murder",
+  "title": "Lelaki didakwa bunuh Thanus dalam kes curi kabel di Iskandar Puteri",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUW1iMGx1QUFlcnRacGE0M1VpUElZYVVDUzJ2cHVNWmlJYUVuWHAwcVdKY2pQbHlocVA5SmQxWlhjYksxZGdNUllwRUtiOW9KdHJzQTAyQTdXam85TTVUXzJNZTlwNXM5THYzUUU2bDhKZjhEdVFpcEN0VC12RXdnVzhJWEFJZVRyWW1JQlZCN1hqbWJLR2VZeHl3S0lQUQ?oc=5",
+  "outlet": "utusanmelayuplus.com",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T04:54:57.000Z",
+  "place": "Iskandar Puteri",
+  "area": "Iskandar Puteri, Johor Bahru",
+  "lat": 1.4523,
+  "lng": 103.6145,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Seludup dadah guna aset TUDM: 'Jangan buat andaian berdasarkan foto' -Nizam",
+  "link": "https://www.sinarharian.com.my/article/807869/berita/semasa/seludup-dadah-guna-aset-tudm-jangan-buat-andaian-berdasarkan-foto--nizam",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T04:53:00.000Z",
+  "place": "Kota Kinabalu",
+  "area": "Kota Kinabalu, Bahagian Pantai Barat",
+  "lat": 5.978,
+  "lng": 116.0729,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/08/sabah-umno-alleged-rmaf-drug-syndicate-mastermind-no-longer-a-member/246428",
+    "title": "Sabah Umno: Alleged RMAF drug syndicate mastermind no longer a member"
    }
   ]
  }

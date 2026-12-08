@@ -4046,5 +4046,12 @@
   "lng": 116.6548,
   "label": "Kampung Bedukan, Ranau",
   "kind": "village"
- }
+ },
+ "area4:taman nusa bestari, iskandar puteri, johor bahru": {
+  "lat": 1.4938,
+  "lng": 103.6533,
+  "label": "Taman Nusa Bestari 2, Bukit Indah",
+  "kind": "neighbourhood"
+ },
+ "area4:johannesburg": null
 }
