@@ -4039,5 +4039,12 @@
   "lng": 103.6533,
   "label": "Taman Nusa Bestari 2, Bukit Indah",
   "kind": "neighbourhood"
+ },
+ "area4:kampung ranau, kota marudu": null,
+ "area4:kampung ranau": {
+  "lat": 5.8982,
+  "lng": 116.6548,
+  "label": "Kampung Bedukan, Ranau",
+  "kind": "village"
  }
 }
