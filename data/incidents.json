@@ -11003,5 +11003,26 @@
   "lat": 6.1764,
   "lng": 102.1663,
   "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Seorang suspek kes curi kabel didakwa membunuh hari ini",
+  "link": "https://utusanmelayuplus.com/seorang-suspek-kes-curi-kabel-didakwa-membunuh-hari-ini/",
+  "outlet": "https://utusanmelayuplus.com/",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T02:06:20.000Z",
+  "place": "Taman Nusa Bestari, Johor Bahru",
+  "area": "Taman Nusa Bestari 2, Bukit Indah",
+  "lat": 1.4938,
+  "lng": 103.6533,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446007/suspek-insiden-langgar-lari-terkait-kes-curi-kabel-akan-didakwa-membunuh",
+    "title": "Suspek insiden langgar lari terkait kes curi kabel akan didakwa membunuh"
+   }
+  ]
  }
 ]

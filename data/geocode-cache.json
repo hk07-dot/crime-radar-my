@@ -4033,5 +4033,11 @@
  },
  "area4:instagram story, riena": null,
  "area4:instagram story": null,
- "area4:manhattan": null
+ "area4:manhattan": null,
+ "area4:taman nusa bestari, johor bahru": {
+  "lat": 1.4938,
+  "lng": 103.6533,
+  "label": "Taman Nusa Bestari 2, Bukit Indah",
+  "kind": "neighbourhood"
+ }
 }
