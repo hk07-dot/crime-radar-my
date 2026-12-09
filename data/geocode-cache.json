@@ -4106,5 +4106,19 @@
   "lng": 101.3885,
   "label": "Brinchang, Cameron Highlands",
   "kind": "town"
- }
+ },
+ "area4:pagoh": {
+  "lat": 2.1495,
+  "lng": 102.7715,
+  "label": "Pagoh, Muar",
+  "kind": "town"
+ },
+ "area4:bukit kayu hitam, alor setar": null,
+ "area4:lahad datu, atm, kuala lumpur": null,
+ "area4:lahad datu, atm": null,
+ "area4:lahad datu, kuala lumpur": null,
+ "area4:marang, kuala lumpur": null,
+ "area4:kampung katagayan, tambunan, keningau": null,
+ "area4:kampung katagayan, keningau": null,
+ "area4:kampung sungai terentang": null
 }

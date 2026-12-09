@@ -11163,7 +11163,14 @@
   "area": "Lahad Datu, Bahagian Tawau",
   "lat": 5.1155,
   "lng": 118.4306,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808018/berita/semasa/tujuh-warga-filipina-bersenjata-dicekup-di-lahad-datu-atm-dan-pdrm-siasat-motif-sebenar",
+    "title": "Tujuh warga Filipina bersenjata dicekup di Lahad Datu, ATM dan PDRM siasat motif sebenar"
+   }
+  ]
  },
  {
   "type": "robbery",
@@ -11234,5 +11241,68 @@
   "lat": 4.4917,
   "lng": 101.3885,
   "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Pegawai polis, kastam antara 9 ditahan berparti dadah dalam kabin dipercayai tempat pengedaran dadah",
+  "link": "https://www.sinarharian.com.my/article/808025/berita/semasa/pegawai-polis-kastam-antara-9-ditahan-berparti-dadah-dalam-kabin-dipercayai-tempat-pengedaran-dadah",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T05:58:00.000Z",
+  "place": "Bukit Kayu Hitam",
+  "area": "Bukit Kayu Hitam, Bukit Kachi",
+  "lat": 6.5053,
+  "lng": 100.4208,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446541/pegawai-polis-kastam-antara-9-ditahan-berpesta-dekat-kawasan-kandang-lembu",
+    "title": "Pegawai polis, kastam antara 9 ditahan 'berpesta' dekat kawasan kandang lembu, disyaki terbabit edar dadah"
+   }
+  ]
+ },
+ {
+  "type": "robbery",
+  "title": "Maid interrupts robbery in progress in Pagoh; couple found tied up with woman dead, husband injured",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY29QcXYtaXcwdDRjLTN0Nnk5Qm9JUWx6N1B4WmtSdjFrSl9KTmQxdWMya3BSTUkxOW40V3RaRTZxbkhOTmE3bEVYNUE2S3RUc1AzWThMWE1Qbk9wZXlFbU9aOEhZR2FubzYxeXFjNEdEY1BPbnBGQk1pdng4TzhxRXJhZ21tODlzeXlJOGhXejVmcHluLVVzbFcyLWJ0ZTM1WUFKZmJPanpta1BZODNsdEVNU1lqR2JzUFB2RUd4UW9kdFBFTU5LSk9jQkdwX3gyTUEyaTFPUzdHWVh1OFZXRTVka0llaDlaekc40gHwAUFVX3lxTE1MZjJNTXZhTG12X3hmWnVDNHVJS1BuUklpMHlEUVJjU0tfLTdpMWNsa245dklmOV9fR1VVUmNMYTRhNmg5Um1FYWpxbnFoWlUybmZmQzVrN1V6azJrSHNRRm1OandOOEtTX1ZuMHRZSjJhNVN2MVh4S0t0cWE2bGlfVmxsc1RHTXROQ0RDVXk2UnJHMXBTWkhmYmtzSHJYU0x4Qm9kcXlfOGN5blRRQmFxZWt1MnV3T2RoVnM3ZVFNU0tIOUFQd28xYl9ld0Y5XzFHaVM4YTRoaThHUEc2Q2c1ZTZhZU03b0g3eWJxc25kdg?oc=5",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T05:52:25.000Z",
+  "place": "Pagoh",
+  "area": "Pagoh, Muar",
+  "lat": 2.1495,
+  "lng": 102.7715,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Elderly woman killed, husband hurt in Pagoh home robbery",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNUZzY2lnTV9NLUZsZk9RXy1LaXl0UndoZzQtLXJuLWY3aDRGZTQ3TThXYVVpdGRvMW9pbl9rZGVFcTI0NTJoZmJCWVNPdXpGQ3hTLV90c3pjTnVFdEVHMkhCNDUzdjdudmttM2NWUENaRzNhRERSY3ZrT2NsUUw4YlBDdWtlWFFWZW9Ody1OSUJGWmdqa2FkcnpMUlJDSVNneEFSTVR6UXHSAa4BQVVfeXFMUG1rWVd5bFBfZFVYVmhZc2xfbkQ5OXVzOUlFMHRFcV9MZU9GbE1tSFFoMEpKcVZhMnRXVFVJa2VPMmhkZ1FRUnVSRkoyRVg1ODNweGhjUnljOFFSMldndXhCT3lmVWZmb2MzQktyVVZyYTJYR1dKcGpEMmNGZzN5cUtvRGpfd1ZjRmI5SFFMbWVsN3g4Y0JabVZQcE5kcURrcWtkZkRJazNvMFNtYXVn?oc=5",
+  "outlet": "NST Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T04:44:29.000Z",
+  "place": "Pagoh",
+  "area": "Pagoh, Muar",
+  "lat": 2.1495,
+  "lng": 102.7715,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Selisih faham, tekanan selepas bercerai dipercayai punca ibu maut ditikam",
+  "link": "https://www.astroawani.com/berita-malaysia/selisih-faham-tekanan-selepas-bercerai-dipercayai-punca-ibu-maut-ditikam",
+  "outlet": "Astro Awani",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T04:00:52.000Z",
+  "place": "Keningau",
+  "area": "Keningau, Bahagian Pedalaman",
+  "lat": 5.2179,
+  "lng": 116.2463,
+  "precision": "town"
  }
 ]
