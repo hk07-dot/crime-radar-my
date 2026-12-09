@@ -10801,6 +10801,16 @@
     "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
     "link": "https://www.utusan.com.my/nasional/2026/12/devid-udin-dua-rakan-larikan-diri-ke-negara-jiran/?utm_source=rss&utm_medium=rss&utm_campaign=devid-udin-dua-rakan-larikan-diri-ke-negara-jiran",
     "title": "Devid Udin, dua rakan larikan diri ke negara jiran"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/op-vulture-53-sindiket-ah-long-tumpas-486-individu-ditahan/?utm_source=rss&utm_medium=rss&utm_campaign=op-vulture-53-sindiket-ah-long-tumpas-486-individu-ditahan",
+    "title": "Op Vulture: 53 sindiket Ah Long tumpas, 486 individu ditahan"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/09/53-sindiket-along-tumpas-486-individu-ditahan/?utm_source=rss&utm_medium=rss&utm_campaign=53-sindiket-along-tumpas-486-individu-ditahan",
+    "title": "53 sindiket along tumpas, 486 individu ditahan"
    }
   ]
  },
@@ -11240,6 +11250,11 @@
     "outlet": "Berita Harian",
     "link": "https://www.bharian.com.my/berita/nasional/2026/12/1751547/warga-emas-maut-suami-cedera-dalam-kejadian-samun?source=widget",
     "title": "Warga emas maut, suami cedera dalam kejadian samun"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446612/ada-kesan-darah-atas-katil-pisau-di-lantai-anak-mangsa-samun",
+    "title": "'Ada kesan darah atas katil, pisau di lantai' - Anak mangsa samun"
    }
   ]
  },
@@ -11410,6 +11425,44 @@
   "area": "Jalan Sekolah, SK 8",
   "lat": 3.0241,
   "lng": 101.7024,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52eVVyeUVKdXRqWXBMM3RfMHl6OXpVcnhyWS1IX2NwbnlBd0MxbnJ4OFRXT1NjbnFaNkVxWWwzSlFKZzZTU3UxNWNzVkFpTnhvS1E?oc=5",
+    "title": "Suasana tenang di sebuah kawasan perumahan di Jalan Sekolah, Pagoh, Johor bertukar menjadi mimpi ngeri awal pagi tadi selepas seorang wanita warga emas dilaporkan maut, manakala suaminya cedera dalam satu kejadian samun. Lebih menyayat hati"
+   },
+   {
+    "outlet": "Lobak Merah",
+    "link": "https://lobakmerah.com/ibu-terbaring-lemah-atas-katil-terima-panggilan-cemas-pembantu-rumah-anak-terkejut-ibu-mut-disamun/",
+    "title": "“Ibu terbaring lemah atas katil” – Terima Panggilan Cemas Pembantu Rumah, Anak Terkejut Ibu M*ut Disamun"
+   }
+  ]
+ },
+ {
+  "type": "robbery",
+  "title": "‘Sweetheart, don’t come in’: Singapore envoy tells court how he confronted armed robbers at Bangsar clinic, suffered eye injury",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/09/sweetheart-dont-come-in-singapore-envoy-tells-court-how-he-confronted-armed-robbers-at-bangsar-clinic-suffered-eye-injury/246612",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T10:39:00.000Z",
+  "place": "Bangsar, Kuala Lumpur",
+  "area": "Bangsar, Kuala Lumpur",
+  "lat": 3.1308,
+  "lng": 101.6694,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "The Star",
+    "link": "https://www.thestar.com.my/news/nation/2026/12/09/039sweetheart-don039t-come-in039-s039pore-envoy-testifies-about-ordeal-struggle-during-bangsar-gang-robbery",
+    "title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/singapore-envoy-recounts-harrowing-robbery-at-bangsar-ayurvedic-centre",
+    "title": "Singapore envoy recounts harrowing robbery at Bangsar ayurvedic centre"
+   }
+  ]
  }
 ]

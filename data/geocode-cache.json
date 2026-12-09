@@ -4136,5 +4136,17 @@
   "lng": 101.7024,
   "label": "Jalan Sekolah, SK 8",
   "kind": "residential"
- }
+ },
+ "area4:bangsar, kuala lumpur": {
+  "lat": 3.1308,
+  "lng": 101.6694,
+  "label": "Bangsar, Kuala Lumpur",
+  "kind": "suburb"
+ },
+ "area4:jalan klang lama, kuala lumpur": null,
+ "area4:jalan klang lama": null,
+ "area4:mymensingh": null,
+ "area4:mymensingh's nandail": null,
+ "area4:nexus, mymensingh": null,
+ "area4:m'sia-thai": null
 }
