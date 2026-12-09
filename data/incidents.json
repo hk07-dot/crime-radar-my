@@ -11179,6 +11179,16 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/808018/berita/semasa/tujuh-warga-filipina-bersenjata-dicekup-di-lahad-datu-atm-dan-pdrm-siasat-motif-sebenar",
     "title": "Tujuh warga Filipina bersenjata dicekup di Lahad Datu, ATM dan PDRM siasat motif sebenar"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/09/seven-armed-filipinos-detained-in-lahad-datu-to-be-remanded-for-four-days-from-tomorrow-says-sabah-police-chief/246619",
+    "title": "Seven armed Filipinos detained in Lahad Datu to be remanded for four days from tomorrow, says Sabah police chief"
+   },
+   {
+    "outlet": "Bernama",
+    "link": "http://www.bernama.com/en/news.php?id=2645850",
+    "title": "ESSCOM On High Alert After Seven Individuals Arrested With Weapons In Lahad Datu"
    }
   ]
  },
@@ -11316,6 +11326,11 @@
     "outlet": "Kosmo Online",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPenkwUGdSVUVaY0pBSktMT0stVWMwY3ZZTl8yUDg2M0FjMWRiakU1bzZSRUxGSG5sblgxOUpBaHRxWTItY0gxTHkxaDRweWVMQWc5R1Y3cmJfTkhiSDlJMGs5WjN5eW9nNDl6bEsyR3BkalpVNnA4MVN3ZGtjeFp4QzdXVWZzRFI0NUVrQk1Ydw?oc=5",
     "title": "Isteri maut, suami cedera dalam kes samun di Pagoh"
+   },
+   {
+    "outlet": "Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVmdwMlJFc0ZLbTlPN3hGMHJBaGZRcVVYOF9iVkEtVmw5ejlwUGhaejlUc280NXVEV3dhS2hkWEpzenIzbUVvSURySFZNRlNORmlhSFV6emFlM1Y5WWZHcTcycUlhN0JiYXNfMnppcEhEb3JJT2Jnbkg4MWFDeWZSazVOVTlDX096S3dTNl9ESEtMZVlvRDVXMldxdUFqa2VSN2hnSkVFT3JZSk5ZZGVfNDJsX3pfSVlzRlc4OW1MX1NQR3FMMjAyXzRLSC00QUNUVFE4V0ZZWmQxYnNINGc?oc=5",
+    "title": "Warga Emas Ditemui Maut Terikat, Suami Cedera Disamun #mgflash Suasana hening awal pagi di pekan Pagoh bertukar menjadi mimpi ngeri apabila sepasang suami isteri warga emas menjadi mangsa samun di kediaman mereka di Jalan Sekolah, hari ini. #malaysiagazette #Samun"
    }
   ]
  },
@@ -11462,6 +11477,42 @@
     "outlet": "Free Malaysia Today",
     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/singapore-envoy-recounts-harrowing-robbery-at-bangsar-ayurvedic-centre",
     "title": "Singapore envoy recounts harrowing robbery at Bangsar ayurvedic centre"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808097/berita/semasa/pesuruhjaya-tinggi-singapura-imbau-detik-cemas-berdepan-perompak-di-klinik-di-bangsar",
+    "title": "Pesuruhjaya Tinggi Singapura imbau detik cemas berdepan perompak di klinik di Bangsar"
+   },
+   {
+    "outlet": "The Sun Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3VMZFNhc2gtdHdQSXczN1M1OGtiSGJ4T1hBM3VzOVFMazVTMnZaaXJQZnprdEtfblFLYUFfdDJHNlUtNmxJZTk2YUwtYkJ1ZUdKcVdjWGNsYU8yMzNMOFJCUWdGUUhzSXZuUmZELUVudVBVWVh3YjdpajNhQnVTYkNzWTNXYVU2VDVmbFEtZFVoTnRYMzlFRWs4TnNDSjU1TkY3TW9DWlM?oc=5",
+    "title": "Singapore High Commissioner tells court of armed robbery ordeal at Bangsar clinic"
+   },
+   {
+    "outlet": "The Straits Times",
+    "link": "https://www.straitstimes.com/asia/se-asia/sweetheart-dont-come-in-spore-envoy-testifies-about-ordeal-struggle-during-kl-gang-robbery",
+    "title": "S’pore’s High Commissioner to Malaysia testifies over ordeal during KL gang robbery"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Penjawat awam ditahan minta 'upah' RM2,000 hasil baka lembu",
+  "link": "https://www.sinarharian.com.my/article/808096/berita/semasa/penjawat-awam-ditahan-minta-upah-rm2000-hasil-baka-lembu",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T12:20:00.000Z",
+  "place": "Shah Alam",
+  "area": "Shah Alam, Petaling",
+  "lat": 3.0739,
+  "lng": 101.5185,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808087/berita/semasa/ketua-kampung-ditahan-sprm-disyaki-salah-guna-kedudukan-lantik-syarikat-isteri",
+    "title": "Ketua kampung ditahan SPRM, disyaki salah guna kedudukan lantik syarikat isteri"
    }
   ]
  }
