@@ -11225,6 +11225,21 @@
     "outlet": "Berita Harian",
     "link": "https://www.bharian.com.my/berita/nasional/2026/12/1751547/warga-emas-maut-suami-cedera-dalam-kejadian-samun",
     "title": "Warga emas maut, suami cedera dalam kejadian samun"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446612/ada-kesan-darah-atas-katil-pisau-di-lantai-anak-mangsa-samun",
+    "title": "'Ada kesan darah atas katil, pisau di lantai' - Anak mangsa samun"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/berita/kes/2026/12/1751951/wanita-maut-kes-samun-darah-atas-katil-ibu-pisau-ditemui-di-lantai-anak?source=widget",
+    "title": "Wanita maut kes samun: 'Darah atas katil ibu, pisau ditemui di lantai' - Anak sulung"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/berita/nasional/2026/12/1751547/warga-emas-maut-suami-cedera-dalam-kejadian-samun?source=widget",
+    "title": "Warga emas maut, suami cedera dalam kejadian samun"
    }
   ]
  },
@@ -11275,7 +11290,19 @@
   "area": "Pagoh, Muar",
   "lat": 2.1495,
   "lng": 102.7715,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "The Vibes",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUxpUE1SaVBuVjFwSjM2OEpjb0pYTTlGZE5JRnRmRVU2OEotdlkyRWtZeTRmWmY2aURkLW9wYk1sOFp0Z3ZfclFGc0kwVzZSMFNXVDB5LW9aUHNjNElfZG9jUVVoY3dfNWY4enZkVVc2a1dRREIzVnJzcDlwaU9XaV9fYVdrUVltVG9EVFFHU0Zsb21VYUs2MWE4QzVyUzFrNzlYN2FNVlVXMXJfRmp1bUNiSGZtMnNucm1JYjNNUEl2NUFmY0pmTy0wNUdOdFU?oc=5",
+    "title": "Domestic helper confronts intruder as elderly couple attacked in Pagoh robbery"
+   },
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPenkwUGdSVUVaY0pBSktMT0stVWMwY3ZZTl8yUDg2M0FjMWRiakU1bzZSRUxGSG5sblgxOUpBaHRxWTItY0gxTHkxaDRweWVMQWc5R1Y3cmJfTkhiSDlJMGs5WjN5eW9nNDl6bEsyR3BkalpVNnA4MVN3ZGtjeFp4QzdXVWZzRFI0NUVrQk1Ydw?oc=5",
+    "title": "Isteri maut, suami cedera dalam kes samun di Pagoh"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -11289,7 +11316,14 @@
   "area": "Pagoh, Muar",
   "lat": 2.1495,
   "lng": 102.7715,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "NST Online",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVZIcHB3TnRMZm10UVV5Q3o1bS1iOE9SY29mOGN1M0gtY1BLOERudnY2ZEJDRTdwalFZbXAxTTg5Wk1uZEY5RVdhN3ExR01jY3hMS3NzWmctWDN4UmpkNTBBemdLei0tSm5oeDhGSDJVT2NRTG9uaFFpMDBlMnRwYmV6a25kYnU0UUs5dENrLXBXOGhvRGhMcF94VGlsQ0NpQVlYUnVOVGlIZGlpdXAwamdKd9IBuAFBVV95cUxNWVVvT29uanJsREVkLXJSa3lqMkxzLWJuT1plUmVoM2o3UzVmS2R4T2lOM215M1lucW16RDFGNjlJemUzYmU4R3NUbDJXUm40NldyVHdjM3NrLTVVZlVPQ2tnazVrMnZCcUVzNktnQ3BQY3lhdmVkX1l1TzFudWJ1SWV0NzhRaVlkRTVjWmVvandrU1JyNlB0eldhbDN2NjlNMWRvYzhTTnhNRjlOYTc2dTlwcUdlUEV0?oc=5",
+    "title": "[UPDATED] Elderly woman killed, husband hurt in Pagoh home robbery"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -11304,5 +11338,78 @@
   "lat": 5.2179,
   "lng": 116.2463,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Seludup dadah guna set TUDM: Polis siasat kemungkinan sindiket biayai militan",
+  "link": "https://www.sinarharian.com.my/article/808055/berita/semasa/seludup-dadah-guna-set-tudm-polis-siasat-kemungkinan-sindiket-biayai-militan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T08:13:00.000Z",
+  "place": "Shah Alam",
+  "area": "Shah Alam, Petaling",
+  "lat": 3.0739,
+  "lng": 101.5185,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/09/police-believe-three-wanted-suspects-in-rmaf-linked-drug-case-have-fled-to-indonesia/246577",
+    "title": "Police believe three wanted suspects in RMAF-linked drug case have fled to Indonesia"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808049/berita/semasa/video-sindiket-dadah-eksploitasi-kargo-ke-sabah-sarawak-tumpas-berkait-geng-devid",
+    "title": "[VIDEO] Sindiket dadah eksploitasi kargo ke Sabah, Sarawak tumpas, berkait Geng Devid"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446585/polis-rampas-dadah-rm5205-juta-sindiket-dadah-guna-aset-tentera-disyaki",
+    "title": "Polis rampas dadah RM52.05 juta, sindiket dadah guna aset tentera disyaki terbabit"
+   }
+  ]
+ },
+ {
+  "type": "assault",
+  "title": "[VIDEO] Penganalisis perniagaan mengaku tidak bersalah serang MB Kelantan",
+  "link": "https://www.sinarharian.com.my/article/808028/berita/semasa/video-penganalisis-perniagaan-mengaku-tidak-bersalah-serang-mb-kelantan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T06:20:00.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Dalam longkang pun tidak selamat",
+  "link": "https://www.kosmo.com.my/2026/12/09/dalam-longkang-pun-tidak-selamat/?utm_source=rss&utm_medium=rss&utm_campaign=dalam-longkang-pun-tidak-selamat",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T04:56:04.000Z",
+  "place": "Pekan Nenas, Pontian",
+  "area": "Pekan Nanas, Pontian",
+  "lat": 1.5068,
+  "lng": 103.5127,
+  "precision": "area"
+ },
+ {
+  "type": "robbery",
+  "title": "Kejadian samun di rumah, wanita warga emas maut, suami cedera",
+  "link": "https://mediaselangor.com/ms/2026/12/411818",
+  "outlet": "Media Selangor",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T13:35:00.000Z",
+  "place": "Jalan Sekolah",
+  "area": "Jalan Sekolah, SK 8",
+  "lat": 3.0241,
+  "lng": 101.7024,
+  "precision": "area"
  }
 ]

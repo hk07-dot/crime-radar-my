@@ -4120,5 +4120,21 @@
  "area4:marang, kuala lumpur": null,
  "area4:kampung katagayan, tambunan, keningau": null,
  "area4:kampung katagayan, keningau": null,
- "area4:kampung sungai terentang": null
+ "area4:kampung sungai terentang": null,
+ "area4:rmaf-linked, shah alam": null,
+ "area4:rmaf-linked": null,
+ "area4:lembah klang, sabah, shah alam": null,
+ "area4:lembah klang, shah alam": null,
+ "area4:pekan nenas, pontian": {
+  "lat": 1.5068,
+  "lng": 103.5127,
+  "label": "Pekan Nanas, Pontian",
+  "kind": "town"
+ },
+ "area4:jalan sekolah": {
+  "lat": 3.0241,
+  "lng": 101.7024,
+  "label": "Jalan Sekolah, SK 8",
+  "kind": "residential"
+ }
 }
