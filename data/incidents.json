@@ -10501,6 +10501,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/807670/berita/semasa/video-reman-suspek-serang-mb-kelantan-disambung-dua-hari",
     "title": "[VIDEO] Reman suspek serang MB Kelantan disambung dua hari"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446430/lelaki-serang-mb-kelantan-didakwa-di-mahkamah-pagi-ini",
+    "title": "Lelaki serang MB Kelantan didakwa di mahkamah pagi ini"
    }
   ]
  },
@@ -10956,7 +10961,14 @@
   "area": "Iskandar Puteri, Johor Bahru",
   "lat": 1.4523,
   "lng": 103.6145,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/09/shattered-arm-collapsed-lung-survivor-mourns-friend-killed-in-suspected-cable-theft-hit-and-run-in-iskandar-puteri/246509",
+    "title": "Shattered arm, collapsed lung: Survivor mourns friend killed in suspected cable theft hit-and-run in Iskandar Puteri"
+   }
+  ]
  },
  {
   "type": "drugs",
