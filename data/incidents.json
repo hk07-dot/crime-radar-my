@@ -11377,6 +11377,16 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446780/polis-klasifikasi-kematian-wanita-warga-emas-dalam-kejadian-samun-sebagai",
     "title": "Polis klasifikasi kematian wanita warga emas dalam kejadian samun sebagai kes bunuh"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446780/polis-klasifikasi-kematian-wanita-warga-emas-dalam-kejadian-samun-sebagai",
+    "title": "Polis klasifikasi kematian wanita warga emas dalam kejadian samun sebagai kes bunuh"
+   },
+   {
+    "outlet": "NST Online",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYl9ZSlRnb3MxNWVzYnJwSGtmUGhfazRuNktfOEVGN0ctdXlfemF3ZVVvenBocHNNQUN6akdndFo3dnVmd3Jnc0xSQmthUzRaMXVzN0wtZGxSQnZPNmdCc0ZnSGZwNy1OTEhiY0F0clIxU0hhWmhJVnJSclNNb3JKRFJ2SmNTNnRuZUVFSEdlRERDcTVZYzdtekhnaVg0NzZPd25hcHB0emdpRlo3cGJ4RThsdVIzSS1IS2fSAb8BQVVfeXFMTjhtekw2aDI1ZVpwbUZnM2FDcndiRnM2dXY2Sm5XLUpBamhzeTdzYmtiQ3BOMFFCOFFYZ1E1OTk4OWpnWEh1aG5RcmR0TUU3MkNELVNOQXZod2RRUVc0WGtVQTA5cHNHMVNOVERjZnE3Mkt5Q0NNVEhRT3FleGpOb2E5b1p6THBkNWRUZWgwZEdHY3pVNDNyUUhwb19TUV9ZYmZnVlY5Z29iVGVyTzJ4dEtGOFd4Z1RxM21JTzBubkk?oc=5",
+    "title": "Police investigate elderly woman's death in Pagoh home robbery as murder"
    }
   ]
  },
@@ -11540,5 +11550,19 @@
     "title": "Ketua kampung ditahan SPRM, disyaki salah guna kedudukan lantik syarikat isteri"
    }
   ]
+ },
+ {
+  "type": "robbery",
+  "title": "Wanita warga emas maut, suami ditemukan terikat dalam kejadian samun",
+  "link": "https://www.sinarharian.com.my/ampArticle/808107",
+  "outlet": "Sinar Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T15:51:00.000Z",
+  "place": "Muar",
+  "area": "Muar, Johor",
+  "lat": 2.05,
+  "lng": 102.5667,
+  "precision": "town"
  }
 ]
