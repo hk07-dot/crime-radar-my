@@ -10444,7 +10444,7 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Harian Metro Mutakhir",
@@ -11191,6 +11191,48 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Saluran 122",
+    "link": "https://www.tvsarawak.my/2026/12/09/dewan-negara-pdrm-pergiat-operasi-bersepadu-putuskan-rantaian-jenayah-curi-kabel/",
+    "title": "Dewan Negara: PDRM pergiat operasi bersepadu, putuskan rantaian jenayah curi kabel"
+   }
+  ]
+ },
+ {
+  "type": "robbery",
+  "title": "Wanita maut, suami cedera kediaman dirompak",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1446496/wanita-maut-suami-cedera-kediaman-dirompak",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T04:21:16.000Z",
+  "place": "Jalan Sekolah, Muar",
+  "area": "Jalan Sekolah, Sekolah Menengah Kebangsaan Tun Dr. Ismail",
+  "lat": 2.0433,
+  "lng": 102.6585,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/berita/nasional/2026/12/1751547/warga-emas-maut-suami-cedera-dalam-kejadian-samun",
+    "title": "Warga emas maut, suami cedera dalam kejadian samun"
+   }
+  ]
+ },
+ {
+  "type": "theft",
+  "title": "Polis buru suspek kes pecah kereta, curi di Brinchang",
+  "link": "https://www.sinarharian.com.my/article/807996/berita/semasa/polis-buru-suspek-kes-pecah-kereta-curi-di-brinchang",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-09T02:56:00.000Z",
+  "place": "Brinchang",
+  "area": "Brinchang, Cameron Highlands",
+  "lat": 4.4917,
+  "lng": 101.3885,
+  "precision": "area"
  }
 ]

@@ -4092,5 +4092,19 @@
  "area4:iskandar puteri, kuala lumpur": null,
  "area4:dewan negara": null,
  "area4:lahad datu, petaling jaya": null,
- "area4:galicia": null
+ "area4:galicia": null,
+ "area4:jalan sekolah, pagoh, muar": null,
+ "area4:jalan sekolah, pagoh": null,
+ "area4:jalan sekolah, muar": {
+  "lat": 2.0433,
+  "lng": 102.6585,
+  "label": "Jalan Sekolah, Sekolah Menengah Kebangsaan Tun Dr. Ismail",
+  "kind": "residential"
+ },
+ "area4:brinchang": {
+  "lat": 4.4917,
+  "lng": 101.3885,
+  "label": "Brinchang, Cameron Highlands",
+  "kind": "town"
+ }
 }
