@@ -4157,5 +4157,17 @@
   "lng": 102.771,
   "label": "Jalan Sekolah Cina, Taman Abdul Rahman Mahmud",
   "kind": "residential"
+ },
+ "area4:tatau": {
+  "lat": 2.6234,
+  "lng": 113.1504,
+  "label": "Tatau, Bahagian Bintulu",
+  "kind": "county"
+ },
+ "area4:tatau, bintulu": {
+  "lat": 2.6234,
+  "lng": 113.1504,
+  "label": "Tatau, Bahagian Bintulu",
+  "kind": "county"
  }
 }

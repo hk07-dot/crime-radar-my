@@ -11128,12 +11128,17 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Saluran 122",
     "link": "https://www.tvsarawak.my/2026/12/09/dewan-negara-pdrm-pergiat-operasi-bersepadu-putuskan-rantaian-jenayah-curi-kabel/",
     "title": "Dewan Negara: PDRM pergiat operasi bersepadu, putuskan rantaian jenayah curi kabel"
+   },
+   {
+    "outlet": "CNA",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0VZbWlzRmFfVkhNcV9pM291RnFWem91eU1RN2JCTDlZZUlfa01XMXFxQktkZ3V1M0EySVdhQm1raDlFTFFlT1JSa0w4ZDZjVXVSLTlvMnBkQ2VCNU10LUJRV1B0LTVOUHdOdm80cTE0aExveThZOTRfQ29uYjFUWlhqWm9JVTBrM19KM2pyQ1haOVBJTHpRdkdEVVFQZmRyR3ljR1hZTFUzQmlnT3c3R0E5UG9DZTQ?oc=5",
+    "title": "Singapore envoy to Malaysia testifies in KL court over clinic robbery that left him injured"
    }
   ]
  },
@@ -11352,7 +11357,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "AsiaOne.com",
+    "link": "https://www.asiaone.com/malaysia/shattered-arm-collapsed-lung-survivor-mourns-friend-killed-johor-hit-and-run",
+    "title": "Shattered arm, collapsed lung: Survivor mourns friend killed in Johor hit-and-run, Malaysia News"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -11469,5 +11481,19 @@
   "lat": 2.05,
   "lng": 102.5667,
   "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Man killed in self-accident after car skidded off Pan Borneo Highway near Tatau",
+  "link": "https://dayakdaily.com/man-killed-in-self-accident-after-car-skidded-off-pan-borneo-highway-near-tatau/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T01:41:14.000Z",
+  "place": "Tatau, Bintulu",
+  "area": "Tatau, Bahagian Bintulu",
+  "lat": 2.6234,
+  "lng": 113.1504,
+  "precision": "area"
  }
 ]
