@@ -11660,7 +11660,19 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/10/police-arrest-12-freeze-rm318m-linked-to-kedai-emas-sri-semantan-scheme/246735",
+    "title": "Police arrest 12, freeze RM3.18m linked to Kedai Emas Sri Semantan scheme"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808208/berita/semasa/video-serbuan-kedai-emas-12-individu-ditahan-pempengaruh-promosi-skim-emas-turut-disiasat",
+    "title": "[VIDEO] Serbuan kedai emas: 12 individu ditahan, pempengaruh promosi skim emas turut disiasat"
+   }
+  ]
  },
  {
   "type": "theft",
