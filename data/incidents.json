@@ -11712,7 +11712,31 @@
     "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
     "link": "https://www.utusan.com.my/nasional/2026/12/polis-minta-bantuan-kesan-suspek-curi-kabel-di-wangsa-maju/?utm_source=rss&utm_medium=rss&utm_campaign=polis-minta-bantuan-kesan-suspek-curi-kabel-di-wangsa-maju",
     "title": "Polis minta bantuan kesan suspek curi kabel di Wangsa Maju"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNmh1SF9NOXl4SjhFWjFxM3lseUxqMTNsc2Z2c1pIRzJDbDVDY2tJclBpV2hZSUlSZTV2bjlzUjJVdGZLcy0tLTZXMGlzc1RvT25WOTZKYkVQZFptaEczdllfNTdqNjJTUGRZOTlybnlNc2NveW92Vll3Zzk3enJzc2phZk80dGF5VzVxNFVibw?oc=5",
+    "title": "Polis siasat cubaan curi kabel di Wangsa Maju"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQUxHbERiMEM2dDY5cTdUWlpQX2NvMmpoUldiVzBzb3NHTm82aU9lQkhIVDRYZi1pSk1OVXlaNXpjZ01mazMwY0NaRF9hZURlYzVmLUpIZElCcm51WGN1bUExby1DcldsQV9IZVU5eWh0Vk9LRDlndEw3bFpGTkM2LTJWbFpUMW1CVEl4SnZnU3N3WGZnSjJveVV3TFFvSTg0?oc=5",
+    "title": "Polis minta bantuan kesan suspek curi kabel di Wangsa Maju"
    }
   ]
+ },
+ {
+  "type": "drugs",
+  "title": "Khaled leaves cabinet fate to PM amid resignation calls over RMAF drug smuggling",
+  "link": "https://www.malaysiakini.com/news/916274-khaled-leaves-cabinet-fate-to-pm-amid-resignation-calls-over-rmaf-drug-smuggling",
+  "outlet": "Malaysiakini",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T14:30:21.000Z",
+  "place": "Parit Raja, Johor",
+  "area": "Parit Raja, Batu Pahat",
+  "lat": 1.8648,
+  "lng": 103.1124,
+  "precision": "area"
  }
 ]
