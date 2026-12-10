@@ -4169,5 +4169,38 @@
   "lng": 113.1504,
   "label": "Tatau, Bahagian Bintulu",
   "kind": "county"
- }
+ },
+ "area4:senai": {
+  "lat": 1.6012,
+  "lng": 103.6447,
+  "label": "Senai, Kulai",
+  "kind": "suburb"
+ },
+ "area4:padang besar, kangar": null,
+ "area4:plaza tol gemuroh, kuala terengganu": null,
+ "area4:plaza tol gemuroh": null,
+ "area4:chukai": {
+  "lat": 4.2193,
+  "lng": 103.4225,
+  "label": "Chukai, Kemaman",
+  "kind": "city"
+ },
+ "area4:km326, chukai": {
+  "lat": 4.2193,
+  "lng": 103.4225,
+  "label": "Chukai, Kemaman",
+  "kind": "city"
+ },
+ "area4:ottawa": null,
+ "area4:tumbler ridge, ottawa": null,
+ "area4:tumbler ridge": null,
+ "area4:pagoh, muar, kuala lumpur": null,
+ "area4:pagoh, muar": {
+  "lat": 2.1495,
+  "lng": 102.7715,
+  "label": "Pagoh, Muar",
+  "kind": "town"
+ },
+ "area4:lebuhraya changlun-kuala perlis, kangar": null,
+ "area4:lebuhraya changlun-kuala perlis": null
 }
