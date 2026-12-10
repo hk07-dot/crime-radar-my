@@ -11368,6 +11368,11 @@
     "outlet": "AsiaOne.com",
     "link": "https://www.asiaone.com/malaysia/shattered-arm-collapsed-lung-survivor-mourns-friend-killed-johor-hit-and-run",
     "title": "Shattered arm, collapsed lung: Survivor mourns friend killed in Johor hit-and-run, Malaysia News"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447171/lindungi-pelajar-17-tahun-dedah-soalan-spm-bocor-sebelum-tragedi-berlaku",
+    "title": "Lindungi pelajar 17 tahun dedah soalan SPM bocor sebelum tragedi berlaku - Lim Lip Eng"
    }
   ]
  },
@@ -11645,6 +11650,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/808209/berita/semasa/sindiket-dadah-disyaki-guna-skim-pelaburan-emas-cuci-wang-haram",
     "title": "Sindiket dadah disyaki guna skim pelaburan emas cuci wang haram"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/10/sindiket-dadah-mungkin-guna-kedai-emas-terkenal-cuci-wang-haram/?utm_source=rss&utm_medium=rss&utm_campaign=sindiket-dadah-mungkin-guna-kedai-emas-terkenal-cuci-wang-haram",
+    "title": "Sindiket dadah mungkin guna kedai emas terkenal cuci wang haram"
    }
   ]
  },
@@ -11686,6 +11696,23 @@
   "area": "Wangsa Maju, Kuala Lumpur",
   "lat": 3.2024,
   "lng": 101.7395,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Buletin TV3",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOE5Wall3VkZrOUFZaVYzZEZJNzRJa0NiOGNkX2I5S2IyWlJKRTY1d2lQMklqM0tTem5DM0gyUzBDbllkY195bGJrcERpNUJ1bDJvYnh4V0lhb2gxNTFnNHB1X1EyVTJhSTJhZWFuc2prUDdOdHVhdDZLWjhWd09CZVVXUVpyMGlv?oc=5",
+    "title": "Polis siasat cubaan curi kabel di Wangsa Maju"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMjRTMXc3Sk90QXRFaC1FRDFnWjZZOWYzRzdDWjFQMXoteVZmMGptcnBCVGF1eVpDZXVRN1pDd2ZnZkpZUTRCVmZqR2xsNnNKWXp5SjBNdG1icERjSXFYbUVvM0JoUHNsVUgxZVZiMFdjZ0Z5WERhb3h5VjZ2SHM0MVgzT2NhdzdvbEk4NnNfejRzajBmeXYwN04zaWJjVTd2SjVyelQ4RWZTd9IBqgFBVV95cUxPMjRTMXc3Sk90QXRFaC1FRDFnWjZZOWYzRzdDWjFQMXoteVZmMGptcnBCVGF1eVpDZXVRN1pDd2ZnZkpZUTRCVmZqR2xsNnNKWXp5SjBNdG1icERjSXFYbUVvM0JoUHNsVUgxZVZiMFdjZ0Z5WERhb3h5VjZ2SHM0MVgzT2NhdzdvbEk4NnNfejRzajBmeXYwN04zaWJjVTd2SjVyelQ4RWZTdw?oc=5",
+    "title": "Polis siasat cubaan curi kabel TM di Wangsa Maju"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/polis-minta-bantuan-kesan-suspek-curi-kabel-di-wangsa-maju/?utm_source=rss&utm_medium=rss&utm_campaign=polis-minta-bantuan-kesan-suspek-curi-kabel-di-wangsa-maju",
+    "title": "Polis minta bantuan kesan suspek curi kabel di Wangsa Maju"
+   }
+  ]
  }
 ]
