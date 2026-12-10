@@ -11570,5 +11570,33 @@
   "lat": 6.4389,
   "lng": 100.1945,
   "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Lelaki Palestin maut ditembak tentera Israel di Tebing Barat",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVTNycUM5TndDZlQzWmZuaF9JbklNWEhkWG9ha1VfbHY2dXhteEtqM2FhSUtPZHZjV0RyRTRXZVg3YUtMT01udzA4OVJyNjdzV3E5SmgtQ2Y1Znd4WFZuclJkRjRiZ2djNWZaa25RY3VsM2F6UWRlMXl3c1pBMjZHMGZMY1B1UDJOcnFzdTNybnd2NDVuVEJaRw?oc=5",
+  "outlet": "Astro Awani",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T05:05:51.000Z",
+  "place": "Tebing Barat",
+  "area": "Kuala Tebing, Papar",
+  "lat": 5.7501,
+  "lng": 115.9078,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Kerajaan dapat kebenaran rayu keputusan kes bunuh lotong",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/kerajaan-dapat-kebenaran-rayu-keputusan-kes-bunuh-lotong",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T04:27:00.000Z",
+  "place": "Port Dickson",
+  "area": "Port Dickson, Negeri Sembilan",
+  "lat": 2.5262,
+  "lng": 101.8106,
+  "precision": "area"
  }
 ]
