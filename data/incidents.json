@@ -11738,5 +11738,33 @@
   "lat": 1.8648,
   "lng": 103.1124,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Op Pintu, ‘Geng Syam’ tumpas",
+  "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/op-pintu-geng-syam-tumpas/",
+  "outlet": "Portal Berita RTM",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T15:41:48.000Z",
+  "place": "Batu Kurau, Selama",
+  "area": "Batu Kurau, Kampung Titi Kasai",
+  "lat": 4.9759,
+  "lng": 100.7996,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Lelaki kaki ‘skodeng’ tandas wanita diburu polis",
+  "link": "https://www.kosmo.com.my/2026/12/10/lelaki-kaki-skodeng-tandas-wanita-diburu-polis/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-kaki-skodeng-tandas-wanita-diburu-polis",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T15:13:20.000Z",
+  "place": "Seri Alam",
+  "area": "Kampung Baru Subang, Shah Alam",
+  "lat": 3.1382,
+  "lng": 101.5362,
+  "precision": "area"
  }
 ]

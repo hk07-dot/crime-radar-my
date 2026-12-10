@@ -4230,5 +4230,25 @@
   "kind": "town"
  },
  "area4:spf": null,
- "area4:jurong west, spf": null
+ "area4:jurong west, spf": null,
+ "area4:smk seksyen 2 wangsa maju": null,
+ "area4:selama": {
+  "lat": 5.2181,
+  "lng": 100.6917,
+  "label": "Selama (Perak), Selama",
+  "kind": "town"
+ },
+ "area4:batu kurau, selama": {
+  "lat": 4.9759,
+  "lng": 100.7996,
+  "label": "Batu Kurau, Kampung Titi Kasai",
+  "kind": "suburb"
+ },
+ "area4:seri alam, johor bahru": null,
+ "area4:seri alam": {
+  "lat": 3.1382,
+  "lng": 101.5362,
+  "label": "Kampung Baru Subang, Shah Alam",
+  "kind": "hamlet"
+ }
 }
