@@ -4208,5 +4208,17 @@
   "lng": 102.771,
   "label": "Jalan Sekolah Cina, Taman Abdul Rahman Mahmud",
   "kind": "residential"
- }
+ },
+ "area4:kalimantan": {
+  "lat": 1.4298,
+  "lng": 113.7091,
+  "label": "Borneo / Kalimantan, Malaysia",
+  "kind": "island"
+ },
+ "area4:tarakan": null,
+ "area4:tarakan, kalimantan, kuala lumpur": null,
+ "area4:tarakan, kalimantan": null,
+ "area4:tarakan, kuala lumpur": null,
+ "area4:kalimantan utara": null,
+ "area4:tarakan, kalimantan utara": null
 }

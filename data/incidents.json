@@ -11598,5 +11598,47 @@
   "lat": 2.5262,
   "lng": 101.8106,
   "precision": "area"
+ },
+ {
+  "type": "rape_sexual",
+  "title": "Lelaki disyaki rogol jiran warga emas, direman 7 hari",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447017/lelaki-disyaki-rogol-jiran-warga-emas-direman-7-hari",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T07:10:09.000Z",
+  "place": "Tawau",
+  "area": "Tawau, Bahagian Tawau",
+  "lat": 4.2435,
+  "lng": 117.8853,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Kes dadah TUDM: Tiada keperluan Mindef tubuh RCI",
+  "link": "https://www.utusan.com.my/nasional/2026/12/kes-dadah-tudm-tiada-keperluan-mindef-tubuh-rci/?utm_source=rss&utm_medium=rss&utm_campaign=kes-dadah-tudm-tiada-keperluan-mindef-tubuh-rci",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T06:41:32.000Z",
+  "place": "Batu Pahat",
+  "area": "Batu Pahat, Johor",
+  "lat": 1.9333,
+  "lng": 103,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Kes dadah TUDM: Devid Udin ditahan ketika menyorok di Tarakan, Kalimantan",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1446987/kes-dadah-tudm-devid-udin-ditahan-ketika-menyorok-di-tarakan-kalimantan",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-10T06:22:23.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
  }
 ]
