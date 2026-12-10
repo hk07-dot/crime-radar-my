@@ -327,67 +327,6 @@
   ]
  },
  {
-  "type": "murder",
-  "title": "Eight-foot crocodile shot dead in Tawau village",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWGtRYXFBVFdrZUZRTHhaTHdra1VEcGdkcGtfemxPT0pXVUFkQTB2eFlCeWtNZ3UwYWw2cnhjME1pRUYxTWxWN1dyQVBlXzEtZXN3WHNYU0FRMjMtMWZjZGZ0ZkZia3JFemd3eFAteGxfNVhrUEdMSDVXU3hUY1JwS0dudWJINHVYTm8yZ25WVmxyU1hoeVJGYk14blVvVEhSMGNraUZpZlRld0pwbjlnMTZ5WGpDd0FteElFQVV4eUFyQ21ZNlVDeA?oc=5",
-  "outlet": "Daily Express Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-08T07:00:00.000Z",
-  "place": "Tawau",
-  "area": "Tawau, Bahagian Tawau",
-  "lat": 4.2435,
-  "lng": 117.8853,
-  "precision": "area"
- },
- {
-  "type": "murder",
-  "title": "Lelaki maut ditikam rakan senegara guna gunting",
-  "link": "https://www.sinarharian.com.my/article/799459/berita/semasa/lelaki-maut-ditikam-rakan-senegara-guna-gunting",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-08T07:00:00.000Z",
-  "place": "Kuala Lumpur",
-  "area": "Kuala Lumpur, Malaysia",
-  "lat": 3.1517,
-  "lng": 101.6942,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Utusan Malaysia",
-    "link": "https://www.utusan.com.my/berita/2026/10/penjenayah-tular-damansara-damai-cedera-ditembak-polis-ada-10-rekod-jenayah/",
-    "title": "Penjenayah tular Damansara Damai cedera ditembak polis, ada 10 rekod jenayah"
-   },
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1421268/suspek-cedera-ditembak-ada-10-rekod-jenayah?source=widget",
-    "title": "Suspek cedera ditembak ada 10 rekod jenayah"
-   }
-  ]
- },
- {
-  "type": "murder",
-  "title": "Sebulan terputus hubungan selepas anak keluar rumah, ibu terkejut dimaklumkan Muhammad Haikal dibunuh",
-  "link": "https://www.hmetro.com.my/utama/2026/10/1420604/sebulan-terputus-hubungan-selepas-anak-keluar-rumah-ibu-terkejut-dimaklumkan",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-08T07:00:00.000Z",
-  "place": "Gurun, Sungai Petani",
-  "area": "Kuarters Hutan Renj Sungai Petani/Gurun, Pekan Baru",
-  "lat": 5.6395,
-  "lng": 100.4858,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "https://utusanmelayuplus.com/",
-    "link": "https://utusanmelayuplus.com/mayat-remaja-ditemukan-dalam-semak-polis-siasat-kes-bunuh/",
-    "title": "Mayat remaja ditemukan dalam semak, polis siasat kes bunuh"
-   }
-  ]
- },
- {
   "type": "theft",
   "title": "Kes dera: Amah didakwa curi, rosakkan barang",
   "link": "https://www.sinarharian.com.my/article/801593/berita/semasa/kes-dera-amah-didakwa-curi-rosakkan-barang",
@@ -3825,20 +3764,6 @@
   ]
  },
  {
-  "type": "extortion",
-  "title": "Seorang lelaki ditahan selepas ugut bakar rumah bapa",
-  "link": "https://sayangsabah.com.my/home/2026/10/08/seorang-lelaki-ditahan-selepas-ugut-bakar-rumah-bapa/",
-  "outlet": "Sayang Sabah",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-08T07:00:00.000Z",
-  "place": "Tawau",
-  "area": "Tawau, Bahagian Tawau",
-  "lat": 4.2435,
-  "lng": 117.8853,
-  "precision": "town"
- },
- {
   "type": "drugs",
   "title": "Upah RM600 angkut dadah, lelaki ditahan dengan ganja bernilai RM29,000",
   "link": "https://www.sinarharian.com.my/article/805353/berita/semasa/upah-rm600-angkut-dadah-lelaki-ditahan-dengan-ganja-bernilai-rm29000",
@@ -4701,27 +4626,6 @@
   "lat": 1.7337,
   "lng": 103.9007,
   "precision": "town"
- },
- {
-  "type": "murder",
-  "title": "Dua pelajar senior didakwa bunuh pelajar tingkatan dua di asrama",
-  "link": "https://www.astroawani.com/berita-malaysia/dua-pelajar-senior-didakwa-bunuh-pelajar-tingkatan-dua-di-asrama",
-  "outlet": "Astro Awani",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-08T07:00:00.000Z",
-  "place": "Kuala Pilah",
-  "area": "Kuala Pilah, Negeri Sembilan",
-  "lat": 2.7431,
-  "lng": 102.2155,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Astro Awani",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2Z1NkYxaVVKZ040QmFxaFE0eFYtSGxwUG1HUmxKdElRQlVlQWZESmxEanl0NUFEQzJXb3N1RlFyNnhTRnlHaTRUY1hNVm85RFZlOHo2ZUV4SEd4dDdINDF6dFdSOWkxNUlZb25FeHVVcVJRZTFKYUtkMk9paHFGeUk2d0Q1clFvSDNLLVJEQWVsUQ?oc=5",
-    "title": "Pelajar cedera dipukul di asrama sekolah di Kuala Pilah"
-   }
-  ]
  },
  {
   "type": "vehicle_theft",
@@ -6033,20 +5937,6 @@
   "lat": 3.0989,
   "lng": 101.6454,
   "precision": "area"
- },
- {
-  "type": "assault",
-  "title": "Polis nafi dakwaan anggota ditikam Orang Asli ketika jalankan rondaan",
-  "link": "https://www.sinarharian.com.my/article/799472/berita/semasa/polis-nafi-dakwaan-anggota-ditikam-orang-asli-ketika-jalankan-rondaan",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-08T07:00:00.000Z",
-  "place": "Bera",
-  "area": "Bera, Pahang",
-  "lat": 3.2367,
-  "lng": 102.5418,
-  "precision": "town"
  },
  {
   "type": "police_case",
@@ -9879,6 +9769,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/807447/berita/semasa/kontraktor-elektrik-diserang-lelaki-bersenjatakan-pisau-pemotong-daging",
     "title": "Kontraktor elektrik diserang lelaki bersenjatakan pisau pemotong daging"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/kontraktor-se-diserang-lelaki-bersenjata-pisau-A2612_Mr6f6i",
+    "title": "Kontraktor SE diserang lelaki bersenjata pisau"
    }
   ]
  },
@@ -10305,6 +10200,11 @@
    {
     "outlet": "Berita Harian",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1FtNTR5b3pPX01tMzhMeG1SS2E2d3QtWHlOSzZsVVlpX2d6T3lOdXdCSlo0dHptelFJSXdybGtGRFk0RDBiS2h1b2lva1dIX0ZMM043N0RvSU5PcHJyUmxpaHlvOFktLVNPNWNoRi11ZGRKRUNSd01PSDdiWF9VT0NZUDFYR01yY09lUW1rZnBMSXZWMEN6d0lRZFFyRkNMeVdRdGVxT0cwTUxGLUtQM0VtRlZMY29LLXAzSVJrb3ppSS1G0gHEAUFVX3lxTE1XUW01NHlvek9fTW0zOEx4bVJLYTZ3dC1YeU5LNmxVWWlfZ3pPeU51d0JKWjR0em16UUlJd3Jsa0ZEWTREMGJLaHVvaW9rV0hfRkwzTjc3RG9JTk9wcnJSbGloeW84WS0tU081Y2hGLXVkZEpFQ1J3TU9IN2JYX1VPQ1lQMVhHTXJjT2VRbWtmcExJdlYwQ3p3SVFkUXJGQ0x5V1F0ZXFPRzBNTEYtS1AzRW1GVkxjb0stcDNJUmtvemlJLUY?oc=5",
+    "title": "Polis buru 2 penjenayah berparang cuba pecah masuk rumah di Semenyih"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnlCRnpPUjc5Q2JEVUltZ2hDWFpvWmE2dTBka3RPTmZrREd0UlpWbzZsaGZsaFc0aHRud29XWGFaQkQtOGhwam0wdWtCT1dyN19RLWhjYndtQW9RMGt6dFNqLWZPQ3NmSG9hZWROX3JoMG1qaEQ0TlNKYWhpX29fTjA4TW9VRWpmc0xSRHZFaWoydUoyUk1fdW5Ibzc4QV9YMUZjQ2s1eHkzcVBpVVl1Y0NhY2lpNkV1eFFDX0RVSdIBxAFBVV95cUxNV1FtNTR5b3pPX01tMzhMeG1SS2E2d3QtWHlOSzZsVVlpX2d6T3lOdXdCSlo0dHptelFJSXdybGtGRFk0RDBiS2h1b2lva1dIX0ZMM043N0RvSU5PcHJyUmxpaHlvOFktLVNPNWNoRi11ZGRKRUNSd01PSDdiWF9VT0NZUDFYR01yY09lUW1rZnBMSXZWMEN6d0lRZFFyRkNMeVdRdGVxT0cwTUxGLUtQM0VtRlZMY29LLXAzSVJrb3ppSS1G?oc=5",
     "title": "Polis buru 2 penjenayah berparang cuba pecah masuk rumah di Semenyih"
    }
   ]
@@ -11387,6 +11287,11 @@
     "outlet": "NST Online",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYl9ZSlRnb3MxNWVzYnJwSGtmUGhfazRuNktfOEVGN0ctdXlfemF3ZVVvenBocHNNQUN6akdndFo3dnVmd3Jnc0xSQmthUzRaMXVzN0wtZGxSQnZPNmdCc0ZnSGZwNy1OTEhiY0F0clIxU0hhWmhJVnJSclNNb3JKRFJ2SmNTNnRuZUVFSEdlRERDcTVZYzdtekhnaVg0NzZPd25hcHB0emdpRlo3cGJ4RThsdVIzSS1IS2fSAb8BQVVfeXFMTjhtekw2aDI1ZVpwbUZnM2FDcndiRnM2dXY2Sm5XLUpBamhzeTdzYmtiQ3BOMFFCOFFYZ1E1OTk4OWpnWEh1aG5RcmR0TUU3MkNELVNOQXZod2RRUVc0WGtVQTA5cHNHMVNOVERjZnE3Mkt5Q0NNVEhRT3FleGpOb2E5b1p6THBkNWRUZWgwZEdHY3pVNDNyUUhwb19TUV9ZYmZnVlY5Z29iVGVyTzJ4dEtGOFd4Z1RxM21JTzBubkk?oc=5",
     "title": "Police investigate elderly woman's death in Pagoh home robbery as murder"
+   },
+   {
+    "outlet": "NST Online",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWlk4YW9IanNKbGQ5SWwzamRldlB4QnBlcXUzMDBCejVOVzJCMXRvSXROQTVONGFFQmxXZEZ2VlBzeDRhSXJ1czBvYVB1T2xfRHBiUzhMMC1rc1NIYjhSWUlaR3FxcndpTzlpZDVGWWdVSTBRTGtyUXpuM2gyTzNnc3NCQ0RwcWc5OVhyRS1UazM1SHRKbnQxVWR2UFBpRE1IM0dkMFNqVm85ZFlYVWxWc9IBtgFBVV95cUxNWmpXY3ZQUEdqWjlPMm93WVJMcEtPRzBQckVvUFRacFRCb0JKbkNFM0Z4b3FhWGxkV3QzdldKTHVaQXNBMlBSVFVxaGZIQS1UWm1vZ2RZYjg0NGdMcXBBejNmeUR5d2pOcjBCd08zcGlPaHpoUkltT0EtajJHOUhNTU5Bai1yM2pIQWdaRnBHMmFEcDgxeWtaSjhJM0N0b1RpRTZaalBjWjcxS0ptUmE2dm1xRTcwdw?oc=5",
+    "title": "Elderly woman killed, husband hurt in Pagoh home robbery [WATCH]"
    }
   ]
  },
