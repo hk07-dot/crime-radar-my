@@ -10986,6 +10986,11 @@
     "outlet": "BeritaHarian.sg",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmNmUW1jeUpab3ZUWlBOTkQzejEtUjk4Q2g0QjQ5TW9lU1ROZlVCX3BSMEFwY0o2dGUxbHAzQUw5M2NZcmJGLVdfRTlwZnJNQTJaU1hWUGcyVlVYenFCYXphZEl6V1d2ZmRJNlpqMFAxZ09mMl9sdEpORmR3UTZVNmFfaGFmMHl5VDVTenN4dm05UGszNzZCVUVLeEQ2bWRVQjFLZGtXUm5RS3c?oc=5",
     "title": "Pesuruhjaya Tinggi S’pura ke M’sia beri keterangan berhubung rompakan di KL"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/11/pm-anwar-declares-all-out-war-on-criminals-drug-traffickers/246861",
+    "title": "PM Anwar declares ‘all-out war’ on criminals, drug traffickers"
    }
   ]
  },
@@ -11497,6 +11502,11 @@
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/10/sindiket-dadah-mungkin-guna-kedai-emas-terkenal-cuci-wang-haram/?utm_source=rss&utm_medium=rss&utm_campaign=sindiket-dadah-mungkin-guna-kedai-emas-terkenal-cuci-wang-haram",
     "title": "Sindiket dadah mungkin guna kedai emas terkenal cuci wang haram"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447534/polis-yakin-dapat-kesan-suami-isteri-anggota-geng-devid-dalam-masa-terdekat",
+    "title": "Polis yakin dapat kesan suami isteri anggota Geng Devid dalam masa terdekat"
    }
   ]
  },
@@ -11709,5 +11719,31 @@
   "lat": 5.1155,
   "lng": 118.4306,
   "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Gold scheme or something bigger? Cops yet to rule out drug link to Kedai Emas Sri Semantan",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/11/gold-scheme-or-something-bigger-cops-yet-to-rule-out-drug-link-to-kedai-emas-sri-semantan/246875",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-11T10:31:00.000Z",
+  "place": "George Town",
+  "area": "George Town, Pulau Pinang",
+  "lat": 5.4142,
+  "lng": 100.3287,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447542/siasatan-sri-semantan-polis-teliti-kemungkinan-kaitan-dadah",
+    "title": "Siasatan Sri Semantan: Polis teliti kemungkinan kaitan dadah"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/skim-pelaburan-emas-mungkin-ada-kaitan-pengedaran-dadah/?utm_source=rss&utm_medium=rss&utm_campaign=skim-pelaburan-emas-mungkin-ada-kaitan-pengedaran-dadah",
+    "title": "Skim pelaburan emas mungkin ada kaitan pengedaran dadah"
+   }
+  ]
  }
 ]
