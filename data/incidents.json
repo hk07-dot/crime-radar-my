@@ -11635,6 +11635,55 @@
   "area": "Sabak Bernam, Selangor",
   "lat": 3.6871,
   "lng": 101.0581,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/11/upah-warga-asing-curi-anak-kerang/",
+    "title": "Upah warga asing curi anak kerang"
+   }
+  ]
+ },
+ {
+  "type": "rape_sexual",
+  "title": "Guru lelaki didakwa cabul guru wanita, amang seksual 4 remaja",
+  "link": "https://www.malaysiakini.com/news/916300-guru-lelaki-didakwa-cabul-guru-wanita-amang-seksual-4-remaja",
+  "outlet": "Malaysiakini BM",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-11T06:38:38.000Z",
+  "place": "Teluk Intan",
+  "area": "Teluk Intan, Hilir Perak",
+  "lat": 4.0232,
+  "lng": 101.0262,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Sabah drug ring smashed: RM26.7m haul hidden in chopping boards, appliances",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/11/sabah-drug-ring-smashed-rm267m-haul-hidden-in-chopping-boards-appliances/246820",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-11T05:42:00.000Z",
+  "place": "Kota Kinabalu",
+  "area": "Kota Kinabalu, Bahagian Pantai Barat",
+  "lat": 5.978,
+  "lng": 116.0729,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Sorok dadah RM26 juta guna ‘sasaban’, barang elektrik",
+  "link": "https://www.kosmo.com.my/2026/12/11/sorok-rm26-juta-dadah-guna-sasaban-barang-elektrik/?utm_source=rss&utm_medium=rss&utm_campaign=sorok-rm26-juta-dadah-guna-sasaban-barang-elektrik",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-11T04:03:04.000Z",
+  "place": "Inanam, Kota Kinabalu",
+  "area": "Inanam, Kota Kinabalu",
+  "lat": 5.9922,
+  "lng": 116.136,
+  "precision": "area"
  }
 ]

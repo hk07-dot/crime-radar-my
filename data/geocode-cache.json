@@ -4259,5 +4259,11 @@
   "lng": 101.0581,
   "label": "Sabak Bernam, Selangor",
   "kind": "district"
+ },
+ "area4:inanam, kota kinabalu": {
+  "lat": 5.9922,
+  "lng": 116.136,
+  "label": "Inanam, Kota Kinabalu",
+  "kind": "village"
  }
 }
