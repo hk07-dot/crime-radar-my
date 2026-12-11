@@ -11608,5 +11608,19 @@
   "lat": 3.1382,
   "lng": 101.5362,
   "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Woman, 65, killed after being hit by train while crossing tracks in Beaufort",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/11/woman-65-killed-after-being-hit-by-train-while-crossing-tracks-in-beaufort/246768",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-11T01:09:00.000Z",
+  "place": "Beaufort",
+  "area": "Beaufort, Bahagian Pedalaman",
+  "lat": 5.2911,
+  "lng": 115.6725,
+  "precision": "town"
  }
 ]
