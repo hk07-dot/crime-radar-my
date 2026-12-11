@@ -4272,5 +4272,13 @@
   "lng": 118.4306,
   "label": "Lahad Datu, Bahagian Tawau",
   "kind": "county"
+ },
+ "area4:dewan rakyat": null,
+ "area4:taman plentong baru, johor bahru": null,
+ "area4:taman plentong baru": {
+  "lat": 1.5006,
+  "lng": 103.7897,
+  "label": "Taman Bayu Puteri, Kampung Bakar Batu",
+  "kind": "residential"
  }
 }
