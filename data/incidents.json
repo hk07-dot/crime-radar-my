@@ -11523,6 +11523,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/808208/berita/semasa/video-serbuan-kedai-emas-12-individu-ditahan-pempengaruh-promosi-skim-emas-turut-disiasat",
     "title": "[VIDEO] Serbuan kedai emas: 12 individu ditahan, pempengaruh promosi skim emas turut disiasat"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447467/kes-kedai-emas-sri-semantan-10-suspek-direman-enam-hari",
+    "title": "Kes Kedai Emas Sri Semantan: 10 suspek direman enam hari"
    }
   ]
  },
@@ -11641,6 +11646,11 @@
     "outlet": "Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/11/upah-warga-asing-curi-anak-kerang/",
     "title": "Upah warga asing curi anak kerang"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/11/upah-warga-asing-curi-anak-kerang/?utm_source=rss&utm_medium=rss&utm_campaign=upah-warga-asing-curi-anak-kerang",
+    "title": "Upah warga asing curi anak kerang"
    }
   ]
  },
@@ -11684,6 +11694,20 @@
   "area": "Inanam, Kota Kinabalu",
   "lat": 5.9922,
   "lng": 116.136,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Armed Filipinos held off Lahad Datu may have drug syndicate ties, says Saifuddin Nasution",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/11/armed-filipinos-held-off-lahad-datu-may-have-drug-syndicate-ties-says-saifuddin-nasution/246852",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-11T08:12:00.000Z",
+  "place": "Lahad Datu, Sabah",
+  "area": "Lahad Datu, Bahagian Tawau",
+  "lat": 5.1155,
+  "lng": 118.4306,
   "precision": "area"
  }
 ]

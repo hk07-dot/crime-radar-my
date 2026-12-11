@@ -4265,5 +4265,12 @@
   "lng": 116.136,
   "label": "Inanam, Kota Kinabalu",
   "kind": "village"
+ },
+ "area4:lahad datu, sabah, kulim": null,
+ "area4:lahad datu, sabah": {
+  "lat": 5.1155,
+  "lng": 118.4306,
+  "label": "Lahad Datu, Bahagian Tawau",
+  "kind": "county"
  }
 }
