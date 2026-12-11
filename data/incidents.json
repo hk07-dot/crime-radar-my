@@ -10739,7 +10739,7 @@
   "area": "Kota Kinabalu, Bahagian Pantai Barat",
   "lat": 5.978,
   "lng": 116.0729,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Malay Mail",
@@ -11621,6 +11621,20 @@
   "area": "Beaufort, Bahagian Pedalaman",
   "lat": 5.2911,
   "lng": 115.6725,
+  "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "200 tongkah, 160 tangguk bernilai RM125,600 diguna curi anak kerang dirampas",
+  "link": "https://www.sinarharian.com.my/article/808280/berita/semasa/200-tongkah-160-tangguk-bernilai-rm125600-diguna-curi-anak-kerang-dirampas",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-11T04:16:00.000Z",
+  "place": "Sabak Bernam",
+  "area": "Sabak Bernam, Selangor",
+  "lat": 3.6871,
+  "lng": 101.0581,
   "precision": "town"
  }
 ]

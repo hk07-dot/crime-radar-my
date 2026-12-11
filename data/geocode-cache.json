@@ -4253,5 +4253,11 @@
  },
  "area4:kilasan": null,
  "area4:tarakan, kalimantan utara, kota kinabalu": null,
- "area4:tarakan, kota kinabalu": null
+ "area4:tarakan, kota kinabalu": null,
+ "area4:sabak bernam": {
+  "lat": 3.6871,
+  "lng": 101.0581,
+  "label": "Sabak Bernam, Selangor",
+  "kind": "district"
+ }
 }
