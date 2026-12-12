@@ -11668,7 +11668,14 @@
   "area": "Kota Kinabalu, Bahagian Pantai Barat",
   "lat": 5.978,
   "lng": 116.0729,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/12/driver-tests-positive-for-drugs-after-lorry-wipes-out-family-of-three-in-keningau/246969",
+    "title": "Driver tests positive for drugs after lorry wipes out family of three in Keningau"
+   }
+  ]
  },
  {
   "type": "drugs",
