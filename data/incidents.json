@@ -11725,5 +11725,47 @@
   "lat": 1.5006,
   "lng": 103.7897,
   "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "4 wanita dikejar polis 20km disahkan positif dadah, pemandu tiada lesen",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447755/4-wanita-dikejar-polis-20km-disahkan-positif-dadah-pemandu-tiada-lesen",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T02:05:28.000Z",
+  "place": "Ampang",
+  "area": "Ampang, Majlis Perbandaran Ampang Jaya",
+  "lat": 3.122,
+  "lng": 101.7635,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808361/berita/semasa/4-wanita-lari-dari-polis-rupanya-positif-dadah-pemandu-tiada-lesen",
+    "title": "4 wanita lari dari polis rupanya positif dadah, pemandu tiada lesen"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Tiga beranak maut kemalangan, pemandu lori positif syabu",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447753/tiga-beranak-maut-kemalangan-pemandu-lori-positif-syabu",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T02:02:42.000Z",
+  "place": "Keningau",
+  "area": "Keningau, Bahagian Pedalaman",
+  "lat": 5.2179,
+  "lng": 116.2463,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/berita/kes/2026/12/1756193/nahas-ragut-nyawa-tiga-beranak-pemandu-lori-positif-syabu?source=widget",
+    "title": "Nahas ragut nyawa tiga beranak, pemandu lori positif syabu"
+   }
+  ]
  }
 ]
