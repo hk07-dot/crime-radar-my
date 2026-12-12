@@ -11817,5 +11817,33 @@
   "lat": 5.4307,
   "lng": 101.1296,
   "precision": "area"
+ },
+ {
+  "type": "robbery",
+  "title": "S'pore's High Commissioner to M'sia recounts fighting back gang robbers at KL clinic where wife held hostage",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLTdHNVJoSExkMjhHSy1rVmhiZ2lPOFowMk0weEN5a29DejVQMnp3SWgzRTd4SzYyaUhvaDJzU3NqbVRhdU5ZWWJLamgxVEw0aG54Z1pnVFpCMl96MExjXzM5SDNCNTQzVkZLRE1mY3dkbDU4OG83WEF4U0t2aVJxYlpGWnhERjIyd2FtN3I2MUZhbzBNbHp3SA?oc=5",
+  "outlet": "Mothership",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T06:43:44.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "area"
+ },
+ {
+  "type": "vandalism",
+  "title": "Sarawak election campaign sees 71 police reports including vandalism of party flags",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/12/sarawak-election-campaign-sees-71-police-reports-including-vandalism-of-party-flags/246944",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T05:25:00.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "town"
  }
 ]
