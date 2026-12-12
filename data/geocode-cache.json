@@ -4317,5 +4317,13 @@
  },
  "area4:lapangan terbang changi": null,
  "area4:ban bueraeng, mukim rueso": null,
- "area4:ban bueraeng": null
+ "area4:ban bueraeng": null,
+ "area4:bandar lama, jerantut": null,
+ "area4:bandar lama": {
+  "lat": 4.0289,
+  "lng": 101.0152,
+  "label": "Bandar Lama, Teluk Intan",
+  "kind": "suburb"
+ },
+ "area4:kalimantan, kuala lumpur": null
 }

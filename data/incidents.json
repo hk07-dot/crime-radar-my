@@ -11516,6 +11516,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447467/kes-kedai-emas-sri-semantan-10-suspek-direman-enam-hari",
     "title": "Kes Kedai Emas Sri Semantan: 10 suspek direman enam hari"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1448089/devid-diberkas-di-rumah-sewa-ahli-politik-di-tarakan",
+    "title": "Devid diberkas di rumah sewa ahli politik di Tarakan"
    }
   ]
  },
@@ -11893,5 +11898,19 @@
     "title": "Empat lelaki berparang samun kedai emas"
    }
   ]
+ },
+ {
+  "type": "police_case",
+  "title": "Indonesian couple arrested for defaming Jerantut cops",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/12/indonesian-couple-arrested-for-defaming-jerantut-cops",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T15:13:00.000Z",
+  "place": "Bandar Lama",
+  "area": "Bandar Lama, Teluk Intan",
+  "lat": 4.0289,
+  "lng": 101.0152,
+  "precision": "area"
  }
 ]
