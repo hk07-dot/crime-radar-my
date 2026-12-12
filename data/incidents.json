@@ -1159,41 +1159,6 @@
   ]
  },
  {
-  "type": "shooting",
-  "title": "Lelaki pandu agresif, langgar kenderaan awam cedera ditembak polis",
-  "link": "https://www.sinarharian.com.my/article/799862/berita/semasa/lelaki-pandu-agresif-langgar-kenderaan-awam-cedera-ditembak-polis",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-10T07:00:00.000Z",
-  "place": "Petaling Jaya",
-  "area": "Petaling Jaya, Petaling",
-  "lat": 3.0989,
-  "lng": 101.6454,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Kosmo Online",
-    "link": "https://www.kosmo.com.my/2026/10/10/penjenayah-tular-damansara-damai-tumpas-selepas-cedera-ditembak-polis/",
-    "title": "Penjenayah tular Damansara Damai ‘tumpas’ selepas cedera ditembak polis"
-   }
-  ]
- },
- {
-  "type": "assault",
-  "title": "Jururawat parah ditikam: Mahkamah sahkan cerai taklik",
-  "link": "https://www.hmetro.com.my/utama/2026/10/1421766/jururawat-parah-ditikam-mahkamah-sahkan-cerai-taklik",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-10T07:00:00.000Z",
-  "place": "Ketereh, Kota Bharu",
-  "area": "Ketereh, Kota Bharu",
-  "lat": 5.9589,
-  "lng": 102.2513,
-  "precision": "area"
- },
- {
   "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
@@ -3543,20 +3508,6 @@
   "area": "Plentong, Johor Bahru",
   "lat": 1.5242,
   "lng": 103.8227,
-  "precision": "area"
- },
- {
-  "type": "drugs",
-  "title": "Dua ditahan, rampas ganja bernilai RM455,000 di Kuala Perlis",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzZOWlVaTjJEM2UzeDRraVB0NGhTR2tQZmVVT2d1OXBqbEhNN2QxWUhSSk1lVFl4YTdDWktFVEJvRkE5cUFXMTNKU1ZPb0pSLTNrTWZQVDVMb1VDSy1NUklQazA1b2RSQTJxbGVvYnZKMG05eHNWMTZ2cHJyNG5TQmF0X3Q4RWxTZW5MX1lRTlViVWlodXc?oc=5",
-  "outlet": "Astro Awani",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-10T07:00:00.000Z",
-  "place": "Kuala Perlis",
-  "area": "Kuala Perlis, Perlis",
-  "lat": 6.4033,
-  "lng": 100.1346,
   "precision": "area"
  },
  {
@@ -10703,6 +10654,11 @@
     "outlet": "Saluran 122",
     "link": "https://www.tvsarawak.my/2026/12/08/tiga-lelaki-menyamar-polis-samun-kedai-runcit-ditahan/",
     "title": "Tiga lelaki menyamar polis samun kedai runcit ditahan"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1446021/menyamar-polis-samun-peniaga-tiga-lelaki-ditahan-dalam-masa-87-minit?source=widget",
+    "title": "Menyamar polis, samun peniaga, tiga lelaki ditahan dalam masa 87 minit"
    }
   ]
  },
