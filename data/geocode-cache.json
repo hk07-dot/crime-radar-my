@@ -4298,5 +4298,12 @@
   "lng": 101.7804,
   "label": "Kampung Indah Permai, Kampung Tasik Permai",
   "kind": "hamlet"
+ },
+ "area4:gerik, ipoh": null,
+ "area4:gerik": {
+  "lat": 5.4307,
+  "lng": 101.1296,
+  "label": "Gerik, Hulu Perak",
+  "kind": "town"
  }
 }

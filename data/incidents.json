@@ -11803,5 +11803,19 @@
   "lat": 3.1302,
   "lng": 101.7804,
   "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Married couple killed, four injured in two-car crash in Gerik",
+  "link": "https://www.sarawaktribune.com/married-couple-killed-four-injured-in-two-car-crash-in-gerik/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T05:13:36.000Z",
+  "place": "Gerik",
+  "area": "Gerik, Hulu Perak",
+  "lat": 5.4307,
+  "lng": 101.1296,
+  "precision": "area"
  }
 ]
