@@ -11852,5 +11852,41 @@
   "lat": 1.5598,
   "lng": 110.3454,
   "precision": "town"
+ },
+ {
+  "type": "robbery",
+  "title": "Empat lelaki bertopeng samun kedai emas, kerugian RM400,000",
+  "link": "https://utusanmelayuplus.com/empat-lelaki-bertopeng-samun-kedai-emas-kerugian-rm400000/",
+  "outlet": "utusanmelayuplus.com",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T09:56:57.000Z",
+  "place": "Sungai Petani",
+  "area": "Sungai Petani, Kuala Muda",
+  "lat": 5.6435,
+  "lng": 100.487,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808424/berita/semasa/kedai-emas-disamun-empat-lelaki-bertopeng-senjata-parang",
+    "title": "Kedai emas disamun empat lelaki bertopeng senjata parang"
+   },
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2FZZ3U5VTBiRmNPZzRyRmItTG10RVhCWEtBOXJ4blRxb0NFbm5BNGJyUzN1VGNlV0xxM3J1UXF1SmFDY3hrWmFlU0tQYjNMY2FrU0ppTGI2M2pGY1VWUTVxWXpEbmtUNDIySF9kODRhaFNvWUhMbG40U0ZINlg1dFRKNk5zRGJaNG8yNmxUbjFJN3o1?oc=5",
+    "title": "4 lelaki guna tukul samun kedai emas di Sungai Petani"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447967/4-lelaki-bertopeng-samun-kedai-emas-diburu-kerugian-dianggar-rm400000",
+    "title": "4 lelaki bertopeng samun kedai emas diburu, kerugian dianggar RM400,000"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/berita/nasional/2026/12/1756903/4-lelaki-bertopeng-guna-tukul-parang-samun-kedai-emas-kerugian?source=widget",
+    "title": "4 lelaki bertopeng guna tukul, parang samun kedai emas, kerugian RM400,000"
+   }
+  ]
  }
 ]

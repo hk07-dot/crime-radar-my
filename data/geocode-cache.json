@@ -4307,5 +4307,13 @@
   "kind": "town"
  },
  "area4:keningau, kota kinabalu": null,
- "area4:milwaukee, wisconsin": null
+ "area4:milwaukee, wisconsin": null,
+ "area4:pekan lama": null,
+ "area4:pekan lama, sungai petani": {
+  "lat": 5.641,
+  "lng": 100.4881,
+  "label": "Pekan Lama, Pekan Baru",
+  "kind": "quarter"
+ },
+ "area4:lapangan terbang changi": null
 }
