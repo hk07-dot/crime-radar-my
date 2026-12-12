@@ -11321,7 +11321,19 @@
   "area": "Senai, Kulai",
   "lat": 1.6012,
   "lng": 103.6447,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/jenayah/2026/12/ibu-tunggal-ditangkap-khalwat-sambut-hari-jadi-kekasih-dalam-bilik/?utm_source=rss&utm_medium=rss&utm_campaign=ibu-tunggal-ditangkap-khalwat-sambut-hari-jadi-kekasih-dalam-bilik",
+    "title": "Ibu tunggal ditangkap khalwat sambut hari jadi kekasih dalam bilik"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1447773/janda-sambut-hari-jadi-kekasih-dalam-bilik-sewa-ditangkap-khalwat",
+    "title": "Janda sambut hari jadi kekasih dalam bilik sewa ditangkap khalwat"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -11744,6 +11756,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/808361/berita/semasa/4-wanita-lari-dari-polis-rupanya-positif-dadah-pemandu-tiada-lesen",
     "title": "4 wanita lari dari polis rupanya positif dadah, pemandu tiada lesen"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/jenayah/2026/12/positif-dadah-tiada-lesen-punca-empat-wanita-lari-dari-polis/?utm_source=rss&utm_medium=rss&utm_campaign=positif-dadah-tiada-lesen-punca-empat-wanita-lari-dari-polis",
+    "title": "Positif dadah, tiada lesen punca empat wanita lari dari polis"
    }
   ]
  },
@@ -11765,7 +11782,26 @@
     "outlet": "Berita Harian",
     "link": "https://www.bharian.com.my/berita/kes/2026/12/1756193/nahas-ragut-nyawa-tiga-beranak-pemandu-lori-positif-syabu?source=widget",
     "title": "Nahas ragut nyawa tiga beranak, pemandu lori positif syabu"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/jenayah/2026/12/pemandu-lori-positif-dadah-langgar-tiga-beranak/?utm_source=rss&utm_medium=rss&utm_campaign=pemandu-lori-positif-dadah-langgar-tiga-beranak",
+    "title": "Pemandu lori positif dadah, langgar tiga beranak"
    }
   ]
+ },
+ {
+  "type": "police_case",
+  "title": "4 women high on meth nabbed after 20km police chase",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/12/4-women-high-on-meth-nabbed-after-20km-police-chase",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T01:44:00.000Z",
+  "place": "Tasik Permai",
+  "area": "Kampung Indah Permai, Kampung Tasik Permai",
+  "lat": 3.1302,
+  "lng": 101.7804,
+  "precision": "area"
  }
 ]

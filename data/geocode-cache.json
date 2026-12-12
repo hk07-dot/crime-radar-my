@@ -4284,5 +4284,19 @@
  "area4:pusat islam milwaukee": null,
  "area4:nst court watch": null,
  "area4:jalan sook-nabawan, keningau": null,
- "area4:jalan sook-nabawan": null
+ "area4:jalan sook-nabawan": null,
+ "area4:senai, kulai": {
+  "lat": 1.6012,
+  "lng": 103.6447,
+  "label": "Senai, Kulai",
+  "kind": "suburb"
+ },
+ "area4:milwaukee": null,
+ "area4:tasik permai, ampang": null,
+ "area4:tasik permai": {
+  "lat": 3.1302,
+  "lng": 101.7804,
+  "label": "Kampung Indah Permai, Kampung Tasik Permai",
+  "kind": "hamlet"
+ }
 }
