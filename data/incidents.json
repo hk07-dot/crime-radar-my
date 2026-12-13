@@ -11835,6 +11835,11 @@
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/13/budak-maut-akibat-usus-putus-dipijak-bapa-tiri/?utm_source=rss&utm_medium=rss&utm_campaign=budak-maut-akibat-usus-putus-dipijak-bapa-tiri",
     "title": "Budak maut usus putus dipijak bapa tiri penagih syabu"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808500/berita/semasa/budak-empat-tahun-maut-usus-pecah-disyaki-didera-bapa-tiri",
+    "title": "Budak empat tahun maut usus pecah disyaki didera bapa tiri"
    }
   ]
  },
@@ -11893,5 +11898,54 @@
   "lat": 3.488,
   "lng": 103.39,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Budak maut usus pecah: Bapa tiri direman tujuh hari, ibu kandung empat hari",
+  "link": "https://www.sinarharian.com.my/article/808524/berita/semasa/budak-maut-usus-pecah-bapa-tiri-direman-tujuh-hari-ibu-kandung-empat-hari",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T04:22:00.000Z",
+  "place": "Hulu Terengganu",
+  "area": "Hulu Terengganu, Terengganu",
+  "lat": 4.9107,
+  "lng": 102.7651,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/13/four-year-old-boy-dies-from-ruptured-intestine-after-alleged-abuse-in-hulu-terengganu-stepfather-arrested/247027",
+    "title": "Four-year-old boy dies from ruptured intestine after alleged abuse in Hulu Terengganu, stepfather arrested"
+   }
+  ]
+ },
+ {
+  "type": "break_in",
+  "title": "‘Palang tu boleh bawa balik rumah ke?’",
+  "link": "https://www.kosmo.com.my/2026/12/13/palang-tu-boleh-bawa-balik-rumah-ke/?utm_source=rss&utm_medium=rss&utm_campaign=palang-tu-boleh-bawa-balik-rumah-ke",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T04:02:09.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Kanak-kanak maut dipercayai didera, bapa tiri direman",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1448266/kanak-kanak-maut-dipercayai-didera-bapa-tiri-direman",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T03:54:01.000Z",
+  "place": "Kuala Berang",
+  "area": "Kuala Berang, Terengganu",
+  "lat": 5.0743,
+  "lng": 103.0172,
+  "precision": "town"
  }
 ]
