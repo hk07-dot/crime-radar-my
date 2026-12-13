@@ -4343,5 +4343,24 @@
   "lng": 101.1516,
   "label": "Langkap, Hilir Perak",
   "kind": "town"
- }
+ },
+ "area4:siburan": {
+  "lat": 1.3615,
+  "lng": 110.4043,
+  "label": "Siburan, Kuching",
+  "kind": "town"
+ },
+ "area4:batu 19, jalan kampung, siburan": {
+  "lat": 1.3604,
+  "lng": 110.3941,
+  "label": "Jalan Abad, Kampung Sungai Duuh",
+  "kind": "residential"
+ },
+ "area4:pekan parit": {
+  "lat": 3.488,
+  "lng": 103.39,
+  "label": "Kampung Parit Tengah, Pekan",
+  "kind": "suburb"
+ },
+ "area4:ajil, hulu terengganu": null
 }

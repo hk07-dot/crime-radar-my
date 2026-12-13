@@ -11829,7 +11829,14 @@
   "area": "Ajil, Terengganu",
   "lat": 5.0822,
   "lng": 103.086,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/13/budak-maut-akibat-usus-putus-dipijak-bapa-tiri/?utm_source=rss&utm_medium=rss&utm_campaign=budak-maut-akibat-usus-putus-dipijak-bapa-tiri",
+    "title": "Budak maut usus putus dipijak bapa tiri penagih syabu"
+   }
+  ]
  },
  {
   "type": "scam",
@@ -11857,6 +11864,34 @@
   "area": "Langkap, Hilir Perak",
   "lat": 4.0752,
   "lng": 101.1516,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "10,000 chickens killed as fire guts poultry shed",
+  "link": "https://www.sarawaktribune.com/10000-chickens-killed-as-fire-guts-poultry-shed/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T02:28:33.000Z",
+  "place": "Batu 19, Jalan Kampung, Siburan",
+  "area": "Jalan Abad, Kampung Sungai Duuh",
+  "lat": 1.3604,
+  "lng": 110.3941,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Jari kelingking pekerja kedai hancur diserang babi hutan",
+  "link": "https://www.sinarharian.com.my/article/808505/berita/semasa/jari-kelingking-pekerja-kedai-hancur-diserang-babi-hutan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T02:04:00.000Z",
+  "place": "Pekan Parit",
+  "area": "Kampung Parit Tengah, Pekan",
+  "lat": 3.488,
+  "lng": 103.39,
   "precision": "area"
  }
 ]
