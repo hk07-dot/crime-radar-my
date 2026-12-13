@@ -4367,5 +4367,15 @@
  "area4:hulu terengganu, kuala berang": null,
  "area4:sun. sungai petani": null,
  "area4:pekan lama, sun. sungai petani": null,
- "area4:tarakan, north kalimantan": null
+ "area4:tarakan, north kalimantan": null,
+ "area4:quito": null,
+ "area4:milagro, quito": null,
+ "area4:milagro": null,
+ "area4:jalan, durian tunggal": {
+  "lat": 2.3139,
+  "lng": 102.2842,
+  "label": "Jalan Murai Jaya 3, Taman Murai Jaya",
+  "kind": "residential"
+ },
+ "area4:rmaf-linked, tapah": null
 }

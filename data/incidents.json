@@ -11961,5 +11961,19 @@
   "lat": 2.256,
   "lng": 102.2915,
   "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Melaka police seek dashcam footage after factory worker killed in Durian Tunggal hit-and-run",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/13/melaka-police-seek-dashcam-footage-after-factory-worker-killed-in-durian-tunggal-hit-and-run/247086",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T09:29:00.000Z",
+  "place": "Jalan, Durian Tunggal",
+  "area": "Jalan Murai Jaya 3, Taman Murai Jaya",
+  "lat": 2.3139,
+  "lng": 102.2842,
+  "precision": "area"
  }
 ]
