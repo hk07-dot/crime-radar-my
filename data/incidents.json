@@ -11947,5 +11947,19 @@
   "lat": 5.0743,
   "lng": 103.0172,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Wanita disyaki dera, aniaya tiga kanak-kanak direman 7 hari",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1448312/wanita-disyaki-dera-aniaya-tiga-kanak-kanak-direman-7-hari",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T04:50:22.000Z",
+  "place": "Ayer Keroh",
+  "area": "Ayer Keroh, Majlis Perbandaran Hang Tuah Jaya",
+  "lat": 2.256,
+  "lng": 102.2915,
+  "precision": "town"
  }
 ]
