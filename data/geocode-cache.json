@@ -4388,5 +4388,11 @@
   "lng": 101.5652,
   "label": "Jalan Taman Garing Jaya 8, Taman Garing Jaya",
   "kind": "residential"
+ },
+ "area4:sengkang": {
+  "lat": 1.6881,
+  "lng": 103.5732,
+  "label": "Sengkang, Kulai",
+  "kind": "village"
  }
 }

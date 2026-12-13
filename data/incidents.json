@@ -11989,5 +11989,19 @@
   "lat": 2.3835,
   "lng": 102.2108,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "3 teenagers arrested for stealing motorcycle in Sengkang; 1 probed for underage riding, Singapore News",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnVmUUJBOXhsTE1Gd2ZCSmRPOEQxTlpVcnNFdDUwcjVwb2FDdmEzTDVCX1FxT2ZoejloUGlaRG1UVEVRUUJ1WU9uam9tNEg1cE9TT2k2MEQ4MUFfeE5NaUNiVVJzb04tR0VTeDZuTlZ1aVl2U21XR1VlR1RueGF4RDlzaUkwdw?oc=5",
+  "outlet": "AsiaOne",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T15:15:00.000Z",
+  "place": "Sengkang",
+  "area": "Sengkang, Kulai",
+  "lat": 1.6881,
+  "lng": 103.5732,
+  "precision": "area"
  }
 ]
