@@ -1077,88 +1077,6 @@
   "precision": "town"
  },
  {
-  "type": "assault",
-  "title": "Jururawat ditikam suami, anak harap kejadian sama tidak berulang kepada orang lain",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1421843/jururawat-ditikam-suami-anak-harap-kejadian-sama-tidak-berulang-kepada?source=widget",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-11T07:00:00.000Z",
-  "place": "Kota Bharu",
-  "area": "Kota Bharu, Kelantan",
-  "lat": 6.1248,
-  "lng": 102.2378,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "NST Online",
-    "link": "https://www.nst.com.my/news/regional/2026/10/1553221/i-just-want-justice-my-mother-daughter-stabbed-nurse",
-    "title": "'I just want justice for my mother': Daughter of stabbed nurse"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "Anwar berang berbilion ringgit wang rakyat dicuri, sepatutnya untuk pelajar",
-  "link": "https://malaysiagazette.com/2026/10/11/anwar-berang-berbilion-ringgit-wang-rakyat-dicuri-sepatutnya-untuk-pelajar/",
-  "outlet": "MalaysiaGazette",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-11T07:00:00.000Z",
-  "place": "Kuala Lumpur",
-  "area": "Kuala Lumpur, Malaysia",
-  "lat": 3.1517,
-  "lng": 101.6942,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Sinar Harian",
-    "link": "https://www.sinarharian.com.my/article/799980/berita/semasa/dua-lelaki-disyaki-curi-kabel-ditahan-selepas-kereta-terbabas",
-    "title": "Dua lelaki disyaki curi kabel ditahan selepas kereta terbabas"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "2 lelaki ditahan selepas dikejar polis, alatan curi kabel dirampas",
-  "link": "https://www.buletintv3.my/nasional/2-lelaki-ditahan-selepas-dikejar-polis-alatan-curi-kabel-dirampas/",
-  "outlet": "Buletin TV3",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-11T07:00:00.000Z",
-  "place": "Setiawangsa, Kuala Lumpur",
-  "area": "Setiawangsa, Kuala Lumpur",
-  "lat": 3.1828,
-  "lng": 101.7452,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Kereta terbabas, dua suspek curi kabel ditahan",
-  "link": "https://www.astroawani.com/video/kereta-terbabas-dua-suspek-curi-kabel-ditahan",
-  "outlet": "Astro Awani",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-11T07:00:00.000Z",
-  "place": "Taman Sri Watan",
-  "area": "Taman Sri Watan, Kampung Indah Permai",
-  "lat": 3.1386,
-  "lng": 101.7725,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Astro Awani",
-    "link": "https://www.astroawani.com/berita-malaysia/dua-lelaki-disyaki-curi-kabel-ditahan-selepas-kereta-terbabas",
-    "title": "Dua lelaki disyaki curi kabel ditahan selepas kereta terbabas"
-   },
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1421664/2-suspek-curi-kabel-ditahan-selepas-kereta-terbabas?source=widget",
-    "title": "2 suspek curi kabel ditahan selepas kereta terbabas"
-   }
-  ]
- },
- {
   "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
@@ -3497,20 +3415,6 @@
   "precision": "town"
  },
  {
-  "type": "theft",
-  "title": "Lelaki ditahan kes curi di Plentong positif dadah, ada dua rekod jenayah",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa09jRjR0RWdIN0RoX0kwbm5KQWEzcExZNTl1N3hpREpfOWc0dmUzdGIzMUpYWk16aUlMVWtyaWlLcXJ4VHN0blo0Q0FmU2d5UWRNdlp0ZjBLQl9LUElFeXVJUi1RcDU2eGJwZUZObS1mTm9MY1VpejN1dHlYX2ZpWWxfN21QaHYyMHZ2bHpEaGZDRjFDRHZCbGpzRGpwenlrNzZ0M3dvZDBPTFlQUVJEY0tiYjFfc25KNzdldDJrb9IBxAFBVV95cUxPTWxzMzgxamZvYV9kNHVZZWh1ckRDcW9pSkhfNFg3NXhmZ29yRE9tMVJVUGpKVHJGV1dtRHp5LVR2SS1haVFJaHJpaEZTOTFhUGlfNEtoZnBrc0tGS1Joem5jWG1URHpOclgtT19XamJjb0FRZjVyS21jWmtVU181aFNZZDRGM1loWHRPSWdFbF9jeGI1MjRoSmI2X2hwLU90UGx2WG91bUNiQ0FsWHFSMGhoRF9HV2wxanpKaEY0S3huSndV?oc=5",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-11T07:00:00.000Z",
-  "place": "Plentong",
-  "area": "Plentong, Johor Bahru",
-  "lat": 1.5242,
-  "lng": 103.8227,
-  "precision": "area"
- },
- {
   "type": "murder",
   "title": "Bayi perempuan baru lahir maut ditikam ibu sendiri",
   "link": "https://www.sinarharian.com.my/article/805342/berita/semasa/bayi-perempuan-baru-lahir-maut-ditikam-ibu-sendiri",
@@ -5710,20 +5614,6 @@
   "area": "Sungai Rengit, Kota Tinggi",
   "lat": 1.3503,
   "lng": 104.2221,
-  "precision": "area"
- },
- {
-  "type": "drugs",
-  "title": "Malaysian police shoot and arrest man after chase in Petaling Jaya, drugs allegedly found on suspect",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUIxR04wQlQwNXVKNzJhM2YzS08wRnowZmpic2w3YU9PYlM1VnUyMEFKWUZHOXlRQ0Z1ZTJTbVBsdjV4Nm9vakhpb25TTzhuazFLUEFEdFl6bzVGWmYtT0luajZkT0RyS1RXT3A5elNXNEs4ZXdUVENYUFF6TF9MQzU1dnpMRE9LQVBWZDlrRmhtczBZNEFXM2dHVVE5SWViOGM4bUlRWmZjdVpyS1pJTldsdWQ5MkU4dlE?oc=5",
-  "outlet": "AsiaOne.com",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-11T07:00:00.000Z",
-  "place": "Petaling Jaya",
-  "area": "Petaling Jaya, Petaling",
-  "lat": 3.0989,
-  "lng": 101.6454,
   "precision": "area"
  },
  {
@@ -11911,6 +11801,62 @@
   "area": "Bandar Lama, Teluk Intan",
   "lat": 4.0289,
   "lng": 101.0152,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Kejam! Kanak-kanak empat tahun maut dipercayai dipukul, dipijak dan diketuk dengan batu tungku oleh bapa tiri",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1448218/kejam-kanak-kanak-empat-tahun-maut-dipercayai-dipukul-dipijak-dan-diketuk",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T00:26:18.000Z",
+  "place": "Kuala Berang",
+  "area": "Kuala Berang, Terengganu",
+  "lat": 5.0743,
+  "lng": 103.0172,
+  "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Budak empat tahun maut usus putus disyaki didera bapa tiri",
+  "link": "https://www.sinarharian.com.my/article/808500/berita/semasa/budak-empat-tahun-maut-usus-putus-disyaki-didera-bapa-tiri",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T00:12:00.000Z",
+  "place": "Ajil",
+  "area": "Ajil, Terengganu",
+  "lat": 5.0822,
+  "lng": 103.086,
+  "precision": "area"
+ },
+ {
+  "type": "scam",
+  "title": "Loan scam victims' relatives in Klang targeted with threats, arson attempt",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVZXZWVsTm53N1ZJZWI2ZDRCX3hTTUVIb0tfWi1LVVpMQjhTYmpQbWl0Yl80WFJWUWNjd1dtLTlYSzAzeDFEYzhCaDN5TEVRakVWTFNNampMUHVzdEJ3MzdWNElPZElETmpvQ2tzbS1iY0hSZ19FTnd1SzRaTFBTdmhYN0c4SHROT3U5NEFtbVo5UzEtZGYzWTRMTU9RUC1xYlM3TFlmN2MyMWRWNFR3TEFPWjM2ZWNu0gG-AUFVX3lxTE9pd0ZDSkZ2cThlWVRXUUNJWjg3RUNLTGhLUVdDWkhKVmtRR0c1UTF1eFMxYUFpR1BlM0RHSy1OWVNITC1HZ1FtUEVTUXlsUkYzWmRIUzZ1elMtbUpZbVNGby1RTkJlc1N6d1BiTnF5Znd1X3o4V0Z6aGhQeV9xQjBLQzlsTl9fZVJOZVRhQkxTRl9tWlQzQjRjejdsM0xBYWNLMDFHVjFnV3NyTi1IdUtmSWxCSFlDeFFDYWhIWFE?oc=5",
+  "outlet": "NST Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-12T06:41:46.000Z",
+  "place": "Klang",
+  "area": "Bandaraya Klang, Klang",
+  "lat": 3.0448,
+  "lng": 101.4447,
+  "precision": "area"
+ },
+ {
+  "type": "robbery",
+  "title": "Lelaki tempatan ditahan, susulan kes samun bersenjata",
+  "link": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lelaki-tempatan-ditahan-susulan-kes-samun-bersenjata/",
+  "outlet": "Portal Berita RTM",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-08T08:00:00.000Z",
+  "place": "Langkap",
+  "area": "Langkap, Hilir Perak",
+  "lat": 4.0752,
+  "lng": 101.1516,
   "precision": "area"
  }
 ]

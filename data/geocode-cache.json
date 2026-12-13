@@ -4327,5 +4327,21 @@
  },
  "area4:kalimantan, kuala lumpur": null,
  "area4:kalimantan utara, kuala lumpur": null,
- "area4:perumahan alam ageng, kuala lumpur": null
+ "area4:perumahan alam ageng, kuala lumpur": null,
+ "area4:ajil": {
+  "lat": 5.0822,
+  "lng": 103.086,
+  "label": "Ajil, Terengganu",
+  "kind": "town"
+ },
+ "area4:islamic dawah center, milwaukee": null,
+ "area4:islamic dawah center": null,
+ "area4:hbo's harry potter series, lithgow says": null,
+ "area4:hbo's harry potter series": null,
+ "area4:langkap": {
+  "lat": 4.0752,
+  "lng": 101.1516,
+  "label": "Langkap, Hilir Perak",
+  "kind": "town"
+ }
 }
