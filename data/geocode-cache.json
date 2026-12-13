@@ -4379,5 +4379,14 @@
  },
  "area4:rmaf-linked, tapah": null,
  "area4:bukit timah": null,
- "area4:kushtia": null
+ "area4:kushtia": null,
+ "area4:jalan garing, durian tunggal, alor gajah": null,
+ "area4:jalan garing, durian tunggal": null,
+ "area4:jalan garing, alor gajah": null,
+ "area4:jalan garing": {
+  "lat": 3.3159,
+  "lng": 101.5652,
+  "label": "Jalan Taman Garing Jaya 8, Taman Garing Jaya",
+  "kind": "residential"
+ }
 }
