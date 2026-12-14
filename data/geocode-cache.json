@@ -4426,5 +4426,23 @@
  "area4:gurney bay": null,
  "area4:san francisco": null,
  "area4:celta vigo": null,
- "area4:east java": null
+ "area4:east java": null,
+ "area4:barcelona": null,
+ "area4:nexus, barcelona": null,
+ "area4:tampoi, johor bahru": {
+  "lat": 1.4995,
+  "lng": 103.7027,
+  "label": "Tampoi, Johor Bahru",
+  "kind": "suburb"
+ },
+ "area4:sri semantan, kuala lumpur": {
+  "lat": 3.1523,
+  "lng": 101.671,
+  "label": "Jalan Sri Semantan 1, Kuala Lumpur",
+  "kind": "residential"
+ },
+ "area4:kampung nyabor, kabong, saratok": null,
+ "area4:kampung nyabor, kabong": null,
+ "area4:kampung nyabor, saratok": null,
+ "area4:kampung nyabor": null
 }

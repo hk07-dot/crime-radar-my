@@ -12079,5 +12079,96 @@
     "title": "Pelaburan emas: Lagi 6 individu ditahan, pempengaruh dalam radar polis"
    }
   ]
+ },
+ {
+  "type": "police_case",
+  "title": "PDRM tumpas Geng Bonggo dan Geng Amie, 45 kes jenayah selesai",
+  "link": "https://malaysiatribune.news/pdrm-tumpas-geng-bonggo-dan-geng-amie-45-kes-jenayah-selesai/",
+  "outlet": "Malaysia Tribune",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T14:46:37.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808702/berita/semasa/polis-tumpas-geng-bonggo-dan-geng-amie-selesai-45-kes-jenayah",
+    "title": "Polis tumpas Geng Bonggo dan Geng Amie, selesai 45 kes jenayah"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Ketegasan anggota TUDM gagalkan cubaan seludup dadah perlu dihargai",
+  "link": "https://www.utusan.com.my/nasional/2026/12/ketegasan-anggota-tudm-gagalkan-cubaan-seludup-dadah-perlu-dihargai/?utm_source=rss&utm_medium=rss&utm_campaign=ketegasan-anggota-tudm-gagalkan-cubaan-seludup-dadah-perlu-dihargai",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T14:20:32.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Suami isteri ditahan, ganti barang kemas tulen dengan palsu",
+  "link": "https://www.kosmo.com.my/2026/12/14/suami-isteri-ditahan-ganti-barang-kemas-tulen-dengan-palsu/?utm_source=rss&utm_medium=rss&utm_campaign=suami-isteri-ditahan-ganti-barang-kemas-tulen-dengan-palsu",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T14:18:55.000Z",
+  "place": "Tampoi, Johor Bahru",
+  "area": "Tampoi, Johor Bahru",
+  "lat": 1.4995,
+  "lng": 103.7027,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Social media influencer among five more arrested in Sri Semantan gold scheme probe",
+  "link": "https://www.sarawaktribune.com/social-media-influencer-among-five-more-arrested-in-sri-semantan-gold-scheme-probe/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T14:11:23.000Z",
+  "place": "Sri Semantan, Kuala Lumpur",
+  "area": "Jalan Sri Semantan 1, Kuala Lumpur",
+  "lat": 3.1523,
+  "lng": 101.671,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Dua individu ditahan disyaki curi buah sawit",
+  "link": "https://www.tvsarawak.my/2026/12/14/dua-individu-ditahan-disyaki-curi-buah-sawit/",
+  "outlet": "Saluran 122",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T14:09:00.000Z",
+  "place": "Saratok",
+  "area": "Saratok, Bahagian Betong",
+  "lat": 1.7636,
+  "lng": 111.4441,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "2 geng tumpas, 45 kes jenayah selesai",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/14/2-geng-tumpas-45-kes-jenayah-selesai",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T13:50:00.000Z",
+  "place": "Kota Kinabalu",
+  "area": "Kota Kinabalu, Bahagian Pantai Barat",
+  "lat": 5.978,
+  "lng": 116.0729,
+  "precision": "area"
  }
 ]
