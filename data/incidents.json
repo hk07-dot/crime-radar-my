@@ -993,90 +993,6 @@
   "precision": "town"
  },
  {
-  "type": "vehicle_theft",
-  "title": "Curi motosikal disyaki motif remaja dikurung, diseksa hingga maut",
-  "link": "https://malaysiagazette.com/2026/10/12/curi-motosikal-disyaki-motif-remaja-dikurung-diseksa-hingga-maut/",
-  "outlet": "MalaysiaGazette",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Alor Setar",
-  "area": "Alor Setar, Kota Setar",
-  "lat": 6.1232,
-  "lng": 100.3684,
-  "precision": "town"
- },
- {
-  "type": "vehicle_theft",
-  "title": "Dituduh curi motosikal punca remaja lelaki dibelasah hingga mati",
-  "link": "https://www.utusan.com.my/nasional/2026/10/dituduh-curi-motosikal-punca-remaja-lelaki-dibelasah-hingga-mati/",
-  "outlet": "Utusan Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Gurun",
-  "area": "Gurun, Kuala Muda",
-  "lat": 5.8202,
-  "lng": 100.4772,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Saluran 122",
-    "link": "https://www.tvsarawak.my/2026/10/12/dituduh-curi-motosikal-remaja-dikurung-dibelasah-sehingga-mati/",
-    "title": "Dituduh curi motosikal, remaja dikurung, dibelasah sehingga mati"
-   }
-  ]
- },
- {
-  "type": "vehicle_theft",
-  "title": "Seorang lelaki tempatan ditahan dipercayai individu yang tular mengekori remaja perempuan di Kampung Melayu Subang dan terlibat dalam kes curi motosikal pada 3 Oktober lalu. Ketua Polis Daerah Sungai Buloh, Superitendan Mohd Hafiz Muhammad No",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV3JIRWxhZjZpNnFZRDF3dXRLTTdsMllWS2JRYWpkZGNaTWt0UFpkdnVKRm1wMHU1d1FJVkVmNF9ReGI2aGtqR1ZPa05zQmZhb0lNZlI5czRINk0zQzVmUHlpTWQ1ME10THZObDhVYmRiM3kzQjk3WGdqbVg2VWNvZ2VZNl9XbVcyVnlYZ3gwQjFFUUhRc0VWNkJhSjFjWUxMU1dpNDVUVzItMjNyaGc2VGhKNHAyM1pMRlAtQ2FtT3U4dW9MRzlxZXVFWkpmSEVpWHdQUmdfdFpwQncyN1E?oc=5",
-  "outlet": "Facebook",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Kampung Melayu Subang",
-  "area": "Kampung Melayu Subang, Seksyen U6",
-  "lat": 3.1544,
-  "lng": 101.5328,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Sinar Harian",
-    "link": "https://www.sinarharian.com.my/article/800170/berita/semasa/individu-tular-ekori-remaja-diberkas-kes-curi-motosikal",
-    "title": "Individu tular ekori remaja diberkas kes curi motosikal"
-   }
-  ]
- },
- {
-  "type": "vehicle_theft",
-  "title": "Dituduh curi motosikal, remaja dikurung, diseksa hingga mati",
-  "link": "https://www.hmetro.com.my/utama/2026/10/1422210/dituduh-curi-motosikal-remaja-dikurung-diseksa-hingga-mati",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Gurun, Sungai Petani",
-  "area": "Kuarters Hutan Renj Sungai Petani/Gurun, Pekan Baru",
-  "lat": 5.6395,
-  "lng": 100.4858,
-  "precision": "area"
- },
- {
-  "type": "murder",
-  "title": "Muhammad Haikal maut dibunuh: Mangsa dikurung, diseksa dua hari sebelum mayat dibuang tepi jalan",
-  "link": "https://www.sinarharian.com.my/article/800167/berita/semasa/mayat-remaja-tepi-semak-mangsa-maut-dikurung-diseksa-sebelum-mayat-dibuang",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Alor Setar",
-  "area": "Alor Setar, Kota Setar",
-  "lat": 6.1232,
-  "lng": 100.3684,
-  "precision": "town"
- },
- {
   "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
@@ -3401,20 +3317,6 @@
   "precision": "area"
  },
  {
-  "type": "shooting",
-  "title": "Tiga termasuk guru besar ditembak, remaja 14 tahun ditahan",
-  "link": "https://berita.rtm.gov.my/global/senarai-berita-global/senarai-artikel/tiga-termasuk-guru-besar-ditembak-remaja-14-tahun-ditahan/",
-  "outlet": "Portal Berita RTM",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Marseille",
-  "area": "Jalan Marseille, Segambut",
-  "lat": 3.1761,
-  "lng": 101.6533,
-  "precision": "town"
- },
- {
   "type": "murder",
   "title": "Bayi perempuan baru lahir maut ditikam ibu sendiri",
   "link": "https://www.sinarharian.com.my/article/805342/berita/semasa/bayi-perempuan-baru-lahir-maut-ditikam-ibu-sendiri",
@@ -3663,20 +3565,6 @@
   "area": "Kota Bharu, Kelantan",
   "lat": 6.1248,
   "lng": 102.2378,
-  "precision": "area"
- },
- {
-  "type": "police_case",
-  "title": "Lelaki ekori remaja di Kampung Melayu Subang ditahan polis",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQXFSVjQ0R3U5SXFzSndJY21zVTFiVjg0NXlQQnhHX29URWRHQl9lQzB5Rkd1czdZaWhMWEQ2Z2JRblpOTzI0ckFCWXRBN1VmQzBuUjNyX0ZzbXNSWWo2ck1IekJ3MmJRTjQ3Sm1rUmRHZ3FWb2VtYWNTWVRYMF9SaUk0RG1ySTF6NWhmWTNOSVozUXE1V1JhZ3NyNHBEVlU?oc=5",
-  "outlet": "MalaysiaGazette",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Kampung Melayu Subang",
-  "area": "Kampung Melayu Subang, Seksyen U6",
-  "lat": 3.1544,
-  "lng": 101.5328,
   "precision": "area"
  },
  {
@@ -4289,34 +4177,6 @@
   "area": "Kuantan, Pahang",
   "lat": 3.7974,
   "lng": 103.3219,
-  "precision": "town"
- },
- {
-  "type": "theft",
-  "title": "Dua kanak-kanak Rohingya ditahan, ceroboh rumah, curi telefon bimbit",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1422220/dua-kanak-kanak-rohingya-ditahan-ceroboh-rumah-curi-telefon-bimbit",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Taman Wilayah Selayang, Kuala Lumpur",
-  "area": "Taman Wilayah Selayang, Kepong",
-  "lat": 3.2376,
-  "lng": 101.6606,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Lelaki maut dipercayai cuba curi kabel TNB",
-  "link": "https://www.tvsarawak.my/2026/10/12/lelaki-maut-dipercayai-cuba-curi-kabel-tnb/",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Kota Tinggi",
-  "area": "Kota Tinggi, Johor",
-  "lat": 1.7337,
-  "lng": 103.9007,
   "precision": "town"
  },
  {
@@ -5428,20 +5288,6 @@
   "precision": "town"
  },
  {
-  "type": "shooting",
-  "title": "Kanak-kanak 11 tahun maut dipercayai ditembak rakan di kepala",
-  "link": "https://www.tvsarawak.my/2026/10/12/kanak-kanak-11-tahun-maut-dipercayai-ditembak-rakan-di-kepala/",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Keningau",
-  "area": "Keningau, Bahagian Pedalaman",
-  "lat": 5.2179,
-  "lng": 116.2463,
-  "precision": "town"
- },
- {
   "type": "assault",
   "title": "Two cops sue Shuhaily over assault incident at KLIA",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXRJMy1tS2s0bnNwVmxyWk1LWkJNTlZXXzBmQXVZNXpGbmdLT1pEaWZUa2FVT2ZrMTAyVklIV3RORmx1V3RLVEljN1prUGNGYzVXZjZwdGQydkU5dEFHYkpZMk1tRklZY2JaY081VGtHVEFPVkVLaS14MTZuU3U4bHMwNDJTTXhiWTJTZ3R1N181aUxfckhQMmxIR1JjU2ZGUzFF?oc=5",
@@ -5580,41 +5426,6 @@
     "title": "Polis tahan dua remaja disyaki bekal vape mengandungi dadah kepada pelajar di Negeri Sembilan"
    }
   ]
- },
- {
-  "type": "murder",
-  "title": "19-year-old charged with murder of polytechnic student in Kuantan",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkFzVEtKVzFXQ1JobXF2ZmMzQ2ZkeUtwWTFDMC1pUWNFZHVxLUhTWk9SZVpwbXV6UU51cENNS2tzMmVvdmtwOHMxY1NOcVFwRGpFemFsU1lvajlGLTN6WTlJYW92TUpuc0ZSNFFGWWx6azVIeUFpRGpvRzJVQkRlajJpY1h4c0JKMy1lOU50MnV0VzB1eDNkUjREcENQX0tCZ3ZPbGE1dFoweE91dnhmSi1vU1RIdw?oc=5",
-  "outlet": "The Star",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Kuantan",
-  "area": "Kuantan, Pahang",
-  "lat": 3.7974,
-  "lng": 103.3219,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Must Share News",
-    "link": "https://mustsharenews.com/female-student-murdered/",
-    "title": "Female student in M’sia murdered in her apartment, boyfriend turns himself in"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "Man found dead beside Johor substation, electrocution from cable theft suspected, Malaysia News",
-  "link": "https://www.asiaone.com/malaysia/johor-tnb-substation-cable-theft-man-dead",
-  "outlet": "AsiaOne.com",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-12T07:00:00.000Z",
-  "place": "Sungai Rengit",
-  "area": "Sungai Rengit, Kota Tinggi",
-  "lat": 1.3503,
-  "lng": 104.2221,
-  "precision": "area"
  },
  {
   "type": "police_case",
@@ -12003,5 +11814,19 @@
   "lat": 1.6881,
   "lng": 103.5732,
   "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Bapa tiri pukul, pijak kanak-kanak empat tahun hingga mati",
+  "link": "https://www.utusan.com.my/nasional/2026/12/bapa-tiri-pukul-pijak-kanak-kanak-empat-tahun-hingga-mati/?utm_source=rss&utm_medium=rss&utm_campaign=bapa-tiri-pukul-pijak-kanak-kanak-empat-tahun-hingga-mati",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-13T23:02:30.000Z",
+  "place": "Hulu Terengganu",
+  "area": "Hulu Terengganu, Terengganu",
+  "lat": 4.9107,
+  "lng": 102.7651,
+  "precision": "town"
  }
 ]
