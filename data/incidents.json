@@ -11880,7 +11880,75 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1448669/warga-algeria-lubnan-didakwa-bunuh-warga-emas-di-genting-highlands",
     "title": "Warga Algeria, Lubnan didakwa bunuh warga emas di Genting Highlands"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/utama/2026/12/1448692/ini-bukan-orang-ini-binatang",
+    "title": "'Ini bukan orang, ini binatang'"
    }
   ]
+ },
+ {
+  "type": "scam",
+  "title": "Sindiket penipuan buat 'pejabat polis palsu', lengkap pakaian seragam polis",
+  "link": "https://www.sinarharian.com.my/article/808644/berita/semasa/sindiket-penipuan-buat-pejabat-polis-palsu-lengkap-pakaian-seragam-polis",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T06:35:00.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "area"
+ },
+ {
+  "type": "robbery",
+  "title": "Tiga suspek samun kedai emas di Kajang didakwa esok",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbVdBMDc5Q1MwYXhlTHhVWGhlcGJpcEc1RzRoVGN3RTJJdjJXQWQxd3NJc1ZBcUlILVRPeXlwamptSWp3Wmthb3VocUpJX3JyelRyQzQ5X3k3QnprQWJUSThfeElEUXNYMDZyZHRTUG03OHVuS29MazVMcUVsaHJZXzU2azRueENLYUFzcXVPR2dpUQ?oc=5",
+  "outlet": "Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T06:33:00.000Z",
+  "place": "Kajang",
+  "area": "Majlis Perbandaran Kajang, Hulu Langat",
+  "lat": 2.9948,
+  "lng": 101.7897,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Teenager dies after being struck by courier van",
+  "link": "https://www.sarawaktribune.com/teenager-dies-after-being-struck-by-courier-van/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T05:10:32.000Z",
+  "place": "Jitra",
+  "area": "Jitra, Kubang Pasu",
+  "lat": 6.2668,
+  "lng": 100.4197,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/14/police-say-courier-van-driver-nodded-off-before-fatally-striking-teen-near-jitra/247142",
+    "title": "Police say courier van driver nodded off before fatally striking teen near Jitra"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "AKPS officer charged with smuggling Vietnamese woman",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/14/akps-officer-charged-with-smuggling-vietnamese-woman",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T04:29:00.000Z",
+  "place": "Sepang",
+  "area": "Sepang, Selangor",
+  "lat": 2.8009,
+  "lng": 101.7094,
+  "precision": "area"
  }
 ]
