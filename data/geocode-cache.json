@@ -4398,5 +4398,20 @@
  "area4:bukit diman, ajil, hulu terengganu": null,
  "area4:bukit diman, ajil": null,
  "area4:bukit diman, hulu terengganu": null,
- "area4:bukit diman": null
+ "area4:bukit diman": null,
+ "area4:uganda": {
+  "lat": 3.1646,
+  "lng": 101.4266,
+  "label": "Lorong Uganda, Kampung Bukit Kapar",
+  "kind": "residential"
+ },
+ "area4:bukit gambir, tangkak": {
+  "lat": 2.2099,
+  "lng": 102.6511,
+  "label": "Bukit Gambir, Tangkak",
+  "kind": "town"
+ },
+ "area4:vienna": null,
+ "area4:surau al-huda, parit jarum": null,
+ "area4:surau al-huda": null
 }

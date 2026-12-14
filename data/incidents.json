@@ -11828,5 +11828,33 @@
   "lat": 4.9107,
   "lng": 102.7651,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Dua minggu kutip emas haram",
+  "link": "https://www.kosmo.com.my/2026/12/14/dua-minggu-kutip-emas-haram/?utm_source=rss&utm_medium=rss&utm_campaign=dua-minggu-kutip-emas-haram",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T01:44:17.000Z",
+  "place": "Gua Musang",
+  "area": "ڬوا موسڠ / Gua Musang, Kelantan",
+  "lat": 5.0198,
+  "lng": 102.0383,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Baby found dead in bag at Tangkak surau, police hunt for suspect",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/14/baby-found-dead-in-bag-at-tangkak-surau-police-hunt-for-suspect/247115",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T01:24:00.000Z",
+  "place": "Bukit Gambir, Tangkak",
+  "area": "Bukit Gambir, Tangkak",
+  "lat": 2.2099,
+  "lng": 102.6511,
+  "precision": "area"
  }
 ]
