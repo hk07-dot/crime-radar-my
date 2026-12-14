@@ -11543,7 +11543,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/14/geng-bonggo-kuasai-tapak-projek-geng-amie-pecah-rumah-mewah-tumpas/",
+    "title": "Geng Bonggo kuasai tapak projek, Geng Amie pecah rumah mewah tumpas"
+   }
+  ]
  },
  {
   "type": "vandalism",
@@ -11988,6 +11995,11 @@
     "outlet": "Harian Metro",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3Z2QUs3TmQ0cm8xSEt6VFNNOWJaRlgyVnRKNVpwczVza3ozVEEzSGVQeUh3MFRzbDhIVktZelc0UTlORmgyUkNhX09TdDVVZVhtdlBxNUV1azVmZ2ZCU2oyVXhnOV9oUVdwaTJ3dlpUZDhOMjBmRktUU2JFc050U0dfck5oMU5fNG1oN0FxUTJiWHBYb25xU3ZGOHdGeGJhZmZrQ1BTUVBRbkdXYzZUR2duN1pDWWg4TWhiSGVR0gHDAUFVX3lxTE5fUHhfb0V4Y2JVMVVWbGNHMVRUYlNNdFpRMGhKaUdEaGItZFhoZWRGbFhaX2hYYUc4VzBjS0JuaG90Y0JGZWVFUjY5OXpyM29HdlQ2b2o0MUVRVEVCMWE5dFNvQW8xdE82RnVnbTlkVnk2dDBRZnVFUDdUOGQyN2ZRZ3dxcEJadER1VGMwczJRcGlvUmVhcHRmU0RScEhFZ3dtcEtjV29FOEZwU0hJMV8tZWRHS3Y0OUZDc2VXd1NNUVRKYw?oc=5",
     "title": "3 suspek samun kedai emas di Bandar Teknologi Kajang akan didakwa esok"
+   },
+   {
+    "outlet": "https://utusanmelayuplus.com/",
+    "link": "https://utusanmelayuplus.com/samun-kedai-emas-kajang-tiga-lelaki-didakwa-esok/",
+    "title": "Samun kedai emas Kajang: Tiga lelaki didakwa esok"
    }
   ]
  },
@@ -12018,5 +12030,54 @@
   "lat": 6.4389,
   "lng": 100.1945,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Royston seru masyarakat tidak terlibat dadah",
+  "link": "https://utusansarawak.com.my/royston-seru-masyarakat-tidak-terlibat-dadah/?utm_source=rss&utm_medium=rss&utm_campaign=royston-seru-masyarakat-tidak-terlibat-dadah",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T12:48:41.000Z",
+  "place": "Dalat",
+  "area": "Dalat, Bahagian Mukah",
+  "lat": 2.7011,
+  "lng": 111.9609,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Cops seize 328kg of meth near Padang Besar",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/14/cops-seize-328kg-of-meth-near-padang-besar",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T11:34:00.000Z",
+  "place": "Padang Besar",
+  "area": "Padang Besar, Perlis",
+  "lat": 6.6599,
+  "lng": 100.3165,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Kastam tumpas lebih 6,500 kes penyeludupan, sita RM2.73 bilion",
+  "link": "https://www.kosmo.com.my/2026/12/14/kastam-tumpas-lebih-6500-kes-penyeludupan-sita-rm2-73-bilion/?utm_source=rss&utm_medium=rss&utm_campaign=kastam-tumpas-lebih-6500-kes-penyeludupan-sita-rm2-73-bilion",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T08:32:27.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/14/pelaburan-emas-lagi-6-individu-ditahan-pempengaruh-dalam-radar-polis/?utm_source=rss&utm_medium=rss&utm_campaign=pelaburan-emas-lagi-6-individu-ditahan-pempengaruh-dalam-radar-polis",
+    "title": "Pelaburan emas: Lagi 6 individu ditahan, pempengaruh dalam radar polis"
+   }
+  ]
  }
 ]
