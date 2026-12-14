@@ -11856,5 +11856,31 @@
   "lat": 2.2099,
   "lng": 102.6511,
   "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Lelaki Algeria, Lubnan didakwa bunuh warga emas di Genting Highlands",
+  "link": "https://www.sinarharian.com.my/article/808619/berita/mahkamah/lelaki-algeria-lubnan-didakwa-bunuh-warga-emas-di-genting-highlands",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T04:04:00.000Z",
+  "place": "Genting Highlands, Bentong",
+  "area": "Genting Highlands, Bentong",
+  "lat": 3.4237,
+  "lng": 101.7934,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/tidak-faham-bm-inggeris-pertuduhan-bunuh-ditangguh/?utm_source=rss&utm_medium=rss&utm_campaign=tidak-faham-bm-inggeris-pertuduhan-bunuh-ditangguh",
+    "title": "Tidak faham BM, Inggeris, pertuduhan bunuh ditangguh"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1448669/warga-algeria-lubnan-didakwa-bunuh-warga-emas-di-genting-highlands",
+    "title": "Warga Algeria, Lubnan didakwa bunuh warga emas di Genting Highlands"
+   }
+  ]
  }
 ]
