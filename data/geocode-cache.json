@@ -4471,5 +4471,11 @@
   "label": "Chuping, Perlis",
   "kind": "village"
  },
- "area4:indonesian, kuala lumpur": null
+ "area4:indonesian, kuala lumpur": null,
+ "area4:bandar baru nilai": {
+  "lat": 2.8154,
+  "lng": 101.7856,
+  "label": "Bandar Baru Nilai, Nilai",
+  "kind": "suburb"
+ }
 }
