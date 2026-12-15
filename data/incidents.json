@@ -11932,6 +11932,11 @@
     "outlet": "https://utusanmelayuplus.com/",
     "link": "https://utusanmelayuplus.com/samun-kedai-emas-kajang-tiga-lelaki-didakwa-esok/",
     "title": "Samun kedai emas Kajang: Tiga lelaki didakwa esok"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1B4X29FeGNiVTFVVmxjRzFUVGJTTXRaUTBoSmlHRGhiLWRYaGVkRmxYWl9oWGFHOFcwY0tCbmhvdGNCRmVlRVI2OTl6cjNvR3ZUNm9qNDFFUVRFQjFhOXRTb0FvMXRPNkZ1Z205ZFZ5NnQwUWZ1RVA3VDhkMjdmUWd3cXBCWnREdVRjMHMyUXBpb1JlYXB0ZlNEUnBIRWd3bXBLY1dvRThGcFNISTFfLWVkR0t2NDlGQ3NlV3dTTVFUSmPSAcMBQVVfeXFMTl9QeF9vRXhjYlUxVVZsY0cxVFRiU010WlEwaEppR0RoYi1kWGhlZEZsWFpfaFhhRzhXMGNLQm5ob3RjQkZlZUVSNjk5enIzb0d2VDZvajQxRVFURUIxYTl0U29BbzF0TzZGdWdtOWRWeTZ0MFFmdUVQN1Q4ZDI3ZlFnd3FwQlp0RHVUYzBzMlFwaW9SZWFwdGZTRFJwSEVnd21wS2NXb0U4RnBTSEkxXy1lZEdLdjQ5RkNzZVd3U01RVEpj?oc=5",
+    "title": "3 suspek samun kedai emas di Bandar Teknologi Kajang akan didakwa esok"
    }
   ]
  },
@@ -12112,5 +12117,50 @@
   "lat": 5.978,
   "lng": 116.0729,
   "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Salah faham kehilangan barang dipercayai punca lelaki maut dibunuh, 6 ditahan",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449004/salah-faham-kehilangan-barang-dipercayai-punca-lelaki-maut-dibunuh-6",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T02:13:36.000Z",
+  "place": "Sepang",
+  "area": "Sepang, Selangor",
+  "lat": 2.8009,
+  "lng": 101.7094,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "The Sun Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmFyRUVuX3l0WUduVy1SRUZqaHE1RjJSOC03VEVYZlgzVW1EUlZQSVFPMmhyU2pheVhiQjdoYjB2ZG1uTlBVSko1WERBcXNVVHNNQkNlM0tldGNONXlJd21QTVZaM1VjQXNKY0FwUjVTVVVfUTFWODUzcVFfODFZUw?oc=5",
+    "title": "Six arrested over murder of man at Sepang residence"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/15/six-held-over-mans-murder-in-sepang-row-over-missing-items-suspected/247223",
+    "title": "Six held over man’s murder in Sepang, row over missing items suspected"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/enam-individu-ditahan-kes-bunuh-lelaki-di-nusa-putra-timur/?utm_source=rss&utm_medium=rss&utm_campaign=enam-individu-ditahan-kes-bunuh-lelaki-di-nusa-putra-timur",
+    "title": "Enam individu ditahan kes bunuh lelaki di Nusa Putra Timur"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Polis Meradong tahan lelaki positif dadah",
+  "link": "https://utusansarawak.com.my/polis-meradong-tahan-lelaki-positif-dadah/?utm_source=rss&utm_medium=rss&utm_campaign=polis-meradong-tahan-lelaki-positif-dadah",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T01:29:57.000Z",
+  "place": "Bintangor",
+  "area": "Bintangor, Meradong",
+  "lat": 2.1684,
+  "lng": 111.636,
+  "precision": "town"
  }
 ]
