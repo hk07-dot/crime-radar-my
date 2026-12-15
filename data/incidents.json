@@ -12260,6 +12260,11 @@
     "outlet": "https://utusansarawak.com.my/",
     "link": "https://utusansarawak.com.my/dua-individu-ditahan-polis-disyaki-curi-10-tandan-sawit/",
     "title": "Dua individu ditahan polis, disyaki curi 10 tandan sawit"
+   },
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/curi-barangan-taska-bernilai-rm8200-lelaki-34-tahun-diberkas-polis/?utm_source=rss&utm_medium=rss&utm_campaign=curi-barangan-taska-bernilai-rm8200-lelaki-34-tahun-diberkas-polis",
+    "title": "Curi barangan taska bernilai RM8,200, lelaki 34 tahun diberkas polis"
    }
   ]
  },
@@ -12317,7 +12322,14 @@
   "area": "Shah Alam, Petaling",
   "lat": 3.0739,
   "lng": 101.5185,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/15/pengerusi-ngo-disyaki-seleweng-dana-rm100000-ditahan/?utm_source=rss&utm_medium=rss&utm_campaign=pengerusi-ngo-disyaki-seleweng-dana-rm100000-ditahan",
+    "title": "Pengerusi NGO disyaki seleweng dana RM100,000 ditahan"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -12422,6 +12434,34 @@
   "area": "Kampung Kubang Tiga, Perlis",
   "lat": 6.5715,
   "lng": 100.2755,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Bapa maut dalam pertengkaran keluarga, anak ditahan",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1449315/bapa-maut-dalam-pertengkaran-keluarga-anak-ditahan",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T13:18:25.000Z",
+  "place": "Lebuh Carnarvon",
+  "area": "Lebuh Carnarvon, Little India",
+  "lat": 5.4176,
+  "lng": 100.3361,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Lelaki 60 tahun maut dipercayai dipukul anak sendiri",
+  "link": "https://www.sinarharian.com.my/article/808829/berita/semasa/lelaki-60-tahun-maut-dipercayai-dipukul-anak-sendiri",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T13:11:00.000Z",
+  "place": "Lebuh Carnarvon",
+  "area": "Lebuh Carnarvon, Little India",
+  "lat": 5.4176,
+  "lng": 100.3361,
   "precision": "area"
  }
 ]

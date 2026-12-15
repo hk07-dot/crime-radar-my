@@ -4509,5 +4509,16 @@
   "lng": 101.1282,
   "label": "Kampung UPRA 8, Gerik",
   "kind": "hamlet"
+ },
+ "area4:taska permata kemas, kampung sungai, kabong": null,
+ "area4:taska permata kemas, kampung sungai": null,
+ "area4:taska permata kemas, kabong": null,
+ "area4:taska permata kemas": null,
+ "area4:lebuh carnarvon, georgetown": null,
+ "area4:lebuh carnarvon": {
+  "lat": 5.4176,
+  "lng": 100.3361,
+  "label": "Lebuh Carnarvon, Little India",
+  "kind": "residential"
  }
 }
