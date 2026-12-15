@@ -4503,5 +4503,11 @@
   "lng": 100.2755,
   "label": "Kampung Kubang Tiga, Perlis",
   "kind": "hamlet"
+ },
+ "area4:kampung ai, gerik": {
+  "lat": 5.4338,
+  "lng": 101.1282,
+  "label": "Kampung UPRA 8, Gerik",
+  "kind": "hamlet"
  }
 }

@@ -12345,7 +12345,14 @@
   "area": "Johor Bahru, Johor",
   "lat": 1.4582,
   "lng": 103.7649,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/15/sembunyi-bawah-katil-ruang-sempit-tak-menjadi/?utm_source=rss&utm_medium=rss&utm_campaign=sembunyi-bawah-katil-ruang-sempit-tak-menjadi",
+    "title": "Sembunyi bawah katil, ruang sempit tak menjadi"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -12376,11 +12383,18 @@
   "source": "news",
   "verified": true,
   "publishedAt": "2026-12-15T07:43:29.000Z",
-  "place": "Gerik",
-  "area": "Gerik, Hulu Perak",
-  "lat": 5.4307,
-  "lng": 101.1296,
-  "precision": "town"
+  "place": "Kampung Ai, Gerik",
+  "area": "Kampung UPRA 8, Gerik",
+  "lat": 5.4338,
+  "lng": 101.1282,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/dua-lelaki-sorok-kabel-curi-bawah-jambatan-A2612_GNfnOy",
+    "title": "Dua lelaki sorok kabel curi bawah jambatan"
+   }
+  ]
  },
  {
   "type": "vehicle_theft",
