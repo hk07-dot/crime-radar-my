@@ -4494,5 +4494,14 @@
  },
  "area4:palm beach, florida": null,
  "area4:palm beach": null,
- "area4:tarakan, north kalimantan, kuala lumpur": null
+ "area4:tarakan, north kalimantan, kuala lumpur": null,
+ "area4:kampung kubang tiga, padang besar": null,
+ "area4:kampung kubang tiga, chuping, kangar": null,
+ "area4:kampung kubang tiga, kangar": null,
+ "area4:kampung kubang tiga": {
+  "lat": 6.5715,
+  "lng": 100.2755,
+  "label": "Kampung Kubang Tiga, Perlis",
+  "kind": "hamlet"
+ }
 }

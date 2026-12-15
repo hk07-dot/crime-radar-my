@@ -11867,7 +11867,14 @@
   "area": "Majlis Perbandaran Kajang, Hulu Langat",
   "lat": 2.9948,
   "lng": 101.7897,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkltUi01QWJWY0tUUHM3Z19FbVN2VFFIa1pIVGtUYWg2eTgyRUxJWm5hbWoxRFp3d2sxOGt5eFRTc1lYaGE0dHNxckNnZHd3SGdvaWd2N190MGVJY1Nic1hnRVRiVVEyOFFwSm1uMm5teDFGLVdQRDFVZmphMnR2MUJLaE84WUV3a0lpUkN5SUJOcFFQT1lMV2U3dl84ZEJHY2ttNWtVS2FQTGJkX3c?oc=5",
+    "title": "Kumpulan lelaki tular samun kedai emas di Kajang dijel 9 tahun, 3 sebatan"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -12247,7 +12254,14 @@
   "area": "Kabong, Bahagian Betong",
   "lat": 1.8822,
   "lng": 111.2695,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "https://utusansarawak.com.my/",
+    "link": "https://utusansarawak.com.my/dua-individu-ditahan-polis-disyaki-curi-10-tandan-sawit/",
+    "title": "Dua individu ditahan polis, disyaki curi 10 tandan sawit"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -12345,7 +12359,14 @@
   "area": "Changlun, Bukit Kachi",
   "lat": 6.4331,
   "lng": 100.4301,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808809/berita/semasa/pegawai-polis-kastam-antara-sembilan-didakwa-edar-dan-miliki-dadah",
+    "title": "Pegawai polis, kastam antara sembilan didakwa edar dan miliki dadah"
+   }
+  ]
  },
  {
   "type": "theft",
@@ -12373,6 +12394,20 @@
   "area": "Sengkang, Kulai",
   "lat": 1.6881,
   "lng": 103.5732,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Anggota polis antara tiga individu ditahan bersama heroin RM600,000",
+  "link": "https://www.kosmo.com.my/2026/12/15/anggota-polis-antara-tiga-individu-ditahan-bersama-heroin-rm600000/?utm_source=rss&utm_medium=rss&utm_campaign=anggota-polis-antara-tiga-individu-ditahan-bersama-heroin-rm600000",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T06:34:24.000Z",
+  "place": "Kampung Kubang Tiga",
+  "area": "Kampung Kubang Tiga, Perlis",
+  "lat": 6.5715,
+  "lng": 100.2755,
   "precision": "area"
  }
 ]
