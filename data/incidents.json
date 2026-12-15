@@ -939,60 +939,6 @@
   "precision": "area"
  },
  {
-  "type": "break_in",
-  "title": "Disyaki pecah masuk premis perniagaan, dua lelaki diberkas",
-  "link": "https://www.tvsarawak.my/2026/10/13/disyaki-pecah-masuk-premis-perniagaan-dua-lelaki-diberkas/",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-13T07:00:00.000Z",
-  "place": "Miri",
-  "area": "Miri, Bahagian Miri",
-  "lat": 4.394,
-  "lng": 113.988,
-  "precision": "town"
- },
- {
-  "type": "theft",
-  "title": "Polis tahan 14 individu kes curi kabel di Seremban",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXJ6QWxnbFlHY0FYRTVVN09FdW5qeUNCN0p0WGV6QlBBbkQ1emxvR21qb01NNkJXU3FieDFZbmVYeXdFUmRpVS1QVDdGTkJRajVmb2NTZ1QxWmZzeU11ZVZKMi15Z2Y0bkNQbmZMM0tLT1BRckpJeTY1cFA0c2VPNXd2eGp2SjUwSC1jWHMyYWtKVVln?oc=5",
-  "outlet": "MalaysiaGazette",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-13T07:00:00.000Z",
-  "place": "Seremban",
-  "area": "Seremban, Negeri Sembilan",
-  "lat": 2.7231,
-  "lng": 101.9401,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1422439/geng-curi-kabel-berhampiran-sekolah-tumpas-14-individu-ditahan",
-    "title": "Geng curi kabel berhampiran sekolah tumpas, 14 individu ditahan"
-   },
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1422439/geng-curi-kabel-berhampiran-sekolah-tumpas-14-individu-ditahan?source=widget",
-    "title": "Geng curi kabel berhampiran sekolah tumpas, 14 individu ditahan"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "Enam individu didenda RM14,800 atas kesalahan curi elektrik",
-  "link": "https://tvsabahnews.com/enam-individu-didenda-rm14800-atas-kesalahan-curi-elektrik/",
-  "outlet": "TV Sabah News",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-13T07:00:00.000Z",
-  "place": "Kota Kinabalu",
-  "area": "Kota Kinabalu, Bahagian Pantai Barat",
-  "lat": 5.978,
-  "lng": 116.0729,
-  "precision": "town"
- },
- {
   "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
@@ -5271,20 +5217,6 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
- },
- {
-  "type": "drugs",
-  "title": "Eksklusif: Jenayah indeks Meradong turun 50 peratus, polis perhebat usaha banteras dadah",
-  "link": "https://utusansarawak.com.my/jenayah-indeks-meradong-turun-50-peratus-polis-perhebat-usaha-banteras-dadah/",
-  "outlet": "https://utusansarawak.com.my/",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-13T07:00:00.000Z",
-  "place": "Bintangor",
-  "area": "Bintangor, Meradong",
-  "lat": 2.1684,
-  "lng": 111.636,
   "precision": "town"
  },
  {
