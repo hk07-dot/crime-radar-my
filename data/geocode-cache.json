@@ -4521,5 +4521,17 @@
   "label": "Lebuh Carnarvon, Little India",
   "kind": "residential"
  },
- "area4:keuning": null
+ "area4:keuning": null,
+ "area4:lebuh carnarvon, pulau pinang": {
+  "lat": 5.4176,
+  "lng": 100.3361,
+  "label": "Lebuh Carnarvon, Little India",
+  "kind": "residential"
+ },
+ "area4:lebuh carnarvon, george town": {
+  "lat": 5.4176,
+  "lng": 100.3361,
+  "label": "Lebuh Carnarvon, Little India",
+  "kind": "residential"
+ }
 }
