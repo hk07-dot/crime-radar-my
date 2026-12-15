@@ -4462,5 +4462,14 @@
  "area4:dugri, punjab": null,
  "area4:dugri, ludhiana": null,
  "area4:dugri": null,
- "area4:buenos aires": null
+ "area4:buenos aires": null,
+ "area4:kampung kubang tiga, chuping": null,
+ "area4:chuping, kangar": null,
+ "area4:chuping": {
+  "lat": 6.5415,
+  "lng": 100.2967,
+  "label": "Chuping, Perlis",
+  "kind": "village"
+ },
+ "area4:indonesian, kuala lumpur": null
 }

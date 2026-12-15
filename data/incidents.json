@@ -11937,6 +11937,11 @@
     "outlet": "Harian Metro",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1B4X29FeGNiVTFVVmxjRzFUVGJTTXRaUTBoSmlHRGhiLWRYaGVkRmxYWl9oWGFHOFcwY0tCbmhvdGNCRmVlRVI2OTl6cjNvR3ZUNm9qNDFFUVRFQjFhOXRTb0FvMXRPNkZ1Z205ZFZ5NnQwUWZ1RVA3VDhkMjdmUWd3cXBCWnREdVRjMHMyUXBpb1JlYXB0ZlNEUnBIRWd3bXBLY1dvRThGcFNISTFfLWVkR0t2NDlGQ3NlV3dTTVFUSmPSAcMBQVVfeXFMTl9QeF9vRXhjYlUxVVZsY0cxVFRiU010WlEwaEppR0RoYi1kWGhlZEZsWFpfaFhhRzhXMGNLQm5ob3RjQkZlZUVSNjk5enIzb0d2VDZvajQxRVFURUIxYTl0U29BbzF0TzZGdWdtOWRWeTZ0MFFmdUVQN1Q4ZDI3ZlFnd3FwQlp0RHVUYzBzMlFwaW9SZWFwdGZTRFJwSEVnd21wS2NXb0U4RnBTSEkxXy1lZEdLdjQ5RkNzZVd3U01RVEpj?oc=5",
     "title": "3 suspek samun kedai emas di Bandar Teknologi Kajang akan didakwa esok"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMXV2SWlEcHhXUzYwR1JYMHN1RUEtWVlOcDJaUjlyNzVsZEpzUEt5ZVAwbVd0cG9kM1ZEdC1QYTBSa1FRazZUbktkTE9kLU5zc2NZS21Ecmgzc1FtOUdRNDFROVM2SmZVVkk1dEEybm1VM3AyckhLQXlWbnJEc0prd1VQX3VWOEJ0RWN6Slk0c0tYVlRNZmJuVWMtcU5XeVltbmYxYnhnZlN4N2g4YnUyMnhVTVhvbGxET1FHZ1doOWEwcExOSVZlOXNtdW9nRUtm0gHDAUFVX3lxTE5fUHhfb0V4Y2JVMVVWbGNHMVRUYlNNdFpRMGhKaUdEaGItZFhoZWRGbFhaX2hYYUc4VzBjS0JuaG90Y0JGZWVFUjY5OXpyM29HdlQ2b2o0MUVRVEVCMWE5dFNvQW8xdE82RnVnbTlkVnk2dDBRZnVFUDdUOGQyN2ZRZ3dxcEJadER1VGMwczJRcGlvUmVhcHRmU0RScEhFZ3dtcEtjV29FOEZwU0hJMV8tZWRHS3Y0OUZDc2VXd1NNUVRKYw?oc=5",
+    "title": "3 suspek samun kedai emas di Bandar Teknologi Kajang akan didakwa esok"
    }
   ]
  },
@@ -12014,6 +12019,11 @@
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/14/pelaburan-emas-lagi-6-individu-ditahan-pempengaruh-dalam-radar-polis/?utm_source=rss&utm_medium=rss&utm_campaign=pelaburan-emas-lagi-6-individu-ditahan-pempengaruh-dalam-radar-polis",
     "title": "Pelaburan emas: Lagi 6 individu ditahan, pempengaruh dalam radar polis"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/11-lagi-individu-direman-empat-hari-kes-pelaburan-emas/?utm_source=rss&utm_medium=rss&utm_campaign=11-lagi-individu-direman-empat-hari-kes-pelaburan-emas",
+    "title": "11 lagi individu direman empat hari kes pelaburan emas"
    }
   ]
  },
@@ -12060,7 +12070,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/15/rmaf-linked-drug-case-devid-udin-expected-back-in-malaysia-tomorrow/247235",
+    "title": "RMAF-linked drug case: Devid Udin expected back in Malaysia tomorrow"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -12146,6 +12163,16 @@
     "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
     "link": "https://www.utusan.com.my/nasional/2026/12/enam-individu-ditahan-kes-bunuh-lelaki-di-nusa-putra-timur/?utm_source=rss&utm_medium=rss&utm_campaign=enam-individu-ditahan-kes-bunuh-lelaki-di-nusa-putra-timur",
     "title": "Enam individu ditahan kes bunuh lelaki di Nusa Putra Timur"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/polis-tahan-6-individu-terlibat-kes-bunuh-di-sepang/?utm_source=rss&utm_medium=rss&utm_campaign=polis-tahan-6-individu-terlibat-kes-bunuh-di-sepang",
+    "title": "Polis tahan 6 individu terlibat kes bunuh di Sepang"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/15/6-detained-over-murder-of-man-in-sepang",
+    "title": "6 detained over murder of man in Sepang"
    }
   ]
  },
@@ -12161,6 +12188,55 @@
   "area": "Bintangor, Meradong",
   "lat": 2.1684,
   "lng": 111.636,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Polis rampas 7.5 kilogram heroin base di Chuping, dua beranak dan anggota polis ditahan",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449076/polis-rampas-75-kilogram-heroin-base-di-chuping-dua-beranak-dan-anggota",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T04:30:20.000Z",
+  "place": "Chuping",
+  "area": "Chuping, Perlis",
+  "lat": 6.5415,
+  "lng": 100.2967,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Mengaku adik-beradik, pasangannya masih bersekolah dicekup khalwat",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449053/mengaku-adik-beradik-pasangannya-masih-bersekolah-dicekup-khalwat",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T03:49:26.000Z",
+  "place": "Kluang",
+  "area": "Kluang, Johor",
+  "lat": 2.0323,
+  "lng": 103.3191,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/15/mengaku-adik-beradik-selepas-dicekup-dalam-selimut/?utm_source=rss&utm_medium=rss&utm_campaign=mengaku-adik-beradik-selepas-dicekup-dalam-selimut",
+    "title": "Mengaku adik beradik selepas dicekup dalam selimut"
+   }
+  ]
+ },
+ {
+  "type": "theft",
+  "title": "Fag run ends in arrest for alleged palm fruit thieves",
+  "link": "https://www.sarawaktribune.com/fag-run-ends-in-arrest-for-alleged-palm-fruit-thieves/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T03:11:00.000Z",
+  "place": "Kabong",
+  "area": "Kabong, Bahagian Betong",
+  "lat": 1.8822,
+  "lng": 111.2695,
   "precision": "town"
  }
 ]
