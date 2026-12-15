@@ -12265,6 +12265,11 @@
     "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
     "link": "https://utusansarawak.com.my/curi-barangan-taska-bernilai-rm8200-lelaki-34-tahun-diberkas-polis/?utm_source=rss&utm_medium=rss&utm_campaign=curi-barangan-taska-bernilai-rm8200-lelaki-34-tahun-diberkas-polis",
     "title": "Curi barangan taska bernilai RM8,200, lelaki 34 tahun diberkas polis"
+   },
+   {
+    "outlet": "https://utusansarawak.com.my/",
+    "link": "https://utusansarawak.com.my/curi-barangan-taska-bernilai-rm8200-lelaki-34-tahun-diberkas-polis/",
+    "title": "Curi barangan taska bernilai RM8,200, lelaki 34 tahun diberkas polis"
    }
   ]
  },
@@ -12448,7 +12453,14 @@
   "area": "Lebuh Carnarvon, Little India",
   "lat": 5.4176,
   "lng": 100.3361,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/utama/2026/12/1449357/orang-tua-ni-aku-pukul-sat-gi-ugutan-suspek-hingga-bawa-kematian-bapa",
+    "title": "'Orang tua ni aku pukul sat gi'- Ugutan suspek hingga bawa kematian bapa"
+   }
+  ]
  },
  {
   "type": "assault",
@@ -12462,6 +12474,41 @@
   "area": "Lebuh Carnarvon, Little India",
   "lat": 5.4176,
   "lng": 100.3361,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808836/berita/semasa/saya-nampak-anak-pukul-suami-terus-lari-minta-tolong---isteri-mangsa",
+    "title": "'Saya nampak anak pukul suami, terus lari minta tolong' - Isteri mangsa"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Lelaki positif dadah ditahan di Bau",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzTGc0S1NQVXM5V0I3RG1uNVVILTVudlVXc3RwR0E2alAzRWI4bkswc0w2bFNWdEtyTUpzbE90N2pGTjFBbUZKdzF6Q2dGb0o1ekduNlFLLW9YdEk4WVJPbFdMMnl1amdkZE1BRzdYLWlqZG51VXc?oc=5",
+  "outlet": "https://utusansarawak.com.my/",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T15:19:53.000Z",
+  "place": "Bau",
+  "area": "Bau, Bahagian Kuching",
+  "lat": 1.4179,
+  "lng": 110.1553,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Lorry driver nabbed over Israeli flag display in Nilai",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/15/lorry-driver-nabbed-over-israeli-flag-display-in-nilai",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T14:55:00.000Z",
+  "place": "Nilai",
+  "area": "Nilai, Seremban",
+  "lat": 2.8021,
+  "lng": 101.7982,
   "precision": "area"
  }
 ]
