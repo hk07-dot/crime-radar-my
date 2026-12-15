@@ -4477,5 +4477,22 @@
   "lng": 101.7856,
   "label": "Bandar Baru Nilai, Nilai",
   "kind": "suburb"
- }
+ },
+ "area4:kota kinabalu, kuala lumpur": null,
+ "area4:kuala nerang": {
+  "lat": 6.2552,
+  "lng": 100.6071,
+  "label": "Kuala Nerang, Padang Terap",
+  "kind": "town"
+ },
+ "area4:changlun, kuala nerang": null,
+ "area4:changlun": {
+  "lat": 6.4331,
+  "lng": 100.4301,
+  "label": "Changlun, Bukit Kachi",
+  "kind": "town"
+ },
+ "area4:palm beach, florida": null,
+ "area4:palm beach": null,
+ "area4:tarakan, north kalimantan, kuala lumpur": null
 }

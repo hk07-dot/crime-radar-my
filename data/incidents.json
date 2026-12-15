@@ -12081,6 +12081,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/808767/berita/semasa/devid-udin-dijangka-dibawa-pulang-esok",
     "title": "Devid Udin dijangka dibawa pulang esok"
+   },
+   {
+    "outlet": "Bernama",
+    "link": "https://www.bernama.com/en/news.php?id=2648336",
+    "title": "Devid Udin On Police Radar Long Before Arrest, Says Saifuddin"
    }
   ]
  },
@@ -12285,5 +12290,89 @@
   "lat": 4.5987,
   "lng": 101.09,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Pengerusi NGO ditahan SPRM, disyaki seleweng dana RM100,000 untuk kegunaan peribadi",
+  "link": "https://www.sinarharian.com.my/article/808803/berita/semasa/pengerusi-ngo-ditahan-sprm-disyaki-seleweng-dana-rm100000-untuk-kegunaan-peribadi",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T08:42:00.000Z",
+  "place": "Shah Alam",
+  "area": "Shah Alam, Petaling",
+  "lat": 3.0739,
+  "lng": 101.5185,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Court of Appeal sets strict threshold for imposing death penalty in murder cases",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/15/court-of-appeal-sets-strict-threshold-for-imposing-death-penalty-in-murder-cases/247278",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T08:18:00.000Z",
+  "place": "Kota Kinabalu",
+  "area": "Kota Kinabalu, Bahagian Pantai Barat",
+  "lat": 5.978,
+  "lng": 116.0729,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Cubaan menyorok gagal, 127 warga asing ditahan",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449196/cubaan-menyorok-gagal-127-warga-asing-ditahan",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T08:17:45.000Z",
+  "place": "Johor Bahru",
+  "area": "Johor Bahru, Johor",
+  "lat": 1.4582,
+  "lng": 103.7649,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Anggota polis, pegawai kastam antara 9 individu didakwa edar dan miliki dadah di Changlun",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449192/anggota-polis-pegawai-kastam-antara-9-individu-didakwa-edar-dan-miliki",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T08:07:32.000Z",
+  "place": "Changlun",
+  "area": "Changlun, Bukit Kachi",
+  "lat": 6.4331,
+  "lng": 100.4301,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Dua lelaki dicekup curi kabel telekomunikasi bawah jambatan",
+  "link": "https://malaysiatribune.news/curi-kabel-telekomunikasi-jambatan/",
+  "outlet": "Malaysia Tribune",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T07:43:29.000Z",
+  "place": "Gerik",
+  "area": "Gerik, Hulu Perak",
+  "lat": 5.4307,
+  "lng": 101.1296,
+  "precision": "town"
+ },
+ {
+  "type": "vehicle_theft",
+  "title": "Man tracks down teens allegedly riding his stolen motorcycle in Sengkang after friends' tip-offs",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUJoNE9TRnJJUFBqTEotQWFzSDROdWpRcWY5QUdkbmtnTjRHZDJrUWdaNE9OU1hoNlpINmRfSXVPUzBIeWZmclZfU3o1ZlYtMzh0SF83RW02MHY5RllLMWUwYU9sT3ZvMlRGSGZUTk1vbWJjQngzRmlTOHQ2MHJTWWVqTmNCa25pS2VjMFVDUk9Vdw?oc=5",
+  "outlet": "AsiaOne",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T22:30:00.000Z",
+  "place": "Sengkang",
+  "area": "Sengkang, Kulai",
+  "lat": 1.6881,
+  "lng": 103.5732,
+  "precision": "area"
  }
 ]
