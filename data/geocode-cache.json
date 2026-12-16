@@ -4558,5 +4558,14 @@
   "label": "Kampung Sura Hujung, Kampung Baru Batu Lima",
   "kind": "suburb"
  },
- "area4:lapangan": null
+ "area4:lapangan": null,
+ "area4:taman sri kesang, sekolah henry gurney": null,
+ "area4:sekolah henry gurney, tangkak": null,
+ "area4:sekolah henry gurney": null,
+ "area4:lorong 2, miri": {
+  "lat": 4.3261,
+  "lng": 113.996,
+  "label": "Lorong 2, Taman Tunku",
+  "kind": "residential"
+ }
 }

@@ -11953,6 +11953,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/16/what-gabra-umno-rejects-claims-of-panic-meeting-over-devid-udin-case/247334",
     "title": "What ‘gabra’? Umno rejects claims of panic meeting over Devid Udin case"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/16/police-postpone-presser-on-rmaf-drug-suspect-devid-udin-to-1030pm/247378",
+    "title": "Police postpone presser on RMAF drug suspect Devid Udin to 10.30pm"
    }
   ]
  },
@@ -12521,6 +12526,62 @@
   "area": "Kepong, Kuala Lumpur",
   "lat": 3.214,
   "lng": 101.6348,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Cecair vape dalam botol dilarang dijual mulai 1 Januari 2027",
+  "link": "https://www.sinarharian.com.my/article/808895/berita/nasional/cecair-vape-dalam-botol-dilarang-dijual-mulai-1-januari-2027",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T05:03:00.000Z",
+  "place": "Putrajaya",
+  "area": "Putrajaya, Malaysia",
+  "lat": 2.9384,
+  "lng": 101.6922,
+  "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Terima ancaman kerana bela pelarian Rohingya, SUHAKAM buat laporan polis dan SKMM",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449498/terima-ancaman-kerana-bela-pelarian-rohingya-suhakam-buat-laporan-polis-dan",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T04:53:10.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Polis buru suspek pecah rumah di Dungun",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54X2taUGlOaE8ySko1a19Uam9JaXAwaTFHZ191VEFseW50Mjltclk4QjVrLUVYVHZMcWwySTUtd1R1cExBQ1JqYmpya3RhREpHRDB0UlNCTlBNUGl5S1lEb3NZbFQ5dnExM3FSRjFBTThHdzBObE9Obg?oc=5",
+  "outlet": "utusanmelayuplus.com",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T04:43:04.000Z",
+  "place": "Dungun",
+  "area": "Dungun, Terengganu",
+  "lat": 4.7644,
+  "lng": 103.4184,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Dua lelaki ditahan curi kabel tapak telekomunikasi",
+  "link": "https://www.tvsarawak.my/2026/12/16/dua-lelaki-ditahan-curi-kabel-tapak-telekomunikasi/",
+  "outlet": "Saluran 122",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T04:21:00.000Z",
+  "place": "Lorong 2, Miri",
+  "area": "Lorong 2, Taman Tunku",
+  "lat": 4.3261,
+  "lng": 113.996,
   "precision": "area"
  }
 ]
