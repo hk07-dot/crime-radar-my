@@ -11521,6 +11521,11 @@
     "outlet": "Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/16/video-kes-curi-kabel-dah-berjangkit-ke-kuantan/",
     "title": "[VIDEO] Kes curi kabel dah ‘berjangkit’ ke Kuantan"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/16/video-kes-curi-kabel-dah-berjangkit-ke-kuantan/?utm_source=rss&utm_medium=rss&utm_campaign=video-kes-curi-kabel-dah-berjangkit-ke-kuantan",
+    "title": "[VIDEO] Kes curi kabel dah ‘berjangkit’ ke Kuantan"
    }
   ]
  },
@@ -11876,6 +11881,11 @@
     "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
     "link": "https://www.utusan.com.my/nasional/2026/12/11-lagi-individu-direman-empat-hari-kes-pelaburan-emas/?utm_source=rss&utm_medium=rss&utm_campaign=11-lagi-individu-direman-empat-hari-kes-pelaburan-emas",
     "title": "11 lagi individu direman empat hari kes pelaburan emas"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/jawi-sahkan-anak-selebriti-dicekup-khalwat/?utm_source=rss&utm_medium=rss&utm_campaign=jawi-sahkan-anak-selebriti-dicekup-khalwat",
+    "title": "JAWI sahkan anak selebriti dicekup khalwat"
    }
   ]
  },
@@ -12484,5 +12494,33 @@
   "lat": 1.7337,
   "lng": 103.9007,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Polis buru suspek pecah tiga rumah",
+  "link": "https://www.kosmo.com.my/2026/12/16/polis-buru-suspek-pecah-tiga-rumah/",
+  "outlet": "Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T04:06:00.000Z",
+  "place": "Kampung Sura Hujung, Dungun",
+  "area": "Kampung Sura Hujung, Kampung Baru Batu Lima",
+  "lat": 4.7224,
+  "lng": 103.4295,
+  "precision": "area"
+ },
+ {
+  "type": "vandalism",
+  "title": "Four Lim Lip Eng banners vandalised with red paint in Kepong",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/16/four-lim-lip-eng-banners-vandalised-with-red-paint-in-kepong/247365",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T03:15:00.000Z",
+  "place": "Kepong, Kuala Lumpur",
+  "area": "Kepong, Kuala Lumpur",
+  "lat": 3.214,
+  "lng": 101.6348,
+  "precision": "area"
  }
 ]

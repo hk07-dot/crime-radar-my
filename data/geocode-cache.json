@@ -4551,5 +4551,12 @@
   "kind": "residential"
  },
  "area4:kil, kota tinggi": null,
- "area4:kil": null
+ "area4:kil": null,
+ "area4:kampung sura hujung, dungun": {
+  "lat": 4.7224,
+  "lng": 103.4295,
+  "label": "Kampung Sura Hujung, Kampung Baru Batu Lima",
+  "kind": "suburb"
+ },
+ "area4:lapangan": null
 }
