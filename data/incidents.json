@@ -787,159 +787,6 @@
  },
  {
   "type": "robbery",
-  "title": "Robbery suspect attacks police with rod in Tawau, nabbed",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53YmtLZ2haSUZJc2NJNlA3Y3pzZW1XNWxYZUQzNWc2SEIwNC05YWtweHI3ZHN2UlFCUVhQUXVzVXRiQjkzRmR3bVhVOUEzMmdkdGZBY0c2dkY1aW0wVXJJVWFLWUc1VEFtQUJlTzJyRDlYM29LN0toMlFXaUc?oc=5",
-  "outlet": "The Sun Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-14T09:19:01.000Z",
-  "place": "Tawau",
-  "area": "Tawau, Bahagian Tawau",
-  "lat": 4.2435,
-  "lng": 117.8853,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Sabah News",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWVNMd0ZoX0QwUldacUt6Vk14cnJOaTdwZlg2dTZEcDM0Vjh3WHBBaXBZQU9HdE56NFprM0ZNR2x4S3YyWEJvaXBybXltYlQwZG55QVRLQndnX2VxUXdqd25ubWZWREd5UWd6VXlhbXB4MHlzRXNDNng3YWpVbERrTi03RV9PQkRjM25obFVtN1E0eXFEM0xpdzcxaWE2WXlfejZpNFdMU3Y?oc=5",
-    "title": "Suspek Samun dan Rogol Terjun Laut, Cuba Lemaskan Polis Sebelum Ditahan di Tawau"
-   }
-  ]
- },
- {
-  "type": "murder",
-  "title": "Lelaki diculik, diseksa dan dibunuh akibat perselisihan faham",
-  "link": "https://www.sinarharian.com.my/article/800442/berita/semasa/lelaki-diculik-diseksa-dan-dibunuh-akibat-perselisihan-faham",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-14T07:00:00.000Z",
-  "place": "Shah Alam",
-  "area": "Shah Alam, Petaling",
-  "lat": 3.0739,
-  "lng": 101.5185,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Portal Berita RTM",
-    "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/polis-selangor-buru-lima-suspek-kes-bunuh-lelaki-42-tahun/",
-    "title": "Polis Selangor buru lima suspek kes bunuh lelaki 42 tahun"
-   }
-  ]
- },
- {
-  "type": "shooting",
-  "title": "Suspek samun bersenjata bertindak agresif, polis lepas tembakan amaran",
-  "link": "https://www.buletintv3.my/jenayah/suspek-samun-bersenjata-bertindak-agresif-polis-lepas-tembakan-amaran/",
-  "outlet": "Buletin TV3",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-14T07:00:00.000Z",
-  "place": "Kampung Titingan, Tawau",
-  "area": "Kampung Titingan, Tawau",
-  "lat": 4.2425,
-  "lng": 117.9043,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1422820/suspek-samun-warga-asing-serang-polis-di-perkampungan-air-tembakan-amaran?source=widget",
-    "title": "Suspek samun warga asing serang polis di perkampungan air, tembakan amaran terpaksa dilepaskan"
-   }
-  ]
- },
- {
-  "type": "shooting",
-  "title": "Suspek kes samun serang polis, tembakan amaran dilepaskan",
-  "link": "https://www.astroawani.com/berita-malaysia/suspek-kes-samun-serang-polis-tembakan-amaran-dilepaskan",
-  "outlet": "Astro Awani",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-14T07:00:00.000Z",
-  "place": "Tawau",
-  "area": "Tawau, Bahagian Tawau",
-  "lat": 4.2435,
-  "lng": 117.8853,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Newswav",
-    "link": "https://newswav.com/article/polis-lepaskan-tembakan-amaran-bukan-berbalas-tembakan-A2610_lVsbDe",
-    "title": "Polis lepaskan tembakan amaran, bukan berbalas tembakan"
-   }
-  ]
- },
- {
-  "type": "break_in",
-  "title": "Dua lelaki disyaki pecah masuk kedai diberkas",
-  "link": "https://www.utusanborneo.com.my/2026/10/14/dua-lelaki-disyaki-pecah-masuk-kedai-diberkas",
-  "outlet": "Utusan Borneo",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-14T07:00:00.000Z",
-  "place": "Desa Senadin, Miri",
-  "area": "Desa Senadin, Miri",
-  "lat": 4.4947,
-  "lng": 114.0349,
-  "precision": "area"
- },
- {
-  "type": "murder",
-  "title": "Diculik, didera, dibunuh sebelum mayat ditanam di Semenyih",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTZzeThJN1VNSUhPbkRKS0lEY1paVTByZ0x4eXBESnl5ZC1yNjRleTBQeFoyS0hLeXZVRmw1d3AwMkI5eDJiXzdaTFVKdzZKcTZHaTRIX2gwYnFVWWdfdE9QckdYaEQzNFpVb0RqOXZlOWxFM1BNenZuZUZkXzdYSE9icTdBUE1mXzVpd3AwWjduNGVMZ3cxeA?oc=5",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-14T07:00:00.000Z",
-  "place": "Semenyih",
-  "area": "Semenyih, Majlis Perbandaran Kajang",
-  "lat": 2.9474,
-  "lng": 101.846,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "The Sun Malaysia",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamoxVDFBNF9RdURYMS1obHZ4dVNMTXlQSGsyVjNqYTliZlVZTkVSUURCcVdQX2xUdUVmMi1xYVNYT1ZfSDJFX2tPOVk4bTZrcFJfSDF0M2VoeWpGYzJBT2FvVmFwcEtPYUZETzlCQWkxNF8waVh3SkxYa3lOcGhnanJlbEI1VzFrbVptLW5JR3NlbmhySWI1Z29DTE8zZjRpelNLNA?oc=5",
-    "title": "Man allegedly kidnapped, tortured and killed before body was buried in Semenyih"
-   },
-   {
-    "outlet": "Utusan Malaysia",
-    "link": "https://www.utusan.com.my/nasional/jenayah/2026/10/lelaki-diculik-dikurung-didera-dibunuh/",
-    "title": "Lelaki diculik, dikurung, didera, dibunuh"
-   },
-   {
-    "outlet": "https://utusanmelayuplus.com/",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNDhpb3d2M3BqNFU4dFpzRkFLQkRpaHB5Wk9MenVFYUFTS0dPM3o1SXlwcFN2UHB0WjhUOUk4MWVNUDJWNGxIV3N5b3J2aU5YV3V3dHVqVEZySUhXb0dnZHdnVVZhM2V0d05qWHBqdGVyNy1HSHMyQXBjUHpBU3BrWGJKYUdLbTV0?oc=5",
-    "title": "Polis buru lima suspek kes bunuh lelaki di Semenyih"
-   },
-   {
-    "outlet": "Free Malaysia Today",
-    "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/10/14/polis-buru-5-lagi-lelaki-berkait-kes-culik-bunuh-penjual-durian",
-    "title": "Polis buru 5 lagi lelaki berkait kes culik, bunuh penjual durian"
-   },
-   {
-    "outlet": "MalaysiaGazette",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTAyVUtMZnJVWkpUWm84S0tOaVRkOGRfSV9DMzBzWWdyVm1BXzgxR0N0Qm9PMEkxQVJrYlRpaTlUUndRRnA2aF93UmZmNkpvMVVFMmc3ck1TbGFzRncxSUhteUhsc3kwY2s5UXJfZUVxMzZSR05ZMnBuV0RxYS15R202cXhyY0lmTUJBYVlVZUhSZ3FhMUFRZW9LSDZrTks2a0RZQ3lpZkZGYmtmSVo3Sg?oc=5",
-    "title": "Kes bunuh lelaki di Semenyih: 5 suspek diburu, punca akibat selisih faham"
-   }
-  ]
- },
- {
-  "type": "robbery",
-  "title": "Suspek samun, cubaan rogol serang polis dengan besi sebelum terjun laut",
-  "link": "https://www.utusanborneo.com.my/2026/10/14/suspek-samun-cubaan-rogol-serang-polis-dengan-besi-sebelum-terjun-laut",
-  "outlet": "Utusan Borneo",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-14T07:00:00.000Z",
-  "place": "Kampung Titingan, Tawau",
-  "area": "Kampung Titingan, Tawau",
-  "lat": 4.2425,
-  "lng": 117.9043,
-  "precision": "area"
- },
- {
-  "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
   "outlet": "https://utusansarawak.com.my/",
@@ -4712,20 +4559,6 @@
   "area": "Tumpat, Kelantan",
   "lat": 6.1764,
   "lng": 102.1663,
-  "precision": "town"
- },
- {
-  "type": "murder",
-  "title": "Tiada bukti Zara Qairina ditolak atau dibunuh - Pegawai penyiasat",
-  "link": "https://www.sinarharian.com.my/article/800468/berita/semasa/tiada-bukti-zara-qairina-ditolak-atau-dibunuh---pegawai-penyiasat",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-14T07:00:00.000Z",
-  "place": "Kota Kinabalu",
-  "area": "Kota Kinabalu, Bahagian Pantai Barat",
-  "lat": 5.978,
-  "lng": 116.0729,
   "precision": "town"
  },
  {
@@ -12524,6 +12357,34 @@
   "area": "Nilai, Seremban",
   "lat": 2.8021,
   "lng": 101.7982,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/16/lorry-driver-arrested-over-israeli-flag-display-after-photo-goes-viral-on-threads/247319",
+    "title": "Lorry driver arrested over Israeli flag display after photo goes viral on Threads"
+   }
+  ]
+ },
+ {
+  "type": "assault",
+  "title": "Polis buru lelaki pukul cermin sisi kereta wanita hingga patah",
+  "link": "https://www.sinarharian.com.my/article/808861/berita/semasa/polis-buru-lelaki-pukul-cermin-sisi-kereta-wanita-hingga-patah",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T00:28:00.000Z",
+  "place": "Kajang",
+  "area": "Majlis Perbandaran Kajang, Hulu Langat",
+  "lat": 2.9948,
+  "lng": 101.7897,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449396/polis-kesan-pemandu-innova-disyaki-buli-wanita",
+    "title": "Polis kesan pemandu Innova disyaki buli wanita"
+   }
+  ]
  }
 ]
