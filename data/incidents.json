@@ -12638,5 +12638,54 @@
   "lat": 6.048,
   "lng": 102.2961,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Dua lelaki terlibat kes gaduh di Pasar Raja Uda direman",
+  "link": "https://www.sinarharian.com.my/article/808938/berita/semasa/dua-lelaki-terlibat-kes-gaduh-di-pasar-raja-uda-direman",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T07:55:00.000Z",
+  "place": "Butterworth",
+  "area": "Bandar Butterworth, Seberang Perai Utara",
+  "lat": 5.4082,
+  "lng": 100.3697,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449604/kes-gaduh-di-pasar-awam-di-jalan-raja-uda-dua-lelaki-direman",
+    "title": "Kes gaduh di pasar awam di Jalan Raja Uda, dua lelaki direman"
+   }
+  ]
+ },
+ {
+  "type": "shooting",
+  "title": "Bapa pengsan tatap wajah terakhir Sarjan Normazli",
+  "link": "https://www.kosmo.com.my/2026/12/16/bapa-pengsan-tatap-wajah-terakhir-sarjan-normazli/?utm_source=rss&utm_medium=rss&utm_campaign=bapa-pengsan-tatap-wajah-terakhir-sarjan-normazli",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T07:54:30.000Z",
+  "place": "Kluang",
+  "area": "Kluang, Johor",
+  "lat": 2.0323,
+  "lng": 103.3191,
+  "precision": "town"
+ },
+ {
+  "type": "scam",
+  "title": "Woman loses RM22,650 in phone scam involving impostors posing as police officers",
+  "link": "https://dayakdaily.com/woman-loses-rm22650-in-phone-scam-involving-impostors-posing-as-police-officers/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T07:38:57.000Z",
+  "place": "Bintangor",
+  "area": "Bintangor, Meradong",
+  "lat": 2.1684,
+  "lng": 111.636,
+  "precision": "area"
  }
 ]
