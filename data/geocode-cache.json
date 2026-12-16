@@ -4537,5 +4537,19 @@
  "area4:the break-in, peacock": null,
  "area4:the break-in": null,
  "area4:lebuhraya silk, kajang": null,
- "area4:lebuhraya silk": null
+ "area4:lebuhraya silk": null,
+ "area4:taman delima, kluang": null,
+ "area4:taman delima": null,
+ "area4:lorong 2, lp tudan": null,
+ "area4:lp tudan, miri": null,
+ "area4:lp tudan": null,
+ "area4:lorong 2, jalan kuala, miri": null,
+ "area4:lorong 2, jalan kuala": {
+  "lat": 3.1043,
+  "lng": 101.7005,
+  "label": "Lorong 2, Kuarters JKR Batu 4/12 Jalan Sg Besi",
+  "kind": "residential"
+ },
+ "area4:kil, kota tinggi": null,
+ "area4:kil": null
 }

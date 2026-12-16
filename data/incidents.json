@@ -11931,6 +11931,11 @@
     "outlet": "Bernama",
     "link": "https://www.bernama.com/en/news.php?id=2648336",
     "title": "Devid Udin On Police Radar Long Before Arrest, Says Saifuddin"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/16/what-gabra-umno-rejects-claims-of-panic-meeting-over-devid-udin-case/247334",
+    "title": "What ‘gabra’? Umno rejects claims of panic meeting over Devid Udin case"
    }
   ]
  },
@@ -12077,6 +12082,26 @@
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/15/mengaku-adik-beradik-selepas-dicekup-dalam-selimut/?utm_source=rss&utm_medium=rss&utm_campaign=mengaku-adik-beradik-selepas-dicekup-dalam-selimut",
     "title": "Mengaku adik beradik selepas dicekup dalam selimut"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/16/kluang-caregiver-arrested-over-viral-video-showing-abuse-of-70-year-old-resident/247342",
+    "title": "Kluang caregiver arrested over viral video showing abuse of 70-year-old resident"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/warga-emas-ditahan-dera-penghuni-pusat-jagaan/?utm_source=rss&utm_medium=rss&utm_campaign=warga-emas-ditahan-dera-penghuni-pusat-jagaan",
+    "title": "Warga emas ditahan dera penghuni pusat jagaan"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449417/warga-emas-ditahan-dera-dan-rotan-penghuni-pusat-jagaan-guna-ranting",
+    "title": "Warga emas ditahan, dera dan rotan penghuni pusat jagaan guna ranting"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/808864/berita/semasa/tular-video-paksa-penghuni-minum-air-penjaga-rumah-warga-emas-ditahan",
+    "title": "Tular video paksa penghuni minum air, penjaga rumah warga emas ditahan"
    }
   ]
  },
@@ -12328,6 +12353,11 @@
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/15/bapa-maut-dipercayai-dipukul-anak-guna-besi/?utm_source=rss&utm_medium=rss&utm_campaign=bapa-maut-dipercayai-dipukul-anak-guna-besi",
     "title": "Bapa maut dipercayai dipukul anak guna besi"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/lelaki-pukul-bapa-hingga-maut-direman-tujuh-hari/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-pukul-bapa-hingga-maut-direman-tujuh-hari",
+    "title": "Lelaki pukul bapa hingga maut direman tujuh hari"
    }
   ]
  },
@@ -12386,5 +12416,47 @@
     "title": "Polis kesan pemandu Innova disyaki buli wanita"
    }
   ]
+ },
+ {
+  "type": "theft",
+  "title": "Dua lelaki warga asing dicekup curi kabel telekomunikasi",
+  "link": "https://utusansarawak.com.my/dua-lelaki-warga-asing-dicekup-curi-kabel-telekomunikasi/",
+  "outlet": "https://utusansarawak.com.my/",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T01:48:07.000Z",
+  "place": "Miri",
+  "area": "Miri, Bahagian Miri",
+  "lat": 4.394,
+  "lng": 113.988,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Siasatan terhadap Devid Udin di bawah jenayah terancang",
+  "link": "https://www.utusan.com.my/nasional/jenayah/2026/12/siasatan-terhadap-devid-udin-di-bawah-jenayah-terancang/?utm_source=rss&utm_medium=rss&utm_campaign=siasatan-terhadap-devid-udin-di-bawah-jenayah-terancang",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T01:30:57.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Policeman killed after superbike crashes into turning lorry in Kota Tinggi",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/16/policeman-killed-after-superbike-crashes-into-turning-lorry-in-kota-tinggi/247322",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T01:05:00.000Z",
+  "place": "Kota Tinggi",
+  "area": "Kota Tinggi, Johor",
+  "lat": 1.7337,
+  "lng": 103.9007,
+  "precision": "town"
  }
 ]
