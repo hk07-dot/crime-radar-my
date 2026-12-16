@@ -4567,5 +4567,11 @@
   "lng": 113.996,
   "label": "Lorong 2, Taman Tunku",
   "kind": "residential"
+ },
+ "area4:taman sentosa, johor bahru": {
+  "lat": 1.4935,
+  "lng": 103.7753,
+  "label": "Taman Sentosa, Johor Bahru",
+  "kind": "neighbourhood"
  }
 }

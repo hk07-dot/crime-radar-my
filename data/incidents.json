@@ -12162,6 +12162,11 @@
     "outlet": "https://utusansarawak.com.my/",
     "link": "https://utusansarawak.com.my/curi-barangan-taska-bernilai-rm8200-lelaki-34-tahun-diberkas-polis/",
     "title": "Curi barangan taska bernilai RM8,200, lelaki 34 tahun diberkas polis"
+   },
+   {
+    "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+    "link": "https://www.sarawaktribune.com/jobless-man-ransacks-kindergarten-plans-to-sell-stolen-goods-for-drugs/",
+    "title": "Jobless man ransacks kindergarten, plans to sell stolen goods for drugs"
    }
   ]
  },
@@ -12392,6 +12397,11 @@
     "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
     "link": "https://www.utusan.com.my/nasional/2026/12/lelaki-pukul-bapa-hingga-maut-direman-tujuh-hari/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-pukul-bapa-hingga-maut-direman-tujuh-hari",
     "title": "Lelaki pukul bapa hingga maut direman tujuh hari"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/16/lelaki-disyaki-bunuh-bapa-direman-tujuh-hari/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-disyaki-bunuh-bapa-direman-tujuh-hari",
+    "title": "Lelaki disyaki bunuh bapa direman tujuh hari"
    }
   ]
  },
@@ -12540,7 +12550,14 @@
   "area": "Putrajaya, Malaysia",
   "lat": 2.9384,
   "lng": 101.6922,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449533/jualan-cecair-vape-dalam-botol-dilarang-mulai-1-januari-depan",
+    "title": "Jualan cecair vape dalam botol dilarang mulai 1 Januari depan"
+   }
+  ]
  },
  {
   "type": "assault",
@@ -12582,6 +12599,20 @@
   "area": "Lorong 2, Taman Tunku",
   "lat": 4.3261,
   "lng": 113.996,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Tular video curi kabel, dua suspek ditahan di hotel",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449536/tular-video-curi-kabel-dua-suspek-ditahan-di-hotel",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T06:04:31.000Z",
+  "place": "Taman Sentosa, Johor Bahru",
+  "area": "Taman Sentosa, Johor Bahru",
+  "lat": 1.4935,
+  "lng": 103.7753,
   "precision": "area"
  }
 ]
