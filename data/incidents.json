@@ -11764,7 +11764,14 @@
   "area": "Sepang, Selangor",
   "lat": 2.8009,
   "lng": 101.7094,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/devid-s-return-to-malaysia-postponed-to-tomorrow",
+    "title": "Devid’s return to Malaysia postponed to tomorrow"
+   }
+  ]
  },
  {
   "type": "robbery",
@@ -12716,5 +12723,45 @@
   "lat": 5.3296,
   "lng": 103.1383,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Penerbangan bawa pulang Devid Udin ditangguh esok",
+  "link": "https://utusansarawak.com.my/penerbangan-bawa-pulang-devid-udin-ditangguh-esok/?utm_source=rss&utm_medium=rss&utm_campaign=penerbangan-bawa-pulang-devid-udin-ditangguh-esok",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T14:47:22.000Z",
+  "place": "Sepang",
+  "area": "Sepang, Selangor",
+  "lat": 2.8009,
+  "lng": 101.7094,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/16/ketibaan-devid-udin-ditunda-ke-esok/?utm_source=rss&utm_medium=rss&utm_campaign=ketibaan-devid-udin-ditunda-ke-esok",
+    "title": "Ketibaan Devid Udin ditunda ke esok"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/utama/2026/12/1449753/penerbangan-tangguh-devid-udin-dijadual-tiba-esok",
+    "title": "Penerbangan tangguh, Devid Udin dijadual tiba esok"
+   }
+  ]
+ },
+ {
+  "type": "vandalism",
+  "title": "Polis sahkan 9 kenderaan terbakar di Bayan Lepas angkara khianat, tiga ditahan",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUo5VERaQmJJSGdQX0VwNnJ6UmdYR3l5dWN1ZTRILU1zSm9ObTdCQXBObkVWNmg4dEtWeWZiWW9ZNTl6R1NFckxmWmRPRHZNNEUyTTk1OFZoN0llcnk3c0R2aFNLY1RQM2lINXZrSEt5MlBoWEdIS1dUdEZGd2h3V09LU3d2UHRzeG9OTEg4OEpoMWxkU00zWktPUGhJTXExUzVUMGIwbk5RckdocU91dTlFQzhNbmNPejJxTkZ0eXrSAcYBQVVfeXFMUFBqZGtRbGlFZER0ZXU5MmpZVTliR2ZaS25pRjQ2WVc0UGxEbTllYmxmamxjRjN6NUt5SWR4aVMwdDVNdnlfbG1yVVZaSUFIVkJaQnE4SjUzX0dJVVhSTjZYTWI1eFYxN0lwZk5GUFBiUjBGYTRTQVJJTGowQ3IzVEdyXzJsTGR5dDN4aVdFYlNaY2tjYW41QzFhdTRuei1MZWZjRk5nM3dYcWJWT0dlbVhLQVhDZ1pjaXNKZUU5T0M4TUxtRWpR?oc=5",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-14T12:31:00.000Z",
+  "place": "Bayan Lepas",
+  "area": "Bayan Lepas, Barat Daya",
+  "lat": 5.2948,
+  "lng": 100.2596,
+  "precision": "area"
  }
 ]
