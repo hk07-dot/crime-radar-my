@@ -11515,7 +11515,14 @@
   "area": "Petaling Jaya, Petaling",
   "lat": 3.0989,
   "lng": 101.6454,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/16/video-kes-curi-kabel-dah-berjangkit-ke-kuantan/",
+    "title": "[VIDEO] Kes curi kabel dah ‘berjangkit’ ke Kuantan"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -12048,7 +12055,14 @@
   "area": "Bintangor, Meradong",
   "lat": 2.1684,
   "lng": 111.636,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/lelaki-positif-dua-jenis-dadah-ditahan-dalam-ops-tapis-khas/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-positif-dua-jenis-dadah-ditahan-dalam-ops-tapis-khas",
+    "title": "Lelaki positif dua jenis dadah ditahan dalam Ops Tapis Khas"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -12322,6 +12336,11 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/utama/2026/12/1449357/orang-tua-ni-aku-pukul-sat-gi-ugutan-suspek-hingga-bawa-kematian-bapa",
     "title": "'Orang tua ni aku pukul sat gi'- Ugutan suspek hingga bawa kematian bapa"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/16/penang-man-remanded-after-beating-60-year-old-father-to-death-in-lebuh-carnarvon-home/247355",
+    "title": "Penang man remanded after beating 60-year-old father to death in Lebuh Carnarvon home"
    }
   ]
  },
@@ -12443,7 +12462,14 @@
   "area": "Petaling Jaya, Petaling",
   "lat": 3.0989,
   "lng": 101.6454,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449426/polis-siasat-devid-udin-mengikut-jenayah-terancang",
+    "title": "Polis siasat Devid Udin mengikut jenayah terancang"
+   }
+  ]
  },
  {
   "type": "murder",
