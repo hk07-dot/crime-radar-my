@@ -4573,5 +4573,15 @@
   "lng": 103.7753,
   "label": "Taman Sentosa, Johor Bahru",
   "kind": "neighbourhood"
+ },
+ "area4:lebuhraya maju expressway, kuala lumpur": null,
+ "area4:lebuhraya maju expressway": null,
+ "area4:ratu naga": null,
+ "area4:sekolah henry gurney, melaka": null,
+ "area4:machang, kota bharu": {
+  "lat": 6.048,
+  "lng": 102.2961,
+  "label": "Kampung Tanjung Machang, Kampung Padang Bongor",
+  "kind": "hamlet"
  }
 }
