@@ -12706,6 +12706,11 @@
     "outlet": "Free Malaysia Today",
     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/17/devid-udin-remanded-6-days",
     "title": "Devid Udin remanded 6 days"
+   },
+   {
+    "outlet": "Dayak Daily",
+    "link": "https://dayakdaily.com/devid-udin-key-suspect-in-rmaf-linked-drug-syndicate-brought-back-from-indonesia-remanded-six-days/",
+    "title": "Devid Udin, key suspect in RMAF-linked drug syndicate, brought back from Indonesia, remanded six days"
    }
   ]
  },
@@ -12806,5 +12811,75 @@
     "title": "Police get six-day remand for Devid Udin in RMAF-linked drug probe"
    }
   ]
+ },
+ {
+  "type": "kidnap",
+  "title": "Remaja perempuan nyaris diculik di hospital",
+  "link": "https://www.sinarharian.com.my/article/809120/berita/semasa/remaja-perempuan-nyaris-diculik-di-hospital",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T15:33:00.000Z",
+  "place": "Ipoh",
+  "area": "Majlis Bandaraya Ipoh, Kinta",
+  "lat": 4.5987,
+  "lng": 101.09,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Tiga lelaki ditahan, dadah lebih RM24,000 dirampas di Langkawi",
+  "link": "https://www.sinarharian.com.my/article/809116/berita/semasa/tiga-lelaki-ditahan-dadah-lebih-rm24000-dirampas-di-langkawi",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T14:57:00.000Z",
+  "place": "Pulau Langkawi",
+  "area": "Pulau Langkawi, Langkawi",
+  "lat": 6.3683,
+  "lng": 99.793,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Kerugian RM2.83 juta akibat curi air di Selangor, KL, Putrajaya",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/17/kerugian-rm2-83-juta-akibat-curi-air-di-selangor-kl-putrajaya",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T12:24:33.000Z",
+  "place": "Kampung Sungai Kelambu",
+  "area": "Jalan Sungai Kelambu, Batu Pahat",
+  "lat": 1.8375,
+  "lng": 102.9132,
+  "precision": "area"
+ },
+ {
+  "type": "scam",
+  "title": "Lelaki menyamar pegawai polis direman",
+  "link": "https://www.kosmo.com.my/2026/12/17/lelaki-menyamar-pegawai-polis-direman/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-menyamar-pegawai-polis-direman",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T11:10:08.000Z",
+  "place": "Puchong, Selangor",
+  "area": "Puchong, Majlis Bandaraya Subang Jaya",
+  "lat": 3.0342,
+  "lng": 101.617,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Seven Filipinos arrested with firearms in Lahad Datu jailed 12 months for illegal entry, five to be caned",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/17/seven-filipinos-arrested-with-firearms-in-lahad-datu-jailed-12-months-for-illegal-entry-five-to-be-caned/247564",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T09:08:00.000Z",
+  "place": "Lahad Datu",
+  "area": "Lahad Datu, Bahagian Tawau",
+  "lat": 5.1155,
+  "lng": 118.4306,
+  "precision": "area"
  }
 ]

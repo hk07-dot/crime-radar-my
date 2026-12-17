@@ -4616,5 +4616,40 @@
  "area4:kilometre 35, kulai": null,
  "area4:kilometre 35": null,
  "area4:nusa putra timur, sepang, kuala lumpur": null,
- "area4:nusa putra timur, kuala lumpur": null
+ "area4:nusa putra timur, kuala lumpur": null,
+ "area4:langkawi": {
+  "lat": 6.37,
+  "lng": 99.7929,
+  "label": "Langkawi, Kedah",
+  "kind": "district"
+ },
+ "area4:pulau langkawi": {
+  "lat": 6.3683,
+  "lng": 99.793,
+  "label": "Pulau Langkawi, Langkawi",
+  "kind": "island"
+ },
+ "area4:kampung sungai kelambu": {
+  "lat": 1.8375,
+  "lng": 102.9132,
+  "label": "Jalan Sungai Kelambu, Batu Pahat",
+  "kind": "residential"
+ },
+ "area4:rmaf-linked, sepang": null,
+ "area4:setiu": {
+  "lat": 5.5501,
+  "lng": 102.7355,
+  "label": "Setiu, Terengganu",
+  "kind": "district"
+ },
+ "area4:puchong, selangor, setiu": null,
+ "area4:puchong, selangor": {
+  "lat": 3.0342,
+  "lng": 101.617,
+  "label": "Puchong, Majlis Bandaraya Subang Jaya",
+  "kind": "town"
+ },
+ "area4:madrid": null,
+ "area4:barcelona, madrid": null,
+ "area4:istana presiden": null
 }
