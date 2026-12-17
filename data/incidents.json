@@ -11714,6 +11714,16 @@
     "outlet": "Free Malaysia Today",
     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/devid-s-return-to-malaysia-postponed-to-tomorrow",
     "title": "Devid’s return to Malaysia postponed to tomorrow"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/17/devid-udin-menyorok-di-rumah-saudara-di-tarakan/?utm_source=rss&utm_medium=rss&utm_campaign=devid-udin-menyorok-di-rumah-saudara-di-tarakan",
+    "title": "Devid Udin menyorok di rumah saudara di Tarakan"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809016/berita/semasa/devid-udin-lari-ke-kalimantan-dengan-bantuan-rakan-tinggal-di-rumah-saudara-mara",
+    "title": "Devid Udin lari ke Kalimantan dengan bantuan rakan, tinggal di rumah saudara mara"
    }
   ]
  },
@@ -12434,7 +12444,14 @@
   "area": "Miri, Bahagian Miri",
   "lat": 4.394,
   "lng": 113.988,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+    "link": "https://www.sarawaktribune.com/two-men-arrested-over-telecommunications-cable-theft/",
+    "title": "Two men arrested over telecommunications cable theft"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -12824,7 +12841,34 @@
   "area": "Majlis Bandaraya Ipoh, Kinta",
   "lat": 4.5987,
   "lng": 101.09,
-  "precision": "town"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/18/pemuda-gila-seks-cuba-culik-remaja-perempuan-di-hospital/?utm_source=rss&utm_medium=rss&utm_campaign=pemuda-gila-seks-cuba-culik-remaja-perempuan-di-hospital",
+    "title": "Pemuda ‘gila seks’ cuba culik remaja perempuan di hospital"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX1NSaG9BZnRGdHB6dzA1NEVlM0Rta2dtdTEzSkRkM0E1amxVRzlKMTQ3MmZRc0FVVVZUYmdGdU9NWDh2S0pVQndIMnUxT2hkaUIySlZqaEpkSU81bEdKTGlsWU9ZU3lEN3BsQTFRUVFBd1NmQjliTzNTVVB0Vi1DQkNpT056SnhsQ3U5dkVNNXBTbUpUR2JLSU05Rm9CZW1PUEtaZTRsd9IBrAFBVV95cUxQb3VwWVFxMGQtLXVvekNZVXJnQmhwQTRXdU9OOHJPd2pNVUdvdnV1WmtxcXBKazhTQ2g5NnJGTTZqZzU3TXJSNFFUNGpLSHhUMVFDMWowQzRvWHFNSjRXa1lfTjZZbExVTzNsakQtQTJRdGZFTUVhcERwNzBzcFpzLUJXWm05M1lqRmNvNkJKdk5BaUZ4aVZ2TFl1cEZnNk1NLTFYLUNWeVdZWkkw?oc=5",
+    "title": "Remaja 13 tahun nyaris diculik di hospital di Ipoh"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/cops-arrest-man-over-attempted-kidnapping-of-13-year-old-girl-in-ipoh",
+    "title": "Cops arrest man over attempted kidnapping of 13-year-old girl in Ipoh"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450198/pura-pura-minta-bantuan-lelaki-cuba-culik-remaja-di-hospital",
+    "title": "Pura-pura minta bantuan, lelaki cuba culik remaja di hospital"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809124/berita/semasa/wira-wirawati-hrpb-gagalkan-cubaan-culik-remaja-perempuan",
+    "title": "Wira, wirawati HRPB gagalkan cubaan culik remaja perempuan"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -12881,5 +12925,75 @@
   "lat": 5.1155,
   "lng": 118.4306,
   "precision": "area"
+ },
+ {
+  "type": "vandalism",
+  "title": "Sepang council impounds 120 lorries over illegal dumping, reveals CCTV cameras vandalised",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/17/sepang-council-impounds-120-lorries-over-illegal-dumping-reveals-cctv-cameras-vandalised/247506",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T03:30:00.000Z",
+  "place": "Dengkil",
+  "area": "Dengkil, Sepang",
+  "lat": 2.868,
+  "lng": 101.6756,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Sindiket dadah guna aset TUDM: 29 ditahan, 13 sudah didakwa",
+  "link": "https://www.sinarharian.com.my/article/809015/berita/semasa/sindiket-dadah-guna-aset-tudm-29-ditahan-13-sudah-didakwa",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T03:01:00.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Father and six-year-old son killed as timber logs crush their Hilux in Sabah crash",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/17/father-and-six-year-old-son-killed-as-timber-logs-crush-their-hilux-in-sabah-crash/247497",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T02:12:00.000Z",
+  "place": "Mile 14",
+  "area": "Mile 14, Tenom",
+  "lat": 4.9555,
+  "lng": 115.9182,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Kes buli Kuala Pilah: Lima pelajar dedah pernah dibuli suspek pertama",
+  "link": "https://www.bharian.com.my/berita/kes/2026/09/1655262/kes-buli-kuala-pilah-lima-pelajar-dedah-pernah-dibuli-suspek-pertama",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-15T19:29:00.000Z",
+  "place": "Kuala Pilah",
+  "area": "Kuala Pilah, Negeri Sembilan",
+  "lat": 2.7431,
+  "lng": 102.2155,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Perlis Allocates RM14,000 Aid For Family Of Fallen MMEA Member, Three InjuredÂ",
+  "link": "https://www.bernama.com/en/news.php?id=2649406",
+  "outlet": "Bernama",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T20:29:47.392Z",
+  "place": "Kangar",
+  "area": "Kangar, Perlis",
+  "lat": 6.4389,
+  "lng": 100.1945,
+  "precision": "town"
  }
 ]

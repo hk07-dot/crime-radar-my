@@ -4651,5 +4651,23 @@
  },
  "area4:madrid": null,
  "area4:barcelona, madrid": null,
- "area4:istana presiden": null
+ "area4:istana presiden": null,
+ "area4:kompleks wanita, ipoh": null,
+ "area4:kompleks wanita": null,
+ "area4:piasau industrial estate, miri": null,
+ "area4:piasau industrial estate": null,
+ "area4:tarakan, sepang": null,
+ "area4:tarakan, kalimantan utara, sepang": null,
+ "area4:dengkil, putrajaya": null,
+ "area4:lapangan terbang antarabangsa kuala lumpur, sepang": null,
+ "area4:mile 14, jalan sook, kuala lumpur": null,
+ "area4:mile 14, jalan sook": null,
+ "area4:mile 14, kuala lumpur": null,
+ "area4:mile 14": {
+  "lat": 4.9555,
+  "lng": 115.9182,
+  "label": "Mile 14, Tenom",
+  "kind": "village"
+ },
+ "area4:kuala pilah, seremban": null
 }
