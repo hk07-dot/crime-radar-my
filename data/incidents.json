@@ -758,34 +758,6 @@
   ]
  },
  {
-  "type": "assault",
-  "title": "Two people allegedly stabbed in Kepong attack, student faces 20 years in jail",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa0tFM2NBWHhERjVzR3ZSNHB3VDhGQ0lXbE5FQzFURjgwbFVoaUtIX2k2S1daV2lCU2tZYmV0T2xnVEt1d0NnZ2lmVFFPem5pX3RpZU8yYXRyb01Sd3JiRFc0dXlTdnk4VXZValY1akM2SlVIdHVLeXpCSllkYlpVSGRFTnNOeGd1S2ZrazVyUFZJSC11TUlYdXpBUHhGYkpUc3dHVnZmZEx6UTdDbzdwa3ljczJhTVdyNTNfTHVmRQ?oc=5",
-  "outlet": "The Vibes",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-15T07:00:00.000Z",
-  "place": "Kepong",
-  "area": "Kepong, Kuala Lumpur",
-  "lat": 3.214,
-  "lng": 101.6348,
-  "precision": "area"
- },
- {
-  "type": "break_in",
-  "title": "QuickCheck: Did a man leave his motorcycle behind after an alleged failed break-in?",
-  "link": "https://www.thestar.com.my/news/true-or-not/2026/10/15/quickcheck-did-a-man-leave-his-motorcycle-behind-after-an-alleged-failed-break-in-attempt-in-kuantan",
-  "outlet": "The Star",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-15T07:00:00.000Z",
-  "place": "Kuantan",
-  "area": "Kuantan, Pahang",
-  "lat": 3.7974,
-  "lng": 103.3219,
-  "precision": "area"
- },
- {
   "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
@@ -5023,34 +4995,6 @@
     "title": "Kesan darah, cebisan daging bawa kepada penemuan mayat dalam lumpur"
    }
   ]
- },
- {
-  "type": "police_case",
-  "title": "Kematian dalam tahanan: Polis tegaskan tangkapan ikut SOP, suspek ada 60 rekod lampau",
-  "link": "https://www.sinarharian.com.my/article/800572/berita/semasa/kematian-dalam-tahanan-polis-tegaskan-tangkapan-ikut-sop-suspek-ada-60-rekod-lampau",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-15T07:00:00.000Z",
-  "place": "Kuala Lumpur",
-  "area": "Kuala Lumpur, Malaysia",
-  "lat": 3.1517,
-  "lng": 101.6942,
-  "precision": "town"
- },
- {
-  "type": "theft",
-  "title": "MRT laluan Kajang alami kelewatan akibat cubaan curi kabel di landasan",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1423704/mrt-laluan-kajang-alami-kelewatan-akibat-cubaan-curi-kabel-di-landasan?source=widget",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-15T07:00:00.000Z",
-  "place": "Kuala Lumpur",
-  "area": "Kuala Lumpur, Malaysia",
-  "lat": 3.1517,
-  "lng": 101.6942,
-  "precision": "town"
  },
  {
   "type": "assault",
@@ -12510,6 +12454,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449426/polis-siasat-devid-udin-mengikut-jenayah-terancang",
     "title": "Polis siasat Devid Udin mengikut jenayah terancang"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/17/dadah-tudm-siasat-seluruh-rangkaian-bukan-hanya-individu-mccc/?utm_source=rss&utm_medium=rss&utm_campaign=dadah-tudm-siasat-seluruh-rangkaian-bukan-hanya-individu-mccc",
+    "title": "Dadah TUDM: Siasat seluruh rangkaian, bukan hanya individu – MCCC"
    }
   ]
  },
@@ -12747,6 +12696,11 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/utama/2026/12/1449753/penerbangan-tangguh-devid-udin-dijadual-tiba-esok",
     "title": "Penerbangan tangguh, Devid Udin dijadual tiba esok"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/17/alleged-drug-kingpin-devid-udins-return-to-malaysia-delayed-arrival-at-klia-expected-this-morning/247469",
+    "title": "Alleged drug kingpin Devid Udin’s return to Malaysia delayed, arrival at KLIA expected this morning"
    }
   ]
  },
@@ -12763,5 +12717,54 @@
   "lat": 5.2948,
   "lng": 100.2596,
   "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Man stares at possible death sentence over 545g cannabis haul",
+  "link": "https://www.sarawaktribune.com/man-stares-at-possible-death-sentence-over-545g-cannabis-haul/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T02:11:25.000Z",
+  "place": "Metrocity, Kuching",
+  "area": "Jalan Metrocity Boulevard, Petra Jaya",
+  "lat": 1.5681,
+  "lng": 110.3065,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/lelaki-27-tahun-ditahan-bersama-545-gram-ganja/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-27-tahun-ditahan-bersama-545-gram-ganja",
+    "title": "Lelaki 27 tahun ditahan bersama 545 gram ganja"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Dua sejoli dicekup tinggal serumah sebelum nikah",
+  "link": "https://www.kosmo.com.my/2026/12/17/dua-sejoli-dicekup-tinggal-serumah-sebelum-nikah/?utm_source=rss&utm_medium=rss&utm_campaign=dua-sejoli-dicekup-tinggal-serumah-sebelum-nikah",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T02:02:43.000Z",
+  "place": "Parit Raja, Batu Pahat",
+  "area": "Parit Raja, Batu Pahat",
+  "lat": 1.8648,
+  "lng": 103.1124,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Lelaki dapat 'upah' RM1,700 bawa 39 kad ATM ditahan",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1449827/lelaki-dapat-upah-rm1700-bawa-39-kad-atm-ditahan",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-17T01:00:32.000Z",
+  "place": "Miri",
+  "area": "Miri, Bahagian Miri",
+  "lat": 4.394,
+  "lng": 113.988,
+  "precision": "town"
  }
 ]
