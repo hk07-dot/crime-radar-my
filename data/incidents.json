@@ -12110,7 +12110,14 @@
   "area": "Kampung Kubang Tiga, Perlis",
   "lat": 6.5715,
   "lng": 100.2755,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malaysiakini BM",
+    "link": "https://www.malaysiakini.com/news/916772-anggota-polis-penternak-lembu-didakwa-edar-75-kg-heroin",
+    "title": "Anggota polis, penternak lembu didakwa edar 7.5 kg heroin"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -12402,6 +12409,16 @@
    {
     "outlet": "Free Malaysia Today",
     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/man-investigated-for-attempted-murder-of-cop-in-kl",
+    "title": "Man investigated for attempted murder of cop in KL"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450289/polis-terpaksa-lepas-tembakan-ke-arah-suv-cuba-langgar-anggota",
+    "title": "Polis terpaksa lepas tembakan ke arah SUV cuba langgar anggota"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekY0M2d3SWowWG9nV1ZvLWhMQ3A1SDAxN3VGbTlMdnljWHh3ZVBLOVdZNE5fVDNjODJDRmRrMjJHWllXVHV5MDBSdVlIMTJPb0RpVFNMYmdZNl8zUzAzTTJsX0dnWW1pa0VaaFBxYkZkUDVsdnJEaE1HTkIzV1J4MmVlVS10UVBzNzgydllZenI2Ym1XTXQ3VlBrT0xFSURQNmNTTmFnbVJ4MWYwQWJFNQ?oc=5",
     "title": "Man investigated for attempted murder of cop in KL"
    }
   ]
@@ -12859,6 +12876,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/809182/berita/semasa/sindiket-dadah-guna-aset-tudm-pdrm-mohon-bantuan-interpol-buru-michael-tiger-dan-tiga-lagi",
     "title": "Sindiket dadah guna aset TUDM: PDRM mohon bantuan Interpol buru Michael, Tiger dan tiga lagi"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/amp/berita/kes/2026/12/1765768/bukit-aman-minta-bantuan-interpol-jejaki-dalang-utama-sindiket-edar-dadah",
+    "title": "Bukit Aman minta bantuan INTERPOL jejaki dalang utama sindiket edar dadah guna aset tentera"
    }
   ]
  },
@@ -12899,6 +12921,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/809150/berita/semasa/lelaki-ada-10-rekod-jenayah-cuba-rempuh-anggota-polis-diberkas",
     "title": "Lelaki ada 10 rekod jenayah cuba rempuh anggota polis diberkas"
+   },
+   {
+    "outlet": "Bernama",
+    "link": "https://www.bernama.com/bm/news.php?id=2649503",
+    "title": "Anggota Polis Lepaskan Tembakan, Lelaki Cuba Langgar Ditahan"
    }
   ]
  },
@@ -12971,5 +12998,131 @@
   "lat": 4.8201,
   "lng": 100.6719,
   "precision": "area"
+ },
+ {
+  "type": "robbery",
+  "title": "Kerani lari sembunyi dalam tandas, pejabat disamun penjenayah bersenjata parang",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450521/kerani-lari-sembunyi-dalam-tandas-pejabat-disamun-penjenayah-bersenjata",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T14:04:31.000Z",
+  "place": "Sungai Petani",
+  "area": "Sungai Petani, Kuala Muda",
+  "lat": 5.6435,
+  "lng": 100.487,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/berita/nasional/2026/12/1766398/4-lelaki-berparang-samun-premis-pengumpulan-kelapa-sawit",
+    "title": "4 lelaki berparang samun premis pengumpulan kelapa sawit"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Kes lelaki maut, dua suspek dituduh bawah Seksyen 302 Kanun Keseksaan",
+  "link": "https://www.kosmo.com.my/2026/12/18/kes-lelaki-maut-dua-suspek-dituduh-bawah-seksyen-302-kanun-keseksaan/?utm_source=rss&utm_medium=rss&utm_campaign=kes-lelaki-maut-dua-suspek-dituduh-bawah-seksyen-302-kanun-keseksaan",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T10:36:56.000Z",
+  "place": "Puchong",
+  "area": "Puchong, Majlis Bandaraya Subang Jaya",
+  "lat": 3.0342,
+  "lng": 101.617,
+  "precision": "area"
+ },
+ {
+  "type": "scam",
+  "title": "‘Datuks’ probed over suspected gold investment scam",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/datuks-probed-over-suspected-gold-investment-scam",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T06:11:00.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Cop opens fire after driver allegedly tries to run him over in Sungai Besi, suspect nabbed",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/18/cop-opens-fire-after-driver-allegedly-tries-to-run-him-over-in-sungai-besi-suspect-nabbed/247694",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T05:54:00.000Z",
+  "place": "Sungai Besi, Kuala Lumpur",
+  "area": "Sungai Besi, Kuala Lumpur",
+  "lat": 3.0652,
+  "lng": 101.7109,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Suspended cop, cattle breeder charged with trafficking 7.5kg heroin in Padang Besar",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/18/suspended-cop-cattle-breeder-charged-with-trafficking-75kg-heroin-in-padang-besar/247692",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T05:49:00.000Z",
+  "place": "Padang Besar",
+  "area": "Padang Besar, Perlis",
+  "lat": 6.6599,
+  "lng": 100.3165,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809172/berita/semasa/penternak-lembu-anggota-polis-didakwa-edar-7500-gram-heroin",
+    "title": "Penternak lembu, anggota polis didakwa edar 7,500 gram heroin"
+   }
+  ]
+ },
+ {
+  "type": "robbery",
+  "title": "Policeman shoots at robbery suspect who allegedly tried to run him over",
+  "link": "https://newswav.com/article/policeman-shoots-at-robbery-suspect-who-allegedly-tried-to-run-him-over-A2612_7zM5Ij",
+  "outlet": "Newswav",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T03:42:33.000Z",
+  "place": "Sungai Besi, Kuala Lumpur",
+  "area": "Sungai Besi, Kuala Lumpur",
+  "lat": 3.0652,
+  "lng": 101.7109,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Cuba langgar polis, suspek ada 13 rekod jenayah",
+  "link": "https://www.motoqar.com/2026/149620/cuba-langgar-polis-suspek-ada-13-rekod-jenayah.html",
+  "outlet": "Motoqar",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T03:14:47.000Z",
+  "place": "Projek Perumahan",
+  "area": "PPR Perkasa, Maluri",
+  "lat": 3.136,
+  "lng": 101.7269,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Lelaki ada 10 rekod jenayah cuba rempuh anggota polis diberkas",
+  "link": "https://www.sinarharian.com.my/article/809150/berita/semasa/lelaki-ada-10-rekod-jenayah-cuba-rempuh-anggota-polis-diberkas",
+  "outlet": "Sinar Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T01:41:00.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
  }
 ]
