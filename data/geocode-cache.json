@@ -4711,5 +4711,29 @@
   "lng": 101.7269,
   "label": "PPR Perkasa, Maluri",
   "kind": "residential"
+ },
+ "area4:bengaluru, chandigarh": null,
+ "area4:bengaluru": null,
+ "area4:km328": null,
+ "area4:pekan baru, teluk intan": null,
+ "area4:pekan baru": null,
+ "area4:taman connaught, cheras": null,
+ "area4:taman connaught": {
+  "lat": 3.0832,
+  "lng": 101.7353,
+  "label": "Taman Connaught, Kuala Lumpur",
+  "kind": "suburb"
+ },
+ "area4:senggarang, batu pahat": {
+  "lat": 1.7491,
+  "lng": 103.0523,
+  "label": "Senggarang, Batu Pahat",
+  "kind": "town"
+ },
+ "area4:kelana jaya, petaling jaya": {
+  "lat": 3.1039,
+  "lng": 101.5967,
+  "label": "Kelana Jaya, Petaling Jaya",
+  "kind": "suburb"
  }
 }
