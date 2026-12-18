@@ -575,189 +575,6 @@
   ]
  },
  {
-  "type": "murder",
-  "title": "Polis sahkan pegawai kastam maut dipercayai dibunuh suami",
-  "link": "https://www.astroawani.com/berita-malaysia/polis-sahkan-pegawai-kastam-maut-dipercayai-dibunuh-suami",
-  "outlet": "Astro Awani",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Kuarters KLIA, Nilai",
-  "area": "Jalan Dewan Kuarters KLIA, Kompleks KLIA",
-  "lat": 2.7696,
-  "lng": 101.7624,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1425352/bunuh-isteri-suspek-ada-16-rekod-jenayah",
-    "title": "Bunuh isteri: Suspek ada 16 rekod jenayah"
-   }
-  ]
- },
- {
-  "type": "murder",
-  "title": "Lelaki ditemukan maut berlumuran darah, dipercayai dibunuh",
-  "link": "https://www.sinarharian.com.my/article/800741/berita/semasa/lelaki-ditemukan-maut-berlumuran-darah-dipercayai-dibunuh",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Permas Jaya, Johor Bahru",
-  "area": "Bandar Baru Permas Jaya, Kampung Senibong",
-  "lat": 1.496,
-  "lng": 103.8165,
-  "precision": "area"
- },
- {
-  "type": "break_in",
-  "title": "14 individu ditahan bantu siasatan kes pecah rumah di Cyberjaya",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVWhtN0JQQU1lZmUxS3lPblk0ZTJ5dHo2NGwzSWc1c1hJV3liMXdTcnVET0NRcnpoNkpKTkhPSEFwU2FEdlBDdk1USEN3dVEzWVYwcFh3ZEFzMlAzOGh6MFVEdERKbW52YTE4d1ZTRmlaZHJqeFZZSWlvQXVQRlB0WjUzY3JQMWdtdk5QZVdmRk12QmtPZVoxWXkzejZ0RTgwVkxKeXF4SGFMNEV3XzlqNEU0YmtpR1AzakdEdDJjT2TSAVxBVV95cUxQZ1FKWmRyWlNxRFh5Z21TQS1HUDJfdFpFby0wTXA4M1NBUUJqZU44NjdjanpEcEdvVFM0bk9LUFc3dFpzaFJoakZncHc2WDY5QlFCSjNVcVFzSE1sQw?oc=5",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Cyberjaya",
-  "area": "Cyberjaya, Sepang",
-  "lat": 2.9339,
-  "lng": 101.6456,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "MalaysiaGazette",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEJsTGFVaHY0MXNfOGZuV0l1NjJ4MTV0dFFPRUw3TVlmR1RQWS1Vckx0dlVlaWJ1NXNLMWJtT2xaQ1NGMy11dHhsRTlJdEl0WVNIeXNMa0gwMDFXZWkxWkRjbGJUMTJ1dW5vSnhSYUR0WXZiWHZ5Y1RVSUJudW5KMWZ6Y0ZCQWRHNFNWTUp4MFhCYTVNVDdRYV92TVk4ZXpBMXljXzB3?oc=5",
-    "title": "Pecah rumah di Cyberjaya, polis tahan 14 individu bantu siasatan"
-   },
-   {
-    "outlet": "The Star",
-    "link": "https://www.thestar.com.my/news/nation/2026/10/16/cctv-footage-leads-to-arrest-of-14-over-cyberjaya-house-break-in",
-    "title": "CCTV footage leads to arrest of 14 over Cyberjaya house break-in"
-   }
-  ]
- },
- {
-  "type": "vehicle_theft",
-  "title": "Pasangan kekasih bawah umur curi motosikal dicekup",
-  "link": "https://www.kosmo.com.my/2026/10/16/pasangan-kekasih-bawah-umur-curi-motosikal-dicekup/",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Kuala Kangsar, Sungai Siput",
-  "area": "Sungai Siput, Kuala Kangsar",
-  "lat": 4.8197,
-  "lng": 101.0722,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Sinar Harian",
-    "link": "https://www.sinarharian.com.my/article/800704/berita/semasa/dua-pelajar-mengaku-kekasih-ditahan-curi-motosikal",
-    "title": "Dua pelajar mengaku kekasih ditahan curi motosikal"
-   }
-  ]
- },
- {
-  "type": "vandalism",
-  "title": "Lelaki direman empat hari bantu siasatan kes khianat masjid",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1424163/lelaki-direman-empat-hari-bantu-siasatan-kes-khianat-masjid",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Kampung Berangan, Tumpat",
-  "area": "Kampung Berangan, Kampung Kok Pasir",
-  "lat": 6.1684,
-  "lng": 102.1953,
-  "precision": "area"
- },
- {
-  "type": "murder",
-  "title": "Customs Dept officer murdered at KLIA quarters as husband surrenders, police launch full investigation",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYzBYdHBBQ21tXzVkM3k3aGxqa2E5SFlWRThCMzM0dkNkYUdpNWhRSHYwemY0b1laYzQzMXd0T1RTZmE1bzRlaG04Y1NzSDVJMkxONUg5Q3RtdUllYWNzQjZJUE5YdVJ0UkVRbzBNdGc5V1ZaSlZxVlRHWjVTSjF4al9xUG85MHZ4RUw5dzBUenc0cVFIa3hkNFVaSmNEaHc4Sm9QS1pWZGIwcU1zUkowR09hZWtEVDVIc29oaXdxNGk3ZnZHazZYN3RXdnRna1A5VjJwWVFsY0kxRXZYNjR5bzRWRzRnYUNRd3fSAe8BQVVfeXFMTkwzYU8yVUJDQkVBWWVheTI0QVdTM3hVUk8yaWVoTEZ1S3hpVWhqclJMdWF1d0hfdDd6YkZtdFg5TWVhekR2ZHVIaDNKTzlndFZJMFUya2JvQ0stWDcyV09VUGw5X0poOVNyYVY0c0wxTUppUW9fSy1veVdmVHNWZkc2XzN3MlZ6RFc0RVRJQ2hVbHJaZXQ2NFBGQ3JFbnRsRkE5d2hKOWVtdXB0N1d0NUNVOWlDdTc4NEp6NkpQdERVMlVtVXNYMUs5TThuc2g1cS1MbVZxeTZ6Y04xODlUWkJaY3MtRUxTV1ZJcnpWdjA?oc=5",
-  "outlet": "Malay Mail",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Sepang",
-  "area": "Sepang, Selangor",
-  "lat": 2.8009,
-  "lng": 101.7094,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Facebook",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGVUX3JkSEJjRzZfRUREZEZGWE1fWDlmaWNDWEVuSzBSSS10WlljR3FlNFpkZlI5b1NJeG13TTFVMTdSUzN3MzZaekFXWXFJNUw3UlRJMFZPci1HSHRuVGs5RE9FRjBnUXIwUzlVaHdTVmlYVFBBVW9vOFhxQ3hSWDdkRDhyekk4YXRBbkZ1M2dXV0V2OVdPQnpVbUR4V3NpMWIyVzBhVVA3eGdIQ2FYaGU0bWVtUUo4WDdkSFVUUkZackZMdUsxYg?oc=5",
-    "title": "Pegawai kastam maut dipercayai dibunuh suaminya di kuarters KLIA"
-   },
-   {
-    "outlet": "NST Online",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbGdFS3Blc21aaWZLdXFROU54aVpfZ0dTRkFmQUZURWs3S0FvRkxxSHAwUFUtQW0xUlljTGNuQjR6WG9MTTdUM2ZIM2JQd1J4NGk5c0NtTnpVTXhfaU9BaUdpbS1nVU5HaUJlVGlRMTM1NFhDSEFQa2JocG42ODdTTndpQUJZOHhOSWhJLVF5VkxzQ2R4NjdFclItLXNqTGprRVB1VWljTC1aa1RScWw3WFJXT3lhZkFR0gG-AUFVX3lxTE5kV1lTZ3pNZWFHRzhTUjhiYnpyWDhVSkJHcWlvVF9iVkVGRTVKc1hzX2dhajhkeWpWU0Nrd1ZaSFF6MHpjS3hnVW9qeFFwcXFOX2NwWEk3clI2RW9DSXdoUklya1R5cWhCYXJtOGxfZ2l0NHdBNWdOTnFoUVNTNkIzVW9BUmtSU1Z2XzZiOEpia3lrZmxXYndTUUViY3RRYlFvTjB2U2ZKNlpQbGI1TUVKV2JYZUdBLVhSMUxKckE?oc=5",
-    "title": "[UPDATED] Husband surrenders after wife found murdered at KLIA quarters"
-   },
-   {
-    "outlet": "Malaysia Tribune",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFdQd3pEUTVLdGpoSXcxUl9FVjdJUHFZbnhNSV9JN1NYR3kyOFNUbWNQSGVZSzJyY3UyU1g0MzR4RUhBLTBIZjhTQ3BoeGRVUlpWUlZIeGRHNFhZNkVCeDR4ODlCVUlXVTh3N3NNcDFGT1Z1cFlWUHFOR1Y4NUdwaHNxNUdfX3ZETWd0OGhKaTJmSkVwNTljTlNyRUlIdw?oc=5",
-    "title": "Penjawat awam wanita maut dipercayai dibunuh suami di kuarters KLIA"
-   }
-  ]
- },
- {
-  "type": "assault",
-  "title": "Perselisihan faham punca pegawai AKPS ditikam suami",
-  "link": "https://malaysiagazette.com/2026/10/16/perselisihan-faham-punca-pegawai-akps-ditikam-suami/",
-  "outlet": "MalaysiaGazette",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Seremban",
-  "area": "Seremban, Negeri Sembilan",
-  "lat": 2.7231,
-  "lng": 101.9401,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "https://utusanmelayuplus.com/",
-    "link": "https://utusanmelayuplus.com/perselisihan-rumah-tangga-dipercayai-punca-pegawai-kastam-maut-ditikam-suami/",
-    "title": "Perselisihan rumah tangga dipercayai punca pegawai kastam maut ditikam suami"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "65 tandan sawit, lelaki ditahan disyaki curi hasil ladang",
-  "link": "https://tvsabahnews.com/65-tandan-sawit-lelaki-ditahan-disyaki-curi-hasil-ladang/",
-  "outlet": "TV Sabah News",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Kalabakan, Tawau",
-  "area": "Tawau Hills Park, Tawau",
-  "lat": 4.4496,
-  "lng": 117.9481,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Lelaki diberkas, ceroboh, curi RM4,700 di premis perniagaan di Bau",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXk4SXQ1NUtuVmdMcjFrV182azVudElCZUxwdHBSRjA5RUpXaXBQQm1SNFBlWFFlNXBRVm4xb1VFcEItdm9ka09RcF9lMjJoUDBuMU9QNGtfeHlxbUdsUmlSZ0VBSklhNFJIVGNtc1ZMVXVEX3UtNnVoWkJOcnZ6N2FfNklyNS02VXBOczVZbXpuWmlIWkJpMTU5Z1NXNEo5ZVE?oc=5",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Bau",
-  "area": "Bau, Bahagian Kuching",
-  "lat": 1.4179,
-  "lng": 110.1553,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "https://utusansarawak.com.my/",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUVGUWJ4cmREQWVNNW85eG5tbTVZanhXLUN2VXRCWnBneXVNZ3VRUE9TalQ4VTZpa0dUUHo2U3lubVBNTzYydlprUmFlakh1bnlyQXJuT09oR3VIdW9NTy1nNWxmMkp2Sl85c21GMVhkVDZTdHFLOU1VWTdQTDROZkc4dTF0RElZcjJfLUtuZThZYVZDaTRVWTcwMU5OMlU?oc=5",
-    "title": "Polis tahan suspek kes pecah masuk dan curi wang tunai RM4,700 di Bau"
-   }
-  ]
- },
- {
   "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
@@ -4517,20 +4334,6 @@
   "area": "Alor Setar, Kota Setar",
   "lat": 6.1232,
   "lng": 100.3684,
-  "precision": "town"
- },
- {
-  "type": "drugs",
-  "title": "'Saya dah nasihat jangan terjebak dadah, boleh musnah keluarga...' - Abang ipar kesal tragedi ragut nyawa Norhazwani",
-  "link": "https://www.hmetro.com.my/utama/2026/10/1424047/saya-dah-nasihat-jangan-terjebak-dadah-boleh-musnah-keluarga-abang-ipar-kesal",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-16T07:00:00.000Z",
-  "place": "Tumpat",
-  "area": "Tumpat, Kelantan",
-  "lat": 6.1764,
-  "lng": 102.1663,
   "precision": "town"
  },
  {
@@ -12569,7 +12372,24 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450289/polis-terpaksa-lepas-tembakan-ke-arah-suv-cuba-langgar-anggota",
+    "title": "Polis terpaksa lepas tembakan ke arah SUV cuba langgar anggota"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/berita/kes/2026/12/1765538/suv-ditembak-selepas-pemandu-cuba-langgar-anggota-polis?source=widget",
+    "title": "SUV ditembak selepas pemandu cuba langgar anggota polis"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/man-investigated-for-attempted-murder-of-cop-in-kl",
+    "title": "Man investigated for attempted murder of cop in KL"
+   }
+  ]
  },
  {
   "type": "break_in",
@@ -12999,6 +12819,88 @@
   "area": "Kangar, Perlis",
   "lat": 6.4389,
   "lng": 100.1945,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Polis giat kesan dalang utama sindiket edar dadah dikaitkan Devid, dengan kerjasama INTERPOL",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450332/polis-giat-kesan-dalang-utama-sindiket-edar-dadah-dikaitkan-devid-dengan",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T04:36:44.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "scam",
+  "title": "Police seize RM165,000 in gold bullion and dinar in Sri Semantan scam probe",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/18/police-seize-rm165000-in-gold-bullion-and-dinar-in-sri-semantan-scam-probe/247655",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T03:48:00.000Z",
+  "place": "Sri Semantan, Kuala Lumpur",
+  "area": "Jalan Sri Semantan 1, Kuala Lumpur",
+  "lat": 3.1523,
+  "lng": 101.671,
+  "precision": "area"
+ },
+ {
+  "type": "shooting",
+  "title": "Anggota polis lepaskan tembakan, lelaki cuba langgarnya ditahan",
+  "link": "https://www.malaysiakini.com/news/916761-anggota-polis-lepaskan-tembakan-lelaki-cuba-langgarnya-ditahan",
+  "outlet": "Malaysiakini BM",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T03:38:19.000Z",
+  "place": "Projek Perumahan Rakyat",
+  "area": "PPR Perkasa, Maluri",
+  "lat": 3.136,
+  "lng": 101.7269,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/18/honda-cr-v-ditembak-selepas-suspek-cuba-langgar-polis/",
+    "title": "Honda CR-V ditembak selepas suspek cuba langgar polis"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809150/berita/semasa/lelaki-ada-10-rekod-jenayah-cuba-rempuh-anggota-polis-diberkas",
+    "title": "Lelaki ada 10 rekod jenayah cuba rempuh anggota polis diberkas"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Empat ditahan bersama 7.69g syabu dalam serbuan dadah di Serian",
+  "link": "https://utusansarawak.com.my/empat-ditahan-bersama-7-69g-syabu-dalam-serbuan-dadah-di-serian/?utm_source=rss&utm_medium=rss&utm_campaign=empat-ditahan-bersama-7-69g-syabu-dalam-serbuan-dadah-di-serian",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T02:14:19.000Z",
+  "place": "Serian",
+  "area": "Serian, Bahagian Serian",
+  "lat": 1.1009,
+  "lng": 110.7104,
+  "precision": "town"
+ },
+ {
+  "type": "robbery",
+  "title": "Tukar semak samun kepada landskap sawah padi",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450275/tukar-semak-samun-kepada-landskap-sawah-padi",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T01:50:14.000Z",
+  "place": "Kuala Pilah",
+  "area": "Kuala Pilah, Negeri Sembilan",
+  "lat": 2.7431,
+  "lng": 102.2155,
   "precision": "town"
  }
 ]

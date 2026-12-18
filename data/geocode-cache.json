@@ -4669,5 +4669,19 @@
   "label": "Mile 14, Tenom",
   "kind": "village"
  },
- "area4:kuala pilah, seremban": null
+ "area4:kuala pilah, seremban": null,
+ "area4:jalan raja ashman shah, ipoh": null,
+ "area4:jalan raja ashman shah": null,
+ "area4:projek perumahan rakyat": {
+  "lat": 3.136,
+  "lng": 101.7269,
+  "label": "PPR Perkasa, Maluri",
+  "kind": "residential"
+ },
+ "area4:projek perumahan rakyat, kuala lumpur": {
+  "lat": 3.136,
+  "lng": 101.7269,
+  "label": "PPR Perkasa, Maluri",
+  "kind": "residential"
+ }
 }
