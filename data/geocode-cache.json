@@ -4683,5 +4683,17 @@
   "lng": 101.7269,
   "label": "PPR Perkasa, Maluri",
   "kind": "residential"
- }
+ },
+ "area4:seri, putrajaya": null,
+ "area4:seri": null,
+ "area4:puchong, sepang": {
+  "lat": 2.972,
+  "lng": 101.6226,
+  "label": "Bandar Bukit Puchong 2, Kampung Pulau Meranti",
+  "kind": "residential"
+ },
+ "area4:jalan perak, george town": null,
+ "area4:jalan perak": null,
+ "area4:jalan perak, jelutong, george town": null,
+ "area4:jalan perak, jelutong": null
 }

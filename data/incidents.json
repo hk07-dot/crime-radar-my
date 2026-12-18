@@ -12135,6 +12135,21 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/16/penang-man-remanded-after-beating-60-year-old-father-to-death-in-lebuh-carnarvon-home/247355",
     "title": "Penang man remanded after beating 60-year-old father to death in Lebuh Carnarvon home"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/suspek-pergaduhan-jalan-perak-positif-morfin-mabuk-alkohol-A2612_24cz4q",
+    "title": "Suspek pergaduhan Jalan Perak positif morfin, mabuk alkohol"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/18/chairs-helmets-and-motorcycle-lock-fly-in-penang-street-brawl-three-men-arrested/247712",
+    "title": "Chairs, helmets and motorcycle lock fly in Penang street brawl, three men arrested"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809181/berita/semasa/tiga-lelaki-bergaduh-ditahan-seorang-positif-morfin",
+    "title": "Tiga lelaki bergaduh ditahan, seorang positif morfin"
    }
   ]
  },
@@ -12833,7 +12848,19 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450471/dadah-polis-mohon-notis-merah-interpol-terhadap-michael-4-lain",
+    "title": "Dadah: Polis mohon Notis Merah Interpol terhadap Michael, 4 lain"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809182/berita/semasa/sindiket-dadah-guna-aset-tudm-pdrm-mohon-bantuan-interpol-buru-michael-tiger-dan-tiga-lagi",
+    "title": "Sindiket dadah guna aset TUDM: PDRM mohon bantuan Interpol buru Michael, Tiger dan tiga lagi"
+   }
+  ]
  },
  {
   "type": "scam",
@@ -12902,5 +12929,47 @@
   "lat": 2.7431,
   "lng": 102.2155,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Immigration Dept arrests 51 foreigners in Selangor for running businesses under locals’ licences",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/18/immigration-dept-arrests-51-foreigners-in-selangor-for-running-businesses-under-locals-licences/247740",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T10:58:00.000Z",
+  "place": "Putrajaya",
+  "area": "Putrajaya, Malaysia",
+  "lat": 2.9384,
+  "lng": 101.6922,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Kes bunuh seorang lelaki, dua suspek bakal dituduh 302 Kanun Keseksaan",
+  "link": "https://www.utusan.com.my/nasional/2026/12/kes-bunuh-seorang-lelaki-dua-suspek-bakal-dituduh-302-kanun-keseksaan/?utm_source=rss&utm_medium=rss&utm_campaign=kes-bunuh-seorang-lelaki-dua-suspek-bakal-dituduh-302-kanun-keseksaan",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T10:46:57.000Z",
+  "place": "Puchong, Sepang",
+  "area": "Bandar Bukit Puchong 2, Kampung Pulau Meranti",
+  "lat": 2.972,
+  "lng": 101.6226,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Father’s love for chocolates behind man’s mini market theft in Matang, court hears",
+  "link": "https://dayakdaily.com/fathers-love-for-chocolates-behind-mans-mini-market-theft-in-matang-court-hears/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T09:21:45.000Z",
+  "place": "Matang",
+  "area": "Matang, Larut",
+  "lat": 4.8201,
+  "lng": 100.6719,
+  "precision": "area"
  }
 ]
