@@ -13066,6 +13066,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/809263/berita/semasa/lelaki-cuba-rempuh-polis-direman",
     "title": "Lelaki cuba rempuh polis direman"
+   },
+   {
+    "outlet": "Sinar Harian",
+    "link": "https://www.sinarharian.com.my/article/809263/berita/semasa/lelaki-cuba-rempuh-polis-direman",
+    "title": "Lelaki cuba rempuh polis direman"
    }
   ]
  },
@@ -13092,6 +13097,16 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450838/kes-pelaburan-emas-3-lelaki-direman-6-hari",
     "title": "Kes pelaburan emas: 3 lelaki direman 6 hari"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/suspek-cuba-rempuh-polis-direman-empat-hari-A2612_MdWNuI",
+    "title": "Suspek cuba rempuh polis direman empat hari"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450700/suspek-kes-cuba-rempuh-polis-direman-4-hari",
+    "title": "Suspek kes cuba rempuh polis direman 4 hari"
    }
   ]
  },
@@ -13267,5 +13282,19 @@
     "title": "4 individu termasuk tiga anggota kesihatan cedera diserang pesakit di hospital"
    }
   ]
+ },
+ {
+  "type": "police_case",
+  "title": "Beri alasan rawat teman lelaki patah tangan, tolong masak nasi sebelum dicekup berkhalwat",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450901/beri-alasan-rawat-teman-lelaki-patah-tangan-tolong-masak-nasi-sebelum",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-19T13:44:31.000Z",
+  "place": "Johor Bahru",
+  "area": "Johor Bahru, Johor",
+  "lat": 1.4582,
+  "lng": 103.7649,
+  "precision": "town"
  }
 ]

@@ -4751,5 +4751,14 @@
   "label": "Kampung Changkat Tualang, Kampar",
   "kind": "hamlet"
  },
- "area4:masjid bandar pontian": null
+ "area4:masjid bandar pontian": null,
+ "area4:syarikat saham bersama alam sekitar bandar ca mau": null,
+ "area4:projek, kuala lumpur": {
+  "lat": 3.136,
+  "lng": 101.7269,
+  "label": "PPR Perkasa, Maluri",
+  "kind": "residential"
+ },
+ "area4:terminal bersepadu selatan, kuala lumpur": null,
+ "area4:terminal bersepadu selatan": null
 }
