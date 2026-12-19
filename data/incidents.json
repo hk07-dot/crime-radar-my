@@ -13060,7 +13060,14 @@
   "area": "PPR Perkasa, Maluri",
   "lat": 3.136,
   "lng": 101.7269,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809263/berita/semasa/lelaki-cuba-rempuh-polis-direman",
+    "title": "Lelaki cuba rempuh polis direman"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -13074,7 +13081,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450700/suspek-kes-cuba-rempuh-polis-direman-4-hari",
+    "title": "Suspek kes cuba rempuh polis direman 4 hari"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -13158,6 +13172,55 @@
   "area": "Kelana Jaya, Petaling Jaya",
   "lat": 3.1039,
   "lng": 101.5967,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Three arrested over assault on man who suffered epileptic seizure before crashing into vehicles in Butterworth",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/19/three-arrested-over-assault-on-man-who-suffered-epileptic-seizure-before-crashing-into-vehicles-in-butterworth/247777",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-19T03:48:00.000Z",
+  "place": "Butterworth",
+  "area": "Bandar Butterworth, Seberang Perai Utara",
+  "lat": 5.4082,
+  "lng": 100.3697,
+  "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Polis tahan tiga individu disyaki pukul lelaki diserang sawan",
+  "link": "https://www.sinarharian.com.my/article/809258/berita/semasa/polis-tahan-tiga-individu-disyaki-pukul-lelaki-diserang-sawan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-19T03:29:00.000Z",
+  "place": "Jalan Pantai Bersih, Butterworth",
+  "area": "Jalan Pantai Bersih, Taman Intan",
+  "lat": 5.4443,
+  "lng": 100.3806,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450656/3-termasuk-wanita-ditahan-bantu-siasatan-kes-pukul-lelaki",
+    "title": "3 termasuk wanita ditahan bantu siasatan kes pukul lelaki"
+   }
+  ]
+ },
+ {
+  "type": "assault",
+  "title": "‘Lalat sudah tiada, tidak perlu lagi pasang kelambu’",
+  "link": "https://www.kosmo.com.my/2026/12/19/lalat-sudah-tiada-tidak-perlu-lagi-pasang-kelambu/?utm_source=rss&utm_medium=rss&utm_campaign=lalat-sudah-tiada-tidak-perlu-lagi-pasang-kelambu",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-19T00:45:38.000Z",
+  "place": "Kampung Changkat Tualang, Kampar",
+  "area": "Kampung Changkat Tualang, Kampar",
+  "lat": 4.4268,
+  "lng": 101.0882,
   "precision": "area"
  }
 ]

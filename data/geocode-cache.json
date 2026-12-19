@@ -4735,5 +4735,20 @@
   "lng": 101.5967,
   "label": "Kelana Jaya, Petaling Jaya",
   "kind": "suburb"
+ },
+ "area4:beritaharian": null,
+ "area4:jalan, butterworth": null,
+ "area4:jalan": null,
+ "area4:jalan pantai bersih, butterworth": {
+  "lat": 5.4443,
+  "lng": 100.3806,
+  "label": "Jalan Pantai Bersih, Taman Intan",
+  "kind": "residential"
+ },
+ "area4:kampung changkat tualang, kampar": {
+  "lat": 4.4268,
+  "lng": 101.0882,
+  "label": "Kampung Changkat Tualang, Kampar",
+  "kind": "hamlet"
  }
 }
