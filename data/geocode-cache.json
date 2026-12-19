@@ -4760,5 +4760,24 @@
   "kind": "residential"
  },
  "area4:terminal bersepadu selatan, kuala lumpur": null,
- "area4:terminal bersepadu selatan": null
+ "area4:terminal bersepadu selatan": null,
+ "area4:putrajaya, temerloh": null,
+ "area4:km110, temerloh": {
+  "lat": 3.4506,
+  "lng": 102.4191,
+  "label": "Temerloh, Pahang",
+  "kind": "city"
+ },
+ "area4:perak hospital, suspect": null,
+ "area4:perak hospital": null,
+ "area4:russian": null,
+ "area4:batu 23, labok, machang": null,
+ "area4:batu 23, labok": null,
+ "area4:batu 23, machang": null,
+ "area4:batu 23": {
+  "lat": 2.2033,
+  "lng": 102.8132,
+  "label": "Batu 23, Muar",
+  "kind": "hamlet"
+ }
 }

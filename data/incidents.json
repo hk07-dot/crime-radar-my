@@ -13296,5 +13296,33 @@
   "lat": 1.4582,
   "lng": 103.7649,
   "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Temerloh crash: Three family members killed on journey home from National Day celebrations [WATCH]",
+  "link": "https://www.nst.com.my/news/regional/2026/09/1523434/temerloh-crash-three-family-members-killed-journey-home-national-day",
+  "outlet": "NST Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T13:04:18.000Z",
+  "place": "KM110, Temerloh",
+  "area": "Temerloh, Pahang",
+  "lat": 3.4506,
+  "lng": 102.4191,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Prison officer killed as lorry ploughs into 4 vehicles",
+  "link": "https://www.nst.com.my/news/regional/2026/12/1600518/prison-officer-killed-lorry-ploughs-4-vehicles",
+  "outlet": "NST Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-16T08:40:21.000Z",
+  "place": "Batu 23",
+  "area": "Batu 23, Muar",
+  "lat": 2.2033,
+  "lng": 102.8132,
+  "precision": "area"
  }
 ]
