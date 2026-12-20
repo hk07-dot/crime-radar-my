@@ -4818,5 +4818,27 @@
   "lng": 100.5467,
   "label": "Taman Ria, Padang Serai",
   "kind": "neighbourhood"
+ },
+ "area4:kemaman, chukai": {
+  "lat": 4.2193,
+  "lng": 103.4225,
+  "label": "Chukai, Kemaman",
+  "kind": "city"
+ },
+ "area4:jalan meraga cheneh, cheneh": null,
+ "area4:jalan meraga cheneh, chukai": null,
+ "area4:jalan meraga cheneh": null,
+ "area4:cheneh, chukai": null,
+ "area4:cheneh": {
+  "lat": 4.1333,
+  "lng": 103.243,
+  "label": "Bandar Baharu Cheneh, Kemaman",
+  "kind": "village"
+ },
+ "area4:cheneh, kemaman": {
+  "lat": 4.1333,
+  "lng": 103.243,
+  "label": "Bandar Baharu Cheneh, Kemaman",
+  "kind": "village"
  }
 }

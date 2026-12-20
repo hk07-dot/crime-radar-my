@@ -12775,6 +12775,11 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451134/ayob-khan-akui-terima-amaran-sabah-berisiko-jadi-seperti-colombia",
     "title": "Ayob Khan akui terima amaran Sabah berisiko jadi seperti Colombia"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451246/anjing-pengesan-bantu-kesan-186-kes-dadah-jkdm-teliti-teguran-keberkesanan",
+    "title": "Anjing pengesan bantu kesan 186 kes dadah, JKDM teliti teguran keberkesanan operasi"
    }
   ]
  },
@@ -13367,6 +13372,11 @@
     "outlet": "Portal Berita RTM",
     "link": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tiada-wang-simpanan-rakyat-dicuri-menerusi-serangan-siber/",
     "title": "Tiada wang simpanan rakyat dicuri menerusi serangan siber"
+   },
+   {
+    "outlet": "Dayak Daily",
+    "link": "https://dayakdaily.com/banking-system-safe-no-theft-of-savings-due-to-cyberattacks-comms-minister/",
+    "title": "Banking system safe, no theft of savings due to cyberattacks — Comms Minister"
    }
   ]
  },
@@ -13467,5 +13477,40 @@
   "lat": 4.394,
   "lng": 113.988,
   "precision": "area"
+ },
+ {
+  "type": "scam",
+  "title": "‘Boss’ said transfer, she obeyed: Kemaman clerk loses RM300,000 to WhatsApp scam",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/20/boss-said-transfer-she-obeyed-kemaman-clerk-loses-rm300000-to-whatsapp-scam/247927",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T11:36:00.000Z",
+  "place": "Kemaman, Chukai",
+  "area": "Chukai, Kemaman",
+  "lat": 4.2193,
+  "lng": 103.4225,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Dua Lelaki Ditahan Disyaki Terlibat Kes Curi Kabel",
+  "link": "https://www.bernama.com/bm/jenayah_mahkamah/news.php?id=2650240",
+  "outlet": "Bernama",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T11:25:00.000Z",
+  "place": "Cheneh",
+  "area": "Bandar Baharu Cheneh, Kemaman",
+  "lat": 4.1333,
+  "lng": 103.243,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809389/berita/semasa/pecut-lari-daripada-polis-dua-suspek-curi-kabel-akhirnya-terbabas",
+    "title": "Pecut lari daripada polis, dua suspek curi kabel akhirnya terbabas"
+   }
+  ]
  }
 ]
