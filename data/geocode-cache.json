@@ -4791,5 +4791,32 @@
   "lng": 110.2347,
   "label": "Taman Matang Ville, Petra Jaya",
   "kind": "residential"
+ },
+ "area4:dewan masyarakat taman sri sentosa": null,
+ "area4:kemaman": {
+  "lat": 4.2396,
+  "lng": 103.1913,
+  "label": "Kemaman, Terengganu",
+  "kind": "county"
+ },
+ "area4:tanjong malim, ipoh": null,
+ "area4:tanjong malim": {
+  "lat": 3.69,
+  "lng": 101.5235,
+  "label": "Tanjong Malim, Kampung Lambak",
+  "kind": "town"
+ },
+ "area4:tapah tnb, ipoh": null,
+ "area4:tapah tnb": {
+  "lat": 4.1993,
+  "lng": 101.2516,
+  "label": "Kuarters TNB (Abandoned), Lot 5462",
+  "kind": "building"
+ },
+ "area4:taman ria, padang serai, kulim": {
+  "lat": 5.5107,
+  "lng": 100.5467,
+  "label": "Taman Ria, Padang Serai",
+  "kind": "neighbourhood"
  }
 }

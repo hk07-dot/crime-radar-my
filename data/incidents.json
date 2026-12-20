@@ -12770,6 +12770,11 @@
     "outlet": "Berita Harian",
     "link": "https://www.bharian.com.my/amp/berita/kes/2026/12/1765768/bukit-aman-minta-bantuan-interpol-jejaki-dalang-utama-sindiket-edar-dadah",
     "title": "Bukit Aman minta bantuan INTERPOL jejaki dalang utama sindiket edar dadah guna aset tentera"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451134/ayob-khan-akui-terima-amaran-sabah-berisiko-jadi-seperti-colombia",
+    "title": "Ayob Khan akui terima amaran Sabah berisiko jadi seperti Colombia"
    }
   ]
  },
@@ -13065,6 +13070,11 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1450700/suspek-kes-cuba-rempuh-polis-direman-4-hari",
     "title": "Suspek kes cuba rempuh polis direman 4 hari"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809377/berita/semasa/wanita-menyamar-doktor-guna-identiti-orang-lain",
+    "title": "Wanita menyamar doktor, guna identiti orang lain"
    }
   ]
  },
@@ -13338,5 +13348,124 @@
   "lat": 3.0989,
   "lng": 101.6454,
   "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Sistem perbankan selamat, tiada kecurian simpanan akibat serangan siber",
+  "link": "https://www.kosmo.com.my/2026/12/20/sistem-perbankan-selamat-tiada-kecurian-simpanan-akibat-serangan-siber/?utm_source=rss&utm_medium=rss&utm_campaign=sistem-perbankan-selamat-tiada-kecurian-simpanan-akibat-serangan-siber",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T07:08:14.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Portal Berita RTM",
+    "link": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tiada-wang-simpanan-rakyat-dicuri-menerusi-serangan-siber/",
+    "title": "Tiada wang simpanan rakyat dicuri menerusi serangan siber"
+   }
+  ]
+ },
+ {
+  "type": "theft",
+  "title": "[VIDEO] Minggu depan nak tunang, hari ini diuji",
+  "link": "https://www.kosmo.com.my/2026/12/20/video-minggu-depan-nak-tunang-hari-ini-diuji/?utm_source=rss&utm_medium=rss&utm_campaign=video-minggu-depan-nak-tunang-hari-ini-diuji",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T06:47:51.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Boy, 16, killed and friend, 15, injured in 1.30am motorcycle crash with Toyota Hilux in Tanjong Malim",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/20/boy-16-killed-and-friend-15-injured-in-130am-motorcycle-crash-with-toyota-hilux-in-tanjong-malim/247901",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T06:39:00.000Z",
+  "place": "Tanjong Malim",
+  "area": "Tanjong Malim, Kampung Lambak",
+  "lat": 3.69,
+  "lng": 101.5235,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Motorcyclist killed, pillion injured in Tapah TNB pole crash",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/20/motorcyclist-killed-pillion-injured-in-tapah-tnb-pole-crash/247892",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T05:41:00.000Z",
+  "place": "Tapah TNB",
+  "area": "Kuarters TNB (Abandoned), Lot 5462",
+  "lat": 4.1993,
+  "lng": 101.2516,
+  "precision": "area"
+ },
+ {
+  "type": "robbery",
+  "title": "Samun guna pisau, lelaki ada dua rekod dadah tumpas gara-gara nombor plat",
+  "link": "https://www.sinarharian.com.my/article/809357/berita/semasa/samun-guna-pisau-lelaki-ada-dua-rekod-dadah-tumpas-gara-gara-nombor-plat",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T04:00:00.000Z",
+  "place": "Taman Ria, Padang Serai, Kulim",
+  "area": "Taman Ria, Padang Serai",
+  "lat": 5.5107,
+  "lng": 100.5467,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Suspek curi kabel ditahan di Sandakan",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMkhOeG5OT1ZZSFVDODRrRW9XZllFcE1oNVROMDZDTDg1UXpmMUk0MFAzWnZHbjczSUNGX2pfZmdLQ1B0T1RRSHpNejMwTGRFdzRHT0tGWmRCMlJ2dUxxOFI3MThlRXVDZkU5RFJ5VjJlX3dzREtWNVJuaWtyY0ZqTndCQThIcGdrOFE?oc=5",
+  "outlet": "Daily Express Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T03:41:12.000Z",
+  "place": "Sandakan",
+  "area": "Sandakan, Sandakan District",
+  "lat": 5.8391,
+  "lng": 118.1159,
+  "precision": "area"
+ },
+ {
+  "type": "break_in",
+  "title": "They help breast cancer survivors, now a Sarawak support group needs help of its own after burglars strike",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/20/they-help-breast-cancer-survivors-now-a-sarawak-support-group-needs-help-of-its-own-after-burglars-strike/247869",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T02:39:00.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "town"
+ },
+ {
+  "type": "scam",
+  "title": "Miri man loses RM286,400 in fake investment scam",
+  "link": "https://dayakdaily.com/miri-man-loses-rm286400-in-fake-investment-scam/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T02:36:59.000Z",
+  "place": "Miri",
+  "area": "Miri, Bahagian Miri",
+  "lat": 4.394,
+  "lng": 113.988,
+  "precision": "area"
  }
 ]
