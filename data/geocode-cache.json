@@ -4779,5 +4779,17 @@
   "lng": 102.8132,
   "label": "Batu 23, Muar",
   "kind": "hamlet"
+ },
+ "area4:jalan matang": {
+  "lat": 3.1977,
+  "lng": 101.6736,
+  "label": "Jalan Matang, Taman Sri Kuching",
+  "kind": "residential"
+ },
+ "area4:matang, kuching": {
+  "lat": 1.5789,
+  "lng": 110.2347,
+  "label": "Taman Matang Ville, Petra Jaya",
+  "kind": "residential"
  }
 }
