@@ -4840,5 +4840,36 @@
   "lng": 103.243,
   "label": "Bandar Baharu Cheneh, Kemaman",
   "kind": "village"
+ },
+ "area4:jalan lorong, krokop": {
+  "lat": 4.4235,
+  "lng": 114.0159,
+  "label": "Jalan Piasau Lorong 2, Piasau",
+  "kind": "residential"
+ },
+ "area4:kampung bukit gemuk, jalan sin, tawau": null,
+ "area4:kampung bukit gemuk, jalan sin": null,
+ "area4:kampung bukit gemuk, tawau": {
+  "lat": 4.3019,
+  "lng": 117.8689,
+  "label": "Kampung Bukit Gemuk, Kampung Pasir Putih",
+  "kind": "neighbourhood"
+ },
+ "area4:taman bukit sebangkoi, jalan satok, sarikei": null,
+ "area4:taman bukit sebangkoi, jalan satok": null,
+ "area4:taman bukit sebangkoi, sarikei": null,
+ "area4:taman bukit sebangkoi": null,
+ "area4:krokop, miri": {
+  "lat": 4.4137,
+  "lng": 113.9994,
+  "label": "Krokop, Miri",
+  "kind": "suburb"
+ },
+ "area4:suzhou puhe bioph": null,
+ "area4:laut merah": {
+  "lat": 5.3931,
+  "lng": 100.3072,
+  "label": "Rumah Pangsa Batu Lanchang, Batu Lanchang",
+  "kind": "residential"
  }
 }

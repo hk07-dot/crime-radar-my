@@ -388,117 +388,6 @@
   ]
  },
  {
-  "type": "murder",
-  "title": "Dua anak suri rumah OKU maut ditikam masih ditempatkan di institusi JKM",
-  "link": "https://www.sinarharian.com.my/article/801087/edisi/perak/dua-anak-suri-rumah-oku-maut-ditikam-masih-ditempatkan-di-institusi-jkm",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-19T07:00:00.000Z",
-  "place": "Ipoh",
-  "area": "Majlis Bandaraya Ipoh, Kinta",
-  "lat": 4.5987,
-  "lng": 101.09,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1425287/dua-anak-kepada-wanita-oku-mati-ditikam-masih-di-institusi-jkm?source=widget",
-    "title": "Dua anak kepada wanita OKU mati ditikam masih di institusi JKM"
-   },
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1425287/dua-anak-kepada-wanita-oku-mati-ditikam-masih-di-institusi-jkm",
-    "title": "Dua anak kepada wanita OKU mati ditikam masih di institusi JKM"
-   }
-  ]
- },
- {
-  "type": "robbery",
-  "title": "4 geng samun, curi kabel ECRL dan TM tumpas, 17 ditahan",
-  "link": "https://www.buletintv3.my/jenayah/4-geng-samun-curi-kabel-ecrl-dan-tm-tumpas-17-ditahan/",
-  "outlet": "Buletin TV3",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-19T07:00:00.000Z",
-  "place": "Temerloh",
-  "area": "Temerloh, Pahang",
-  "lat": 3.6124,
-  "lng": 102.2567,
-  "precision": "town"
- },
- {
-  "type": "vehicle_theft",
-  "title": "Tiga lelaki ditahan disyaki terlibat curi motosikal di Bukit Bintang",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGpvUTZGSEdFanZLYlBxU19mXzk0UFR0N2tjNEszeW9vTUwwcjJfenFKSl9lRGphLWctYVl0dXpuUHJESmJsaW9FaWk0YnNEdlZ5czQxM0UtN3J4b1JNcEZ1eEVGQXM5SFBhMUdqN2JCOVhNdlJDYWo4amZubmFBWkdqaGdhWG5YTGVfV0lXeHc1Vk5XNkhKcEFJWDhvUTZTUnBUaVBER01ZbVhWZXlON0pR?oc=5",
-  "outlet": "Utusan Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-19T07:00:00.000Z",
-  "place": "Bukit Bintang",
-  "area": "Bukit Bintang, Kuala Lumpur",
-  "lat": 3.1471,
-  "lng": 101.7086,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Kosmo Online",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQam0zOXZ2NXZFUGRBZkRyQUhLMmlvRVJtNW83RWtEVk9BNDlhaWRiMDlTc3FtZC02NkN1Sy00UVYzOXJjY3BYSWNpZ1VwVXFoRVJuMl9QSWdCYnN3QWdSVWFwc1FNZnQ5a2I5UDFpbWJVdC1FYTRaZnl5TjlWWGtTYzJUaV95dGd3ODdJcF9DTzBIUkREY2NQcDRKa2k?oc=5",
-    "title": "Tiga lelaki disyaki curi motosikal di Bukit Bintang ditahan"
-   },
-   {
-    "outlet": "Sinar Harian",
-    "link": "https://www.sinarharian.com.my/article/801011/berita/semasa/tiga-lelaki-ditahan-curi-motosikal",
-    "title": "Tiga lelaki ditahan, curi motosikal"
-   },
-   {
-    "outlet": "Malaysia Tribune",
-    "link": "https://malaysiatribune.news/tiga-lelaki-ditahan-polis-selesai-siasat-empat-kes-curi-motosikal/",
-    "title": "Tiga lelaki ditahan, polis selesai siasat empat kes curi motosikal"
-   },
-   {
-    "outlet": "Buletin TV3",
-    "link": "https://www.buletintv3.my/jenayah/suspek-cuba-curi-kabel-di-nkve-turut-miliki-dadah/",
-    "title": "Suspek cuba curi kabel di NKVE turut miliki dadah"
-   }
-  ]
- },
- {
-  "type": "break_in",
-  "title": "Dua suspek pecah masuk premis perniagaan dipenjara tiga tahun",
-  "link": "https://www.tvsarawak.my/2026/10/19/dua-suspek-pecah-masuk-premis-perniagaan-dipenjara-tiga-tahun/",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-19T07:00:00.000Z",
-  "place": "Miri",
-  "area": "Miri, Bahagian Miri",
-  "lat": 4.394,
-  "lng": 113.988,
-  "precision": "town"
- },
- {
-  "type": "police_case",
-  "title": "Suspek lakukan perbuatan tidak senonoh terhadap kucing ada 3 rekod jenayah",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1425374/suspek-lakukan-perbuatan-tidak-senonoh-terhadap-kucing-ada-3-rekod-jenayah",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-19T07:00:00.000Z",
-  "place": "Pasir Puteh",
-  "area": "ڤاسير ڤوتيه / Pasir Puteh, Kelantan",
-  "lat": 5.8346,
-  "lng": 102.383,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Portal Berita RTM",
-    "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/aniaya-kucing-secara-seksual-suspek-direman-miliki-tiga-rekod-jenayah/",
-    "title": "Aniaya kucing secara seksual: Suspek direman, miliki tiga rekod jenayah"
-   }
-  ]
- },
- {
   "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
@@ -3630,20 +3519,6 @@
   "precision": "area"
  },
  {
-  "type": "robbery",
-  "title": "Polis tumpas empat kumpulan terlibat samun, curi kabel ECRL, TM",
-  "link": "https://www.sinarharian.com.my/article/801109/berita/semasa/polis-tumpas-empat-kumpulan-terlibat-samun-curi-kabel-ecrl-tm",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-19T07:00:00.000Z",
-  "place": "Kuantan",
-  "area": "Kuantan, Pahang",
-  "lat": 3.7974,
-  "lng": 103.3219,
-  "precision": "town"
- },
- {
   "type": "vehicle_theft",
   "title": "Foreigner held over stolen motorcycle in Tawau",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORzdybHpoY2pjUngyLWdFVFk3RU5nX2lSX3ZWeDNGdlhReVU3TlVqQkU4LW5wS2lsakdUdnJnT1hwazdpVjBlZThNZTE1QnpxWXVRSGpKQTJPcjMxQ1JQSmRvX0NXRmJERTVValhHTmxHT3lpb3p2NzdiNEhEczI2S19NRmpYTDg0b2YzbjJNWU1mY3E3WFN3WkZ5R3ZlM25WZWR3cm1SREJHaEpkR2F0T25ESlZUaFN4VEQzOC11Z0VDRThhTDFB?oc=5",
@@ -3808,20 +3683,6 @@
   "area": "Taman Kuala Menggatal Phase 2, Kampung Bendolan",
   "lat": 6.0539,
   "lng": 116.1494,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Jalan Bukit Bintang motorcycle theft probe leads to arrest of three, solving four cases",
-  "link": "https://www.thestar.com.my/news/nation/2026/10/19/jalan-bukit-bintang-motorcycle-theft-probe-leads-to-arrest-of-three-solving-four-cases",
-  "outlet": "The Star",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-19T07:00:00.000Z",
-  "place": "Nexus, Kuala Lumpur",
-  "area": "Nexus Taman Pertama, Cheras",
-  "lat": 3.1107,
-  "lng": 101.7306,
   "precision": "area"
  },
  {
@@ -13512,5 +13373,145 @@
     "title": "Pecut lari daripada polis, dua suspek curi kabel akhirnya terbabas"
    }
   ]
+ },
+ {
+  "type": "drugs",
+  "title": "Anjing pengesan dadah JKDM bantu bongkar 186 kes narkotik",
+  "link": "https://www.sinarharian.com.my/article/809442/berita/semasa/anjing-pengesan-dadah-jkdm-bantu-bongkar-186-kes-narkotik",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T01:40:00.000Z",
+  "place": "Shah Alam",
+  "area": "Shah Alam, Petaling",
+  "lat": 3.0739,
+  "lng": 101.5185,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Seorang ditahan dalam operasi pemeriksaan lima premis hiburan di Kuching",
+  "link": "https://utusansarawak.com.my/seorang-ditahan-dalam-operasi-pemeriksaan-lima-premis-hiburan-di-kuching/?utm_source=rss&utm_medium=rss&utm_campaign=seorang-ditahan-dalam-operasi-pemeriksaan-lima-premis-hiburan-di-kuching",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T01:11:56.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "town"
+ },
+ {
+  "type": "snatch_theft",
+  "title": "Suspek ragut beg tangan wanita diberkas",
+  "link": "https://www.tvsarawak.my/2026/12/21/suspek-ragut-beg-tangan-wanita-diberkas/",
+  "outlet": "Saluran 122",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T01:07:00.000Z",
+  "place": "Jalan Lorong, Krokop",
+  "area": "Jalan Piasau Lorong 2, Piasau",
+  "lat": 4.4235,
+  "lng": 114.0159,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Adik tetak abang guna parang",
+  "link": "https://www.sinarharian.com.my/article/809434/berita/semasa/adik-tetak-abang-guna-parang",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T00:55:00.000Z",
+  "place": "Kampung Bukit Gemuk, Tawau",
+  "area": "Kampung Bukit Gemuk, Kampung Pasir Putih",
+  "lat": 4.3019,
+  "lng": 117.8689,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Duo killed, another injured in Sarikei accident",
+  "link": "https://www.sarawaktribune.com/duo-killed-another-injured-in-sarikei-accident/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T00:49:47.000Z",
+  "place": "Sarikei",
+  "area": "Sarikei, Bahagian Sarikei",
+  "lat": 2.0508,
+  "lng": 111.4176,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "‘Haramkan penjualan vape sepenuhnya’",
+  "link": "https://www.utusan.com.my/berita/2026/12/haramkan-penjualan-vape-sepenuhnya/?utm_source=rss&utm_medium=rss&utm_campaign=haramkan-penjualan-vape-sepenuhnya",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T00:40:48.000Z",
+  "place": "George Town",
+  "area": "George Town, Pulau Pinang",
+  "lat": 5.4142,
+  "lng": 100.3287,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Miri cops arrest suspect over RM5, 000 handbag snatching",
+  "link": "https://www.sarawaktribune.com/miri-cops-arrest-suspect-over-rm5-000-handbag-snatching/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T00:04:08.000Z",
+  "place": "Krokop, Miri",
+  "area": "Krokop, Miri",
+  "lat": 4.4137,
+  "lng": 113.9994,
+  "precision": "area"
+ },
+ {
+  "type": "extortion",
+  "title": "Anggota polis antara 6 ditahan peras ugut RM40,000",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451327/anggota-polis-antara-6-ditahan-peras-ugut-rm40000",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T23:29:12.000Z",
+  "place": "Seri Alam",
+  "area": "Kampung Baru Subang, Shah Alam",
+  "lat": 3.1382,
+  "lng": 101.5362,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Houthi serang loji janakuasa Arab Saudi, arah kosongkan pelabuhan di Laut Merah",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXZ5VmZrNThlT2ZDVGF4TGc5b0lVYmRNbXpwY1JhaGhiTHRVMGZ4NnBRVHREUWx3bW0yVDBBRGlnZk94RlBLNEFkQ1dLZUtELTBVR1FxRWZIQUtwUkxvRU16QzRzUjFLdmpUSU1wS0NHeW9jS2VmdEFGTmVnT1VVYmNmQ2IyZ1NfX0tJS1RrRngtR2NVcHNqRkNRWno3Ulo4RWpHU1pjM2dwbXpzY0dXMA?oc=5",
+  "outlet": "Astro Awani",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-20T12:34:24.000Z",
+  "place": "Laut Merah",
+  "area": "Rumah Pangsa Batu Lanchang, Batu Lanchang",
+  "lat": 5.3931,
+  "lng": 100.3072,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Suspek cuba larikan remaja 13 tahun di Ipoh direman lima hari",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDBmYkNpWTZYbk9MWGlIbGNwc0Y0NEpWMWNhQ2FkVnM3cEZVdTdTQ2JleERadjZUZmtnNkpWc2drTTBZU0tBMWFZeGdDMi1OVWc0R3ZPWmZsNC03NGRfZ2xUT28yeGZxWDRlamVjbmIzd2pTQmxETjhGQnBCNmc2OFE5dFVQOHpKZ2FZcDA5b0RCcTZqTGN5S05TcDNuNnY4X0JFXw?oc=5",
+  "outlet": "Newswav",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-18T06:28:37.000Z",
+  "place": "Ipoh",
+  "area": "Majlis Bandaraya Ipoh, Kinta",
+  "lat": 4.5987,
+  "lng": 101.09,
+  "precision": "area"
  }
 ]
