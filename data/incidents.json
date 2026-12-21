@@ -13551,6 +13551,11 @@
     "outlet": "NST Online",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEMxN2wwWHlMRXZpVzRkVzJLYmliR2gwcHp6aWVFQ2MwSU9oX29NWl9QNll0UWZ6c1huODNhemN3OC1wR1ZKcHlsYzJIRURZTEhiVk9rN21DS1lvMHRHX2JleTNqWUoydmpHVHVJMFpEcE5KeUxYeXlxd1VSdHZTN3haWnVyaVpkaERpU044RGE5dFZSalZCYzZKRGtmVjBVRnlFRFNKVzEyV2RzdGk3T1FaNUlEY29yNFIzZVp3TVZ6U29s0gG3AUFVX3lxTFBieDNNcUV4QUVrSC05Nzd5UGh5bjIybjhobDdiRi1qS3d4MU1MbVkxbkdoWmRUMVM3NkZoX0tDV184bjZjU3FkSm54Vy1hZE1RbjVPdDdCMUhLU0VQclMyMG01UmZNMG5SSGVuQnFtNWpVX2JKdXU5M0pLS0RFVTJuLXhYXzViOW4xQ1NEYVg0MklabGRtc3h1Y1oySEtwZmZJdUZFSGtINUZxSXl4X2VwV0ZpMHFiaw?oc=5",
     "title": "5 Rohingya arrested over robbery, murder of elderly woman in Pagoh"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451614/samun-bunuh-di-pagoh-5-geng-hussain-etnik-rohingya-didakwa-esok",
+    "title": "Samun, bunuh di Pagoh: 5 'Geng Hussain' etnik Rohingya didakwa esok"
    }
   ]
  },
@@ -13661,7 +13666,14 @@
   "area": "Chow Kit, Kampung Bharu",
   "lat": 3.1652,
   "lng": 101.6988,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/polis-kesan-suspek-baling-batu-ke-arah-cermin-kedai-di-ibu-negara-A2612_HpqgN4",
+    "title": "Polis kesan suspek baling batu ke arah cermin kedai di ibu negara"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -13676,5 +13688,61 @@
   "lat": 2.7231,
   "lng": 101.9401,
   "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Malaysian meat wholesaler offers RM100,000 reward to catch thieves who stole RM2 million liquor collection",
+  "link": "https://www.zaobao.com.sg/en/news/sea/malaysian-meat-wholesaler-offers-rm100000-reward-catch-thieves-who-stole-rm2-million-liquor",
+  "outlet": "联合早报",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T14:47:44.000Z",
+  "place": "Klang",
+  "area": "Bandaraya Klang, Klang",
+  "lat": 3.0448,
+  "lng": 101.4447,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Pemandu miliki, positif dadah rempuh dua kereta elak sekatan polis",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451633/pemandu-miliki-positif-dadah-rempuh-dua-kereta-elak-sekatan-polis",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T14:08:34.000Z",
+  "place": "Jalan Bukit Batu, Kulai",
+  "area": "Jalan Bukit Batu 11, Kampung Baru Bukit Batu",
+  "lat": 1.7344,
+  "lng": 103.4452,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Geng Iman Husin tumpas, suami isteri Rohingya antara 5 ditahan kes samun bunuh",
+  "link": "https://www.tvsarawak.my/2026/12/21/geng-iman-husin-tumpas-suami-isteri-rohingya-antara-5-ditahan-kes-samun-bunuh/",
+  "outlet": "Saluran 122",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T11:11:00.000Z",
+  "place": "Jalan Sekolah, Muar",
+  "area": "Jalan Sekolah, Sekolah Menengah Kebangsaan Tun Dr. Ismail",
+  "lat": 2.0433,
+  "lng": 102.6585,
+  "precision": "area"
+ },
+ {
+  "type": "rape_sexual",
+  "title": "Remaja hidap penyakit kelamin disyaki dirogol, dua lelaki direman",
+  "link": "https://www.sinarharian.com.my/article/809544/berita/semasa/remaja-hidap-penyakit-kelamin-disyaki-dirogol-dua-lelaki-direman",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T10:19:00.000Z",
+  "place": "Tawau",
+  "area": "Tawau, Bahagian Tawau",
+  "lat": 4.2435,
+  "lng": 117.8853,
+  "precision": "town"
  }
 ]
