@@ -4871,5 +4871,24 @@
   "lng": 100.3072,
   "label": "Rumah Pangsa Batu Lanchang, Batu Lanchang",
   "kind": "residential"
+ },
+ "area4:jalan sahabat, kaki bukit, padang besar": null,
+ "area4:jalan sahabat, kaki bukit": null,
+ "area4:jalan sahabat, padang besar": null,
+ "area4:jalan sahabat": null,
+ "area4:ming xin restaurant, miri": null,
+ "area4:ming xin restaurant": null,
+ "area4:lorong setia raja, kuching": null,
+ "area4:lorong setia raja": {
+  "lat": 1.5126,
+  "lng": 110.372,
+  "label": "Lorong Song 1B, Kampung Stampin",
+  "kind": "residential"
+ },
+ "area4:seremban, negeri sembilan": {
+  "lat": 2.7231,
+  "lng": 101.9401,
+  "label": "Seremban, Negeri Sembilan",
+  "kind": "city"
  }
 }

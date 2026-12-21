@@ -13129,7 +13129,14 @@
   "area": "Johor Bahru, Johor",
   "lat": 1.4582,
   "lng": 103.7649,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/21/urutan-rm80-bawa-padah-lelaki-bujang-dicekup-berkhalwat/?utm_source=rss&utm_medium=rss&utm_campaign=urutan-rm80-bawa-padah-lelaki-bujang-dicekup-berkhalwat",
+    "title": "‘Urutan RM80’ bawa padah, lelaki bujang dicekup berkhalwat"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -13323,7 +13330,14 @@
   "area": "Kuching, Bahagian Kuching",
   "lat": 1.5598,
   "lng": 110.3454,
-  "precision": "town"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "https://utusansarawak.com.my/",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk4xc0pqQVhxLW5ZSkZsaTdCWWUxbnF2VGdKSkxaZllZeXlNcGEwNkxDbGNPWm43MkJPeC1wQmtrWnhsZWVNWEo5LVNtVDlLS0xvZ0ItRU9qalNnU0h3M2pVemY1THEwUkpkTzV1UmNxV0NHTFVGeVlncUhDRVRKQjZQY3dQQVpJMEw0cEZhVzhxV2owVUE?oc=5",
+    "title": "Tiga lelaki ditahan kes pecah rumah, curi kenderaan di Kuching"
+   }
+  ]
  },
  {
   "type": "scam",
@@ -13512,6 +13526,155 @@
   "area": "Majlis Bandaraya Ipoh, Kinta",
   "lat": 4.5987,
   "lng": 101.09,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Suami isteri Rohingya antara lima Geng Iman Hussain ditahan kes samun, bunuh warga emas",
+  "link": "https://www.sinarharian.com.my/article/809518/berita/semasa/suami-isteri-rohingya-antara-lima-geng-iman-hussain-ditahan-kes-samun-bunuh-warga-emas",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T08:19:00.000Z",
+  "place": "Pagoh",
+  "area": "Pagoh, Muar",
+  "lat": 2.1495,
+  "lng": 102.7715,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451527/suami-isteri-antara-5-ditahan-kes-samun-bunuh-di-pagoh",
+    "title": "Suami isteri antara 5 ditahan kes samun, bunuh di Pagoh"
+   },
+   {
+    "outlet": "NST Online",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEMxN2wwWHlMRXZpVzRkVzJLYmliR2gwcHp6aWVFQ2MwSU9oX29NWl9QNll0UWZ6c1huODNhemN3OC1wR1ZKcHlsYzJIRURZTEhiVk9rN21DS1lvMHRHX2JleTNqWUoydmpHVHVJMFpEcE5KeUxYeXlxd1VSdHZTN3haWnVyaVpkaERpU044RGE5dFZSalZCYzZKRGtmVjBVRnlFRFNKVzEyV2RzdGk3T1FaNUlEY29yNFIzZVp3TVZ6U29s0gG3AUFVX3lxTFBieDNNcUV4QUVrSC05Nzd5UGh5bjIybjhobDdiRi1qS3d4MU1MbVkxbkdoWmRUMVM3NkZoX0tDV184bjZjU3FkSm54Vy1hZE1RbjVPdDdCMUhLU0VQclMyMG01UmZNMG5SSGVuQnFtNWpVX2JKdXU5M0pLS0RFVTJuLXhYXzViOW4xQ1NEYVg0MklabGRtc3h1Y1oySEtwZmZJdUZFSGtINUZxSXl4X2VwV0ZpMHFiaw?oc=5",
+    "title": "5 Rohingya arrested over robbery, murder of elderly woman in Pagoh"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Lelaki ditahan, 35 bungkusan daun ketum bernilai RM18,500 dirampas",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451529/lelaki-ditahan-35-bungkusan-daun-ketum-bernilai-rm18500-dirampas",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T08:07:31.000Z",
+  "place": "Padang Besar",
+  "area": "Padang Besar, Perlis",
+  "lat": 6.6599,
+  "lng": 100.3165,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Man arrested after allegedly harassing family in road-rage incident",
+  "link": "https://www.sarawaktribune.com/man-arrested-after-allegedly-harassing-family-in-road-rage-incident/",
+  "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T08:06:55.000Z",
+  "place": "Miri",
+  "area": "Miri, Bahagian Miri",
+  "lat": 4.394,
+  "lng": 113.988,
+  "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Tiga lelaki ditahan disyaki pecah rumah, curi kenderaan",
+  "link": "https://www.tvsarawak.my/2026/12/21/tiga-lelaki-ditahan-disyaki-pecah-rumah-curi-kenderaan/",
+  "outlet": "Saluran 122",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T07:28:00.000Z",
+  "place": "Lorong Setia Raja",
+  "area": "Lorong Song 1B, Kampung Stampin",
+  "lat": 1.5126,
+  "lng": 110.372,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+    "link": "https://www.sarawaktribune.com/trio-with-36-previous-records-detained-over-housebreaking-vehicle-theft/",
+    "title": "Trio with 36 previous records detained over housebreaking, vehicle theft"
+   },
+   {
+    "outlet": "Dayak Daily",
+    "link": "https://dayakdaily.com/three-men-arrested-over-housebreaking-vehicle-theft-in-lorong-setia-raja/",
+    "title": "Three men arrested over housebreaking, vehicle theft in Lorong Setia Raja"
+   }
+  ]
+ },
+ {
+  "type": "robbery",
+  "title": "Suspek menyamar pelanggan sebelum rompak kedai emas, kerugian RM14.1 juta - Polis",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1451488/suspek-menyamar-pelanggan-sebelum-rompak-kedai-emas-kerugian-rm141-juta-polis",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T06:45:26.000Z",
+  "place": "Seremban, Negeri Sembilan",
+  "area": "Seremban, Negeri Sembilan",
+  "lat": 2.7231,
+  "lng": 101.9401,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/ketua-geng-rompak-kedai-emas-antara-sembilan-ditahan/",
+    "title": "Ketua geng rompak kedai emas antara sembilan ditahan"
+   },
+   {
+    "outlet": "The Sun Malaysia",
+    "link": "https://thesun.my/news/malaysia-news/crime/nine-held-12-9kg-of-jewellery-seized-in-gold-shop-robbery/",
+    "title": "Nine held, 12.9kg of jewellery seized in gold shop robbery"
+   },
+   {
+    "outlet": "NST Online",
+    "link": "https://www.nst.com.my/news/nation/2026/12/1603384/updated-gang-disguised-customers-study-security-rm141m-goldsmith-heist",
+    "title": "[UPDATED] Police arrest nine, including woman, over RM14.1mil gold shop robbery"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/21/police-bust-seremban-gold-shop-robbery-syndicate-recover-rm58m-in-jewellery/247992",
+    "title": "Police bust Seremban gold shop robbery syndicate, recover RM5.8m in jewellery"
+   },
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/21/sindiket-rompak-intip-kedai-emas-sebulan-menyamar-pelanggan/",
+    "title": "Sindiket rompak intip kedai emas sebulan, menyamar pelanggan"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Man fails to set aside obscene videos charge",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/man-fails-to-set-aside-obscene-videos-charge",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T05:45:48.000Z",
+  "place": "Chow Kit",
+  "area": "Chow Kit, Kampung Bharu",
+  "lat": 3.1652,
+  "lng": 101.6988,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Nine arrested over RM14.1m gold shop heist in Seremban",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeFdaZ25USjlHeEFQcTA1eEFPNHZqRERxZktNdC04M193RDR6WS1rMm8wUFdra1MzaXA1cnA5MjhkSzNpMU5TYVY3UVNYZFRqc3ZmVnowTzVnaHlvZ3hKdExSV05EM29adXEwMFZNVHFZN0tfS0JrMDktNWZMenNUWklBdVAtTktKZWFmOEJLZkR5UFdFTTB6V19udlBtVGFnMHc?oc=5",
+  "outlet": "The Vibes",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T05:31:00.000Z",
+  "place": "Seremban",
+  "area": "Seremban, Negeri Sembilan",
+  "lat": 2.7231,
+  "lng": 101.9401,
   "precision": "area"
  }
 ]
