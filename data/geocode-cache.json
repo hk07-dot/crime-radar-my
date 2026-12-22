@@ -4947,5 +4947,12 @@
   "lng": 100.3353,
   "label": "Lorong Carnarvon, Jeti Baru",
   "kind": "residential"
+ },
+ "area4:taman nusaputra timur, puchong": null,
+ "area4:taman nusaputra timur": {
+  "lat": 2.9385,
+  "lng": 101.6249,
+  "label": "Taman Nusaputra Timur, Sepang",
+  "kind": "neighbourhood"
  }
 }

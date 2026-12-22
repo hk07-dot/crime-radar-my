@@ -13699,7 +13699,14 @@
   "area": "Bandar Bukit Puchong 2, Kampung Pulau Meranti",
   "lat": 2.972,
   "lng": 101.6226,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+    "link": "https://www.sarawaktribune.com/cosmetics-entrepreneur-personal-assistant-charged-with-housemates-murder/",
+    "title": "Cosmetics entrepreneur, personal assistant charged with housemate’s murder"
+   }
+  ]
  },
  {
   "type": "scam",
@@ -13719,6 +13726,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/22/gold-shop-chain-founder-believed-held-at-klia-taken-to-bukit-amans-amla-office-over-investment-scam-probe/248096",
     "title": "Gold shop chain founder believed held at KLIA, taken to Bukit Aman’s AMLA office over investment scam probe"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/22/gold-investment-scam-probe-chains-founder-held-at-klia-remanded/248131",
+    "title": "Gold investment scam probe: Chain’s founder held at KLIA, remanded"
    }
   ]
  },
@@ -13740,6 +13752,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/809643/berita/semasa/sindiket-dadah-guna-aset-tudm-kediaman-individu-buruan-diserbu-2-kenderaan-disita",
     "title": "Sindiket dadah guna aset TUDM: Kediaman individu buruan diserbu, 2 kenderaan disita"
+   },
+   {
+    "outlet": "Malaysiakini BM",
+    "link": "https://www.malaysiakini.com/news/917011-sindiket-dadah-rm156-juta-guna-aset-tudm-polis-serbu-rumah-di-tawau",
+    "title": "Sindiket dadah RM156 juta guna aset TUDM: Polis serbu rumah di Tawau"
    }
   ]
  },
@@ -13755,7 +13772,14 @@
   "area": "Jalan NPT 7/1I, Taman Nusaputra Timur",
   "lat": 2.9384,
   "lng": 101.6246,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/ex-transgender-pageant-contestant-assistant-charged-with-murder",
+    "title": "Ex-transgender pageant contestant, assistant charged with murder"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -13775,6 +13799,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/809628/berita/semasa/langgar-lari-ibu-dan-anak-pemandu-bas-ditahan",
     "title": "Langgar lari ibu dan anak, pemandu bas ditahan"
+   },
+   {
+    "outlet": "Harian Metro Mutakhir",
+    "link": "https://www.hmetro.com.my/mutakhir/2026/12/1452021/teknologi-smart-cctv-bawa-kepada-penahanan-suspek-langgar-lari",
+    "title": "Teknologi Smart CCTV bawa kepada penahanan suspek langgar lari"
    }
   ]
  },
