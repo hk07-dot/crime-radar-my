@@ -4954,5 +4954,24 @@
   "lng": 101.6249,
   "label": "Taman Nusaputra Timur, Sepang",
   "kind": "neighbourhood"
- }
+ },
+ "area4:taman nusaputra timur, puchong, sepang": null,
+ "area4:taman nusaputra timur, sepang": {
+  "lat": 2.9385,
+  "lng": 101.6249,
+  "label": "Taman Nusaputra Timur, Sepang",
+  "kind": "neighbourhood"
+ },
+ "area4:lebuh carnavon, george town": null,
+ "area4:lebuh carnavon": null,
+ "area4:no 88, lorong carnavon, george town": null,
+ "area4:no 88, lorong carnavon": null,
+ "area4:no 88, george town": {
+  "lat": 5.4189,
+  "lng": 100.3276,
+  "label": "No. 88, Jalan Burma",
+  "kind": "place"
+ },
+ "area4:threads, kuala lumpur": null,
+ "area4:ingrasys technology": null
 }

@@ -13299,6 +13299,11 @@
     "outlet": "Malaysiakini BM",
     "link": "https://www.malaysiakini.com/news/916984-reman-devid-udin-disambung-enam-hari",
     "title": "Reman Devid Udin disambung enam hari"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809456/berita/semasa/reman-devid-udin-akan-disambung---jsjn",
+    "title": "Reman Devid Udin akan disambung - JSJN"
    }
   ]
  },
@@ -13757,6 +13762,11 @@
     "outlet": "Malaysiakini BM",
     "link": "https://www.malaysiakini.com/news/917011-sindiket-dadah-rm156-juta-guna-aset-tudm-polis-serbu-rumah-di-tawau",
     "title": "Sindiket dadah RM156 juta guna aset TUDM: Polis serbu rumah di Tawau"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/22/bukit-aman-more-raids-possible-after-tawau-swoop-on-syndicate-accused-of-smuggling-drugs-through-rmaf-bases/248114",
+    "title": "Bukit Aman: More raids possible after Tawau swoop on syndicate accused of smuggling drugs through RMAF bases"
    }
   ]
  },
@@ -13778,6 +13788,16 @@
     "outlet": "Free Malaysia Today",
     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/ex-transgender-pageant-contestant-assistant-charged-with-murder",
     "title": "Ex-transgender pageant contestant, assistant charged with murder"
+   },
+   {
+    "outlet": "Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNHY5NUxRTTA1amExbkNFemtyZ0hqSE1VWTVYQzJsUVQyT0NIaTJTdzlocTRCOXBZTkpUaEF4Y1lpMjVuTGxxX3pBX1RuelAwNlJKWmczTWF5NUNETW1jekstMXdlb2hfeWtuX18xV08tMG1qSFBkMDkzY0ZHX2F1UkQzeUtGcHZ2R1A4ZWFnVDV4Nnl3bE1hT2xuMjFtS0lVOUl6TDRvNUc3Y0ZZOGN4WU1uQlg3akVBMldLd2l3MDZUZ1YwSnJ0NlR0andhR3UwLW9xWnoyaW9VY0lJ?oc=5",
+    "title": "Transgender Eva Foster, Pembantu Didakwa Bunuh Lelak #MGFlash Seorang transgender dikenali sebagai Eva Foster dan pembantu peribadinya dihadapkan ke Mahkamah Majistret Sepang atas tuduhan membunuh seorang lelaki di Taman Nusaputra Timur, Puchong, dua minggu lalu. #malaysiagazette #Mahkamah #Transgender #EvaFoster"
+   },
+   {
+    "outlet": "NST Online",
+    "link": "https://www.nst.com.my/news/nation/2026/12/1604097/former-transgender-beauty-pageant-contestant-assistant-charged",
+    "title": "Former transgender beauty pageant contestant, assistant charged with housemate's murder [WATCH]"
    }
   ]
  },
@@ -13867,7 +13887,40 @@
     "outlet": "Malaysiakini BM",
     "link": "https://www.malaysiakini.com/news/916981-bapa-maut-dipukul-anak-didakwa-membunuh",
     "title": "Bapa maut dipukul, anak didakwa membunuh"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809610/berita/semasa/video-anak-didakwa-bunuh-bapa-kandung",
+    "title": "[VIDEO] Anak didakwa bunuh bapa kandung"
    }
   ]
+ },
+ {
+  "type": "murder",
+  "title": "Samun, Bunuh Warga Emas: 5 Warga Rohingya Ditahan",
+  "link": "https://newswav.com/article/samun-bunuh-warga-emas-5-warga-rohingya-ditahan-A2612_t4K1FO",
+  "outlet": "Newswav",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T12:20:00.000Z",
+  "place": "Muar",
+  "area": "Muar, Johor",
+  "lat": 2.05,
+  "lng": 102.5667,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Lelaki ada rekod dadah ditahan dalam Ops Tapis Khas",
+  "link": "https://utusansarawak.com.my/lelaki-ada-rekod-dadah-ditahan-dalam-ops-tapis-khas/",
+  "outlet": "https://utusansarawak.com.my/",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-21T03:07:49.000Z",
+  "place": "Bintangor",
+  "area": "Bintangor, Meradong",
+  "lat": 2.1684,
+  "lng": 111.636,
+  "precision": "town"
  }
 ]
