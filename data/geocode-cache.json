@@ -4920,5 +4920,32 @@
  "area4:kishanganj, bihar": null,
  "area4:kishanganj, patna": null,
  "area4:kishanganj": null,
- "area4:jalan sultan azlan shah, threads": null
+ "area4:jalan sultan azlan shah, threads": null,
+ "area4:jalan tun razak, sepang": null,
+ "area4:jalan tun razak, lapangan terbang antarabangsa kuala lumpur": null,
+ "area4:sepang, petaling jaya": null,
+ "area4:jalan npt, puchong": {
+  "lat": 2.9384,
+  "lng": 101.6246,
+  "label": "Jalan NPT 7/1I, Taman Nusaputra Timur",
+  "kind": "residential"
+ },
+ "area4:menara kpj": null,
+ "area4:kluang, kulai": null,
+ "area4:kilometer 35, jalan johor, kulai": null,
+ "area4:kilometer 35, jalan johor": null,
+ "area4:kilometer 35, kulai": null,
+ "area4:kilometer 35": null,
+ "area4:jinjang, kuala lumpur": {
+  "lat": 3.2113,
+  "lng": 101.6583,
+  "label": "Jinjang, Kepong",
+  "kind": "suburb"
+ },
+ "area4:lorong carnarvon, george town": {
+  "lat": 5.4144,
+  "lng": 100.3353,
+  "label": "Lorong Carnarvon, Jeti Baru",
+  "kind": "residential"
+ }
 }

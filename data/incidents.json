@@ -13293,7 +13293,14 @@
   "area": "Shah Alam, Petaling",
   "lat": 3.0739,
   "lng": 101.5185,
-  "precision": "town"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malaysiakini BM",
+    "link": "https://www.malaysiakini.com/news/916984-reman-devid-udin-disambung-enam-hari",
+    "title": "Reman Devid Udin disambung enam hari"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -13592,6 +13599,21 @@
     "outlet": "Astro Awani",
     "link": "https://www.astroawani.com/berita-malaysia/polis-kesan-suspek-baling-batu-ke-arah-cermin-kedai-di-ibu-negara",
     "title": "Polis kesan suspek baling batu ke arah cermin kedai di ibu negara"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/utama/2026/12/1451827/pengasas-kedai-emas-disyaki-tawar-skim-pelaburan-emas-direman",
+    "title": "Pengasas kedai emas disyaki tawar skim pelaburan emas direman"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/pengasas-rangkaian-kedai-emas-direman-enam-hari-A2612_ZK0lRA",
+    "title": "Pengasas rangkaian kedai emas direman enam hari"
+   },
+   {
+    "outlet": "One Tiger Arena",
+    "link": "https://onetiger.com/cermin-kedai-rosak-dibaling-batu-polis-buru-suspek/",
+    "title": "Cermin Kedai Rosak Dibaling Batu Polis Buru Suspek"
    }
   ]
  },
@@ -13664,5 +13686,159 @@
   "lat": 4.2435,
   "lng": 117.8853,
   "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Cosmetics entrepreneur, personal assistant charged with murdering housemate in Puchong",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/22/cosmetics-entrepreneur-personal-assistant-charged-with-murdering-housemate-in-puchong/248106",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T07:27:00.000Z",
+  "place": "Puchong, Sepang",
+  "area": "Bandar Bukit Puchong 2, Kampung Pulau Meranti",
+  "lat": 2.972,
+  "lng": 101.6226,
+  "precision": "area"
+ },
+ {
+  "type": "scam",
+  "title": "Pengasas rangkaian kedai emas ditahan sebaik tiba di KLIA",
+  "link": "https://www.utusan.com.my/nasional/2026/12/pengasas-rangkaian-kedai-emas-ditahan-sebaik-tiba-di-klia/?utm_source=rss&utm_medium=rss&utm_campaign=pengasas-rangkaian-kedai-emas-ditahan-sebaik-tiba-di-klia",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T06:49:13.000Z",
+  "place": "Sepang",
+  "area": "Sepang, Selangor",
+  "lat": 2.8009,
+  "lng": 101.7094,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/22/gold-shop-chain-founder-believed-held-at-klia-taken-to-bukit-amans-amla-office-over-investment-scam-probe/248096",
+    "title": "Gold shop chain founder believed held at KLIA, taken to Bukit Aman’s AMLA office over investment scam probe"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Sindiket dadah guna aset TUDM: Polis serbu kediaman individu di Tawau",
+  "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451873/sindiket-dadah-guna-aset-tudm-polis-serbu-kediaman-individu-di-tawau",
+  "outlet": "Harian Metro Mutakhir",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T06:22:33.000Z",
+  "place": "Tawau",
+  "area": "Tawau, Bahagian Tawau",
+  "lat": 4.2435,
+  "lng": 117.8853,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809643/berita/semasa/sindiket-dadah-guna-aset-tudm-kediaman-individu-buruan-diserbu-2-kenderaan-disita",
+    "title": "Sindiket dadah guna aset TUDM: Kediaman individu buruan diserbu, 2 kenderaan disita"
+   }
+  ]
+ },
+ {
+  "type": "murder",
+  "title": "Pengusaha kosmetik, pembantu peribadi didakwa bunuh rakan serumah.",
+  "link": "https://www.utusan.com.my/nasional/2026/12/pengusaha-kosmetik-pembantu-peribadi-didakwa-bunuh-rakan-serumah/?utm_source=rss&utm_medium=rss&utm_campaign=pengusaha-kosmetik-pembantu-peribadi-didakwa-bunuh-rakan-serumah",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T06:09:28.000Z",
+  "place": "Jalan NPT, Puchong",
+  "area": "Jalan NPT 7/1I, Taman Nusaputra Timur",
+  "lat": 2.9384,
+  "lng": 101.6246,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Suspek langgar lari direman empat hari",
+  "link": "https://www.kosmo.com.my/2026/12/22/suspek-langgar-lari-direman-empat-hari/?utm_source=rss&utm_medium=rss&utm_campaign=suspek-langgar-lari-direman-empat-hari",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T05:47:41.000Z",
+  "place": "Kulai",
+  "area": "Kulai, Johor",
+  "lat": 1.6667,
+  "lng": 103.6,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809628/berita/semasa/langgar-lari-ibu-dan-anak-pemandu-bas-ditahan",
+    "title": "Langgar lari ibu dan anak, pemandu bas ditahan"
+   }
+  ]
+ },
+ {
+  "type": "murder",
+  "title": "Police nab bus driver after four-day hunt over Kulai crash that killed mother and injured toddler",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/22/police-nab-bus-driver-after-four-day-hunt-over-kulai-crash-that-killed-mother-and-injured-toddler/248090",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T05:05:00.000Z",
+  "place": "Kulai",
+  "area": "Kulai, Johor",
+  "lat": 1.6667,
+  "lng": 103.6,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Suspek utama kes skim pelaburan emas akhirnya dicekup",
+  "link": "https://www.sinarharian.com.my/article/809629/berita/semasa/suspek-utama-kes-skim-pelaburan-emas-akhirnya-dicekup",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T04:42:00.000Z",
+  "place": "Jinjang, Kuala Lumpur",
+  "area": "Jinjang, Kepong",
+  "lat": 3.2113,
+  "lng": 101.6583,
+  "precision": "area"
+ },
+ {
+  "type": "kidnap",
+  "title": "Lelaki cuba culik remaja perempuan di hospital disambung reman",
+  "link": "https://www.sinarharian.com.my/article/809624/berita/semasa/lelaki-cuba-culik-remaja-perempuan-di-hospital-disambung-reman",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T04:32:00.000Z",
+  "place": "Ipoh",
+  "area": "Majlis Bandaraya Ipoh, Kinta",
+  "lat": 4.5987,
+  "lng": 101.09,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Penang man accused of beating father to death now charged with murder",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/22/penang-man-accused-of-beating-father-to-death-now-charged-with-murder/248082",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-22T04:20:00.000Z",
+  "place": "Lorong Carnarvon, George Town",
+  "area": "Lorong Carnarvon, Jeti Baru",
+  "lat": 5.4144,
+  "lng": 100.3353,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malaysiakini BM",
+    "link": "https://www.malaysiakini.com/news/916981-bapa-maut-dipukul-anak-didakwa-membunuh",
+    "title": "Bapa maut dipukul, anak didakwa membunuh"
+   }
+  ]
  }
 ]
