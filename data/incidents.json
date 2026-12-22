@@ -284,111 +284,6 @@
  },
  {
   "type": "robbery",
-  "title": "Polis tumpas empat kumpulan terlibat samun dan curi kabel ECRL, TM",
-  "link": "https://www.astroawani.com/berita-malaysia/polis-tumpas-empat-kumpulan-terlibat-samun-dan-curi-kabel-ecrl-tm",
-  "outlet": "Astro Awani",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-20T07:00:00.000Z",
-  "place": "Temerloh, Mentakab",
-  "area": "Mentakab, Temerloh",
-  "lat": 3.4865,
-  "lng": 102.3515,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Free Malaysia Today",
-    "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/10/19/4-geng-samun-curi-kabel-ecrl-tm-tumpas-babit-kerugian-rm75-000",
-    "title": "4 geng samun, curi kabel ECRL, TM tumpas babit kerugian RM75,000"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "Geng Aying tumpas, lapan rangka motosikal dicuri dirampas",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1425909/geng-aying-tumpas-lapan-rangka-motosikal-dicuri-dirampas?source=widget",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-20T07:00:00.000Z",
-  "place": "Kajang, Selangor",
-  "area": "Majlis Perbandaran Kajang, Hulu Langat",
-  "lat": 2.9948,
-  "lng": 101.7897,
-  "precision": "area"
- },
- {
-  "type": "break_in",
-  "title": "Belum sempat pecah rumah, perompak lari disergah CCTV",
-  "link": "https://www.sinarharian.com.my/article/801141/berita/semasa/belum-sempat-pecah-rumah-perompak-lari-disergah-cctv",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-20T07:00:00.000Z",
-  "place": "Kota Tinggi",
-  "area": "Kota Tinggi, Johor",
-  "lat": 1.7337,
-  "lng": 103.9007,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "MalaysiaGazette",
-    "link": "https://malaysiagazette.com/2026/10/20/geng-pecah-rumah-bertempiaran-lari-disergah-menerusi-cctv/",
-    "title": "Geng pecah rumah bertempiaran lari disergah menerusi CCTV"
-   }
-  ]
- },
- {
-  "type": "break_in",
-  "title": "Remaja didakwa pecah masuk kedai, curi rokok",
-  "link": "https://www.beritaharian.sg/singapura/kes-pecah-masuk-kedai-di-bukit-merah-2-remaja-akan-didakwa",
-  "outlet": "www.beritaharian.sg",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-20T07:00:00.000Z",
-  "place": "Bukit Merah",
-  "area": "Bukit Merah, Majlis Bandaraya Ipoh",
-  "lat": 4.5524,
-  "lng": 101.0409,
-  "precision": "area"
- },
- {
-  "type": "break_in",
-  "title": "Suspek yang ditahan berhubung kes perbuatan tidak senonoh terhadap seekor kucing di Pasir Puteh, Kelantan rupanya mempunyai tiga rekod jenayah lampau, antaranya kes dadah dan pecah rumah. Ketua Polis Kelantan, Datuk Mohd Yusoff Mamat menge",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuRlljZU9EMDUyQzFPZVRoVlR3MWJHbTJqakZ5bUNacjUxWkhsVjhjaWJMc3BydmtkbkZMbnRWZ0YzaTE5MC05a01UaldEbXZ3cmc?oc=5",
-  "outlet": "Instagram",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-20T07:00:00.000Z",
-  "place": "Pasir Puteh, Kelantan",
-  "area": "ڤاسير ڤوتيه / Pasir Puteh, Kelantan",
-  "lat": 5.8346,
-  "lng": 102.383,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Dua lelaki ditahan disyaki curi rim kereta, kabel di Matang",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzdJMWlNalFZRWdCU19zdGY2SW14ZVhIdWp5cGszOFBRcE9Ddm1oUE1wSUtKN1p4MUFRWjVCcnE2Mkg4QUkyUVFlNFBaYjNIcGNPb2pSTnh2RVc3SzVvMG5wVnBnOFJwclBYNGRfaTJBNGhqMWVLVVhiZERtUUs5emwwRTM2ZUdjcFMwaVhGbWhCRUNQY0FyVG9mUQ?oc=5",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-20T07:00:00.000Z",
-  "place": "Matang",
-  "area": "Matang, Larut",
-  "lat": 4.8201,
-  "lng": 100.6719,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "https://utusansarawak.com.my/",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3ZTSVJrUGg5R3UzaXJHaWs3QkV0eFhzbU0tcDd3b2tRZV9McWg1My1OejA5Z092REdBYnFoeHlJSjE4NVNGVlc2QlRqTk5laTQ3ZE10VDJ5Q0Y4LW1hUlBHbVZpd0V2ZElTVnhGa09SM0NvWW9LcUh2Tk9rdnVydTNFMXhHX0dyTlNFRTVZU01JclBmUFhKYTdnUGdSNFo4Q3c?oc=5",
-    "title": "Dua lelaki ditahan disyaki terlibat dalam kes curi rim, kabel di Matang"
-   }
-  ]
- },
- {
-  "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
   "outlet": "https://utusansarawak.com.my/",
@@ -3781,20 +3676,6 @@
   "area": "Jalan Dewan Kuarters KLIA, Kompleks KLIA",
   "lat": 2.7696,
   "lng": 101.7636,
-  "precision": "area"
- },
- {
-  "type": "drugs",
-  "title": "Lelaki tular lakukan perbuatan tidak senonoh terhadap kucing ada rekod dadah",
-  "link": "https://www.utusan.com.my/nasional/2026/10/lelaki-tular-lakukan-perbuatan-tidak-senonoh-terhadap-kucing-ada-rekod-dadah/",
-  "outlet": "Utusan Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-20T07:00:00.000Z",
-  "place": "Selising, Pasir Puteh",
-  "area": "Selising, ڤاسير ڤوتيه / Pasir Puteh",
-  "lat": 5.8949,
-  "lng": 102.3338,
   "precision": "area"
  },
  {
@@ -13220,7 +13101,14 @@
   "area": "Petaling Jaya, Petaling",
   "lat": 3.0989,
   "lng": 101.6454,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/jenayah/2026/12/infrastruktur-maju-sempadan-luas-jadi-laluan-sindiket-dadah/?utm_source=rss&utm_medium=rss&utm_campaign=infrastruktur-maju-sempadan-luas-jadi-laluan-sindiket-dadah",
+    "title": "Infrastruktur maju, sempadan luas jadi laluan sindiket dadah"
+   }
+  ]
  },
  {
   "type": "theft",
@@ -13245,6 +13133,11 @@
     "outlet": "Dayak Daily",
     "link": "https://dayakdaily.com/banking-system-safe-no-theft-of-savings-due-to-cyberattacks-comms-minister/",
     "title": "Banking system safe, no theft of savings due to cyberattacks — Comms Minister"
+   },
+   {
+    "outlet": "Portal Berita RTM",
+    "link": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kecurian-kabel-ecrl-boleh-undang-maut/",
+    "title": "Kecurian kabel ECRL boleh undang maut"
    }
   ]
  },
@@ -13556,6 +13449,16 @@
     "outlet": "Harian Metro Mutakhir",
     "link": "https://www.hmetro.com.my/mutakhir/2026/12/1451614/samun-bunuh-di-pagoh-5-geng-hussain-etnik-rohingya-didakwa-esok",
     "title": "Samun, bunuh di Pagoh: 5 'Geng Hussain' etnik Rohingya didakwa esok"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pN2thZGgyZmJGY3lmR1ViQkxtNTU1ZEs4bG9kM2NhQXo0ZmVHNmQ1WkNiUnN3RG5QOEVBZ1VLeUpTTWdxb09QZWF5Ty16c0FHSWZYODF5blBxSXJVQVE?oc=5",
+    "title": "Samun, bunuh di Pagoh: 5 'Geng Hussain' etnik Rohingya didakwa esok"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809518/berita/semasa/video-samun-bunuh-warga-emas-suami-isteri-rohingya-antara-lima-geng-iman-hussain-ditahan",
+    "title": "[VIDEO] Samun, bunuh warga emas: Suami isteri Rohingya antara lima Geng Iman Hussain ditahan"
    }
   ]
  },
@@ -13585,7 +13488,14 @@
   "area": "Miri, Bahagian Miri",
   "lat": 4.394,
   "lng": 113.988,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/lelaki-24-tahun-ditahan-selepas-tunjuk-isyarat-lucah-pandu-melulu/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-24-tahun-ditahan-selepas-tunjuk-isyarat-lucah-pandu-melulu",
+    "title": "Lelaki 24 tahun ditahan selepas tunjuk isyarat lucah, pandu melulu"
+   }
+  ]
  },
  {
   "type": "break_in",
@@ -13609,6 +13519,11 @@
    {
     "outlet": "Dayak Daily",
     "link": "https://dayakdaily.com/three-men-arrested-over-housebreaking-vehicle-theft-in-lorong-setia-raja/",
+    "title": "Three men arrested over housebreaking, vehicle theft in Lorong Setia Raja"
+   },
+   {
+    "outlet": "DayakDaily",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObFg5UFN6ZklFOGNHN0thNFV1bHpESGZyeEUxQjdIS2Fra3pPSnBfLUJoYkN4bzhtWGZZQkQ0Q0E0emZ6NC1MUFB6eWxBaG9nV0wtcTk3UkJyT2gzWkJfSHpvZ00xTVpCdHJJWTdXZ0EtMVo1X0pfdUxwUmVEa2RJem5mX2JDWEs1TmFsLV9FSXFOcG1oYkdCcUVHT1c?oc=5",
     "title": "Three men arrested over housebreaking, vehicle theft in Lorong Setia Raja"
    }
   ]
@@ -13671,6 +13586,11 @@
    {
     "outlet": "Newswav",
     "link": "https://newswav.com/article/polis-kesan-suspek-baling-batu-ke-arah-cermin-kedai-di-ibu-negara-A2612_HpqgN4",
+    "title": "Polis kesan suspek baling batu ke arah cermin kedai di ibu negara"
+   },
+   {
+    "outlet": "Astro Awani",
+    "link": "https://www.astroawani.com/berita-malaysia/polis-kesan-suspek-baling-batu-ke-arah-cermin-kedai-di-ibu-negara",
     "title": "Polis kesan suspek baling batu ke arah cermin kedai di ibu negara"
    }
   ]
