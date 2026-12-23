@@ -4986,5 +4986,36 @@
   "label": "Prerumahan Kastam Pujut 2 Miri, Pujut",
   "kind": "residential"
  },
- "area4:afghan": null
+ "area4:afghan": null,
+ "area4:marang, setiu, kuala terengganu": null,
+ "area4:marang, setiu": null,
+ "area4:marang, kuala terengganu": null,
+ "area4:kompl, ipoh": null,
+ "area4:kompl": null,
+ "area4:jalan masjid, tawau": null,
+ "area4:jalan masjid": {
+  "lat": 3.0887,
+  "lng": 101.6512,
+  "label": "Jalan Masjid 3/69, Seksyen 3",
+  "kind": "residential"
+ },
+ "area4:daro": {
+  "lat": 2.514,
+  "lng": 111.4323,
+  "label": "Daro, Bahagian Mukah",
+  "kind": "town"
+ },
+ "area4:bemban, jasin": {
+  "lat": 2.2661,
+  "lng": 102.3768,
+  "label": "Bemban, Jasin",
+  "kind": "suburb"
+ },
+ "area4:jalan pujut, miri": null,
+ "area4:jalan pujut": {
+  "lat": 4.4342,
+  "lng": 114.0182,
+  "label": "Jalan Dedalu, Pujut",
+  "kind": "residential"
+ }
 }
