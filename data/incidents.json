@@ -13917,7 +13917,14 @@
   "area": "Bau, Bahagian Kuching",
   "lat": 1.4179,
   "lng": 110.1553,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "https://utusansarawak.com.my/",
+    "link": "https://utusansarawak.com.my/polis-bau-siasat-kes-curi-kabel-telekomunikasi-rumah-dirobohkan-tanpa-kebenaran/",
+    "title": "Polis Bau siasat kes curi kabel telekomunikasi, rumah dirobohkan tanpa kebenaran"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -13959,7 +13966,14 @@
   "area": "Kuala Terengganu, Terengganu",
   "lat": 5.3296,
   "lng": 103.1383,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809796/berita/semasa/polis-terengganu-temukan-46-3kg-bunga-ganja-di-pesisir-pantai-tiga-daerah",
+    "title": "Polis Terengganu temukan 46.3kg bunga ganja di pesisir pantai tiga daerah"
+   }
+  ]
  },
  {
   "type": "break_in",
@@ -13973,7 +13987,14 @@
   "area": "Tawau, Bahagian Tawau",
   "lat": 4.2435,
   "lng": 117.8853,
-  "precision": "town"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sayang Sabah",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUTkwVklWTl8zSGd6U2d3LXNiQVVlbFR4WWd2dEZTc0RBV3p5MzRKOXZlTnIzZmF1WDh1dXdJaVpEZFlsVVJqTGwwVm80RmcxUHJDOHo3alZzSWJQYzd3YVQ0NlkwSlQzejg1cENYdjhJa1M1WEI3allBVDRqMlVkZ3RXek1YMWRQQnIyYkdSbldPMDdmWWxBVzBsc3dXa084VktBMFU4VTU1WXFNT0tYcXNocHE0eTMwRG5hUmQ5cXZpN3IxS2tEWnBESU1Bc2k5YUZhaQ?oc=5",
+    "title": "Kerambit di pinggang, dua pemutar skru antara barang ditemukan pada suspek pecah rumah di Tawau"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -14016,5 +14037,64 @@
   "lat": 2.8009,
   "lng": 101.7094,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Dua Anggota Polis Ditahan Disyaki Edar Syabu",
+  "link": "https://newswav.com/article/dua-anggota-polis-ditahan-disyaki-edar-syabu-A2612_KhxZB3",
+  "outlet": "Newswav",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-23T14:25:45.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/23/2-cops-nabbed-over-1kg-meth-seizure",
+    "title": "2 cops nabbed over 1kg meth seizure"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809808/berita/semasa/dua-anggota-polis-ditahan-kira-kira-1kg-syabu-dirampas",
+    "title": "Dua anggota polis ditahan, kira-kira 1kg syabu dirampas"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/809790/berita/semasa/video-jangan-label-sindiket-tudm-ndash-khaled-nordin",
+    "title": "[VIDEO] Jangan label 'sindiket TUDM' – Khaled Nordin"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Dua anggota polis disyaki edar 1kg syabu",
+  "link": "https://www.kosmo.com.my/2026/12/23/dua-anggota-polis-disyaki-edar-1kg-syabu/?utm_source=rss&utm_medium=rss&utm_campaign=dua-anggota-polis-disyaki-edar-1kg-syabu",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-23T13:12:06.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "area"
+ },
+ {
+  "type": "break_in",
+  "title": "Dua lelaki didakwa pecah rumah di Igan",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWGJEeGk2SFhYNGltbVB4Y2VvSW9PdHFjVmVKZlluaFhJNEY2dzBZY0Z3TTJBVHpYdUV5bmg1d29QUVN2ZFFqTEZxWEpxTURFVjlucE5LRGF1Y2dIamU1ejZtQWRSdS12V0NaelQ4TzMxd2gxTUU0OHdsaGtPWTY1MA?oc=5",
+  "outlet": "Saluran 122",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-23T10:07:00.000Z",
+  "place": "Igan",
+  "area": "Igan, Matu",
+  "lat": 2.8213,
+  "lng": 111.7063,
+  "precision": "area"
  }
 ]

@@ -5017,5 +5017,17 @@
   "lng": 114.0182,
   "label": "Jalan Dedalu, Pujut",
   "kind": "residential"
- }
+ },
+ "area4:jalan jambusan, bau": null,
+ "area4:petaling jaya, kuala lumpur": null,
+ "area4:lembah klang, kuala lumpur": null,
+ "area4:cobham, surrey": null,
+ "area4:cobham": null,
+ "area4:igan": {
+  "lat": 2.8213,
+  "lng": 111.7063,
+  "label": "Igan, Matu",
+  "kind": "town"
+ },
+ "area4:reykjavik": null
 }
