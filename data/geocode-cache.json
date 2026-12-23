@@ -4973,5 +4973,18 @@
   "kind": "place"
  },
  "area4:threads, kuala lumpur": null,
- "area4:ingrasys technology": null
+ "area4:ingrasys technology": null,
+ "area4:bau, kuching": {
+  "lat": 1.4179,
+  "lng": 110.1553,
+  "label": "Bau, Bahagian Kuching",
+  "kind": "town"
+ },
+ "area4:kampung pujut, miri": {
+  "lat": 4.4296,
+  "lng": 114.0213,
+  "label": "Prerumahan Kastam Pujut 2 Miri, Pujut",
+  "kind": "residential"
+ },
+ "area4:afghan": null
 }
