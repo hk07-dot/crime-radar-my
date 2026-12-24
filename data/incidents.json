@@ -12862,6 +12862,11 @@
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/21/urutan-rm80-bawa-padah-lelaki-bujang-dicekup-berkhalwat/?utm_source=rss&utm_medium=rss&utm_campaign=urutan-rm80-bawa-padah-lelaki-bujang-dicekup-berkhalwat",
     "title": "‘Urutan RM80’ bawa padah, lelaki bujang dicekup berkhalwat"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/urutan-rm80-bawa-padah-lelaki-bujang-dicekup-berkhalwat-A2612_kuniW8",
+    "title": "‘Urutan RM80’ bawa padah, lelaki bujang dicekup berkhalwat"
    }
   ]
  },
@@ -14117,6 +14122,11 @@
     "outlet": "Malay Mail",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1o2V1d4cE5vR0NzWmJCVWx5TTlQanFPaWtDSDdYd0FmUXpkTlBWeFVWNk1PenIxTnVXcld0eFdac0lXM1B6UXQ0emt5X1IwTFdFOVBMMTVhX3F1WmxCRzBLLThGbWd5dklEc3dQaHN5RXZOMjgzYVZCN1hPajNrMmpLbnFJQk1pVnA2NlpaZHBsZTcxSWp1aFJVeUNFa29PMmpHMktvT1RhN1ZOcFk1bUFQRUJMMG1UZWdHY05kRXZZbTExVDNLRjFYTElEdFFTZDVFamd6bDd5WmFtVzJhcDNORG1iRDBfcVZR0gHwAUFVX3lxTE9SUElaeDFwbE1UdWVFaTg1cngwNDFnTHM3cXVxOFRuZFhPWFU2LXZRSDY4b2o4eFd6OWFaLTh6TW9sSVBxZURobDdnS29vRXRPenJ6Sm05WmY1UXNqbHVSZVRoZnVRUWZ0SHZNNHNBRzV5ODM1TVRvVFE0YzdtWDc2UUVOZEJkMXNLUVJDQ1BXendINVdBWjRwUGJGblQ1ZXBNOUZrcUJSOU4tV1VvdXduLXVYOUpyVElIZzFBblNjaHdPQm9JMkdXY1dCX2hzS2U1RzdtdjhQbnFLN05iNVg5MkJfMy1vR2FFc01PWlFGYw?oc=5",
     "title": "Five men plead not guilty to firearms, gang robbery charges over RM15m goldsmith heist in Seremban"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/24/five-men-plead-not-guilty-to-firearms-gang-robbery-charges-over-rm15m-goldsmith-heist-in-seremban/248367",
+    "title": "Five men plead not guilty to firearms, gang robbery charges over RM15m goldsmith heist in Seremban"
    }
   ]
  },
@@ -14231,5 +14241,33 @@
   "lat": 4.6099,
   "lng": 101.0691,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Mayat wanita diikat baldi bersimen: Anak lelaki mangsa antara tiga ditahan polis",
+  "link": "https://www.sinarharian.com.my/article/809870/berita/semasa/mayat-wanita-diikat-baldi-bersimen-anak-lelaki-mangsa-antara-tiga-ditahan-polis",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-24T03:22:00.000Z",
+  "place": "Tumpat",
+  "area": "Tumpat, Kelantan",
+  "lat": 6.1764,
+  "lng": 102.1663,
+  "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Ancaman siber meningkat: Curi maklumat, data peribadi motif utama penggodam",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1452456/ancaman-siber-meningkat-curi-maklumat-data-peribadi-motif-utama-penggodam",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-23T22:59:16.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
  }
 ]
