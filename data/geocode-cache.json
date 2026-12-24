@@ -5031,5 +5031,19 @@
  },
  "area4:reykjavik": null,
  "area4:ekspreswe bukit timah": null,
- "area4:la paz": null
+ "area4:la paz": null,
+ "area4:beruas, kuala lumpur": null,
+ "area4:beruas": {
+  "lat": 4.5003,
+  "lng": 100.7824,
+  "label": "Beruas, Manjung",
+  "kind": "town"
+ },
+ "area4:rompin, kuala lumpur": null,
+ "area4:rompin": {
+  "lat": 2.8246,
+  "lng": 103.0994,
+  "label": "Rompin, Pahang",
+  "kind": "district"
+ }
 }
