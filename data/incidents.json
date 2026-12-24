@@ -13746,6 +13746,11 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/utama/2026/12/1452251/saya-tak-fikir-bahaya-atau-dia-bersenjata-pengawal-keselamatan-hrpb-cerita",
     "title": "'Saya tak fikir bahaya atau dia bersenjata' - Pengawal keselamatan HRPB cerita detik kejar suspek culik remaja"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/24/man-charged-with-trying-to-abduct-girl-13-at-ipoh-hospital-and-possessing-child-sexual-abuse-material/248316",
+    "title": "Man charged with trying to abduct girl, 13, at Ipoh hospital and possessing child sexual abuse material"
    }
   ]
  },
@@ -13869,7 +13874,14 @@
   "area": "Johor Bahru, Johor",
   "lat": 1.4582,
   "lng": 103.7649,
-  "precision": "town"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/24/bus-queue-jumping-row-turns-bloody-at-johor-bahru-checkpoint-police-hunt-two-men-over-phone-assault/248332",
+    "title": "Bus queue-jumping row turns bloody at Johor Bahru checkpoint, police hunt two men over phone assault"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -14052,7 +14064,14 @@
   "area": "Bau, Bahagian Kuching",
   "lat": 1.4179,
   "lng": 110.1553,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/polis-siasat-kes-rumah-dirobohkan-di-jalan-dahan-estate/?utm_source=rss&utm_medium=rss&utm_campaign=polis-siasat-kes-rumah-dirobohkan-di-jalan-dahan-estate",
+    "title": "Polis siasat kes rumah dirobohkan di Jalan Dahan Estate"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -14067,5 +14086,47 @@
   "lat": 3.1517,
   "lng": 101.6942,
   "precision": "town"
+ },
+ {
+  "type": "robbery",
+  "title": "5 men claim trial over RM15mil Seremban gold shop gang robbery",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/5-men-claim-trial-over-rm15mil-seremban-gold-shop-gang-robbery",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-24T07:48:00.000Z",
+  "place": "Seremban",
+  "area": "Seremban, Negeri Sembilan",
+  "lat": 2.7231,
+  "lng": 101.9401,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Two men held after pistol and ammunition found in BMW X5 crossing into Malaysia from Thailand",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/24/two-men-held-after-pistol-and-ammunition-found-in-bmw-x5-crossing-into-malaysia-from-thailand/248343",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-24T07:12:00.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "2 women claim trial to trafficking teen for sex",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/2-women-claim-trial-to-trafficking-teen-for-sex",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-24T04:58:00.000Z",
+  "place": "Tanah Merah, Kelantan",
+  "area": "Tanah Merah, Kelantan",
+  "lat": 5.7663,
+  "lng": 102.0341,
+  "precision": "area"
  }
 ]

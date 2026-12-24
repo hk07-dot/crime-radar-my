@@ -5045,5 +5045,18 @@
   "lng": 103.0994,
   "label": "Rompin, Pahang",
   "kind": "district"
+ },
+ "area4:bmw x5, kuala lumpur": null,
+ "area4:bmw x5": null,
+ "area4:johor bahru, kuala lumpur": null,
+ "area4:mandarin, johor bahru": null,
+ "area4:mandarin": null,
+ "area4:jalan dahan estate, bau": null,
+ "area4:jalan dahan estate": null,
+ "area4:tanah merah, kelantan": {
+  "lat": 5.7663,
+  "lng": 102.0341,
+  "label": "Tanah Merah, Kelantan",
+  "kind": "district"
  }
 }
