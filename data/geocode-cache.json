@@ -5084,5 +5084,20 @@
  "area4:stamford bridge": null,
  "area4:jalan kuantan-seremban, rompin": null,
  "area4:jalan kuantan-seremban": null,
- "area4:lembah": null
+ "area4:lembah": null,
+ "area4:jalan lebuhraya lingkaran tengah, ampang": null,
+ "area4:jalan lebuhraya lingkaran tengah": null,
+ "area4:kampung bakam": {
+  "lat": 4.2428,
+  "lng": 113.9267,
+  "label": "Kampung Bakam, Miri",
+  "kind": "village"
+ },
+ "area4:kampung matang pagar": {
+  "lat": 3.2405,
+  "lng": 101.5619,
+  "label": "Kampung Matang Pagar, Kuang",
+  "kind": "hamlet"
+ },
+ "area4:taman kuala berang, hulu terengganu": null
 }

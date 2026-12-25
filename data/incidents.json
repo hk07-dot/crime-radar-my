@@ -178,27 +178,6 @@
   "precision": "area"
  },
  {
-  "type": "theft",
-  "title": "Kes dera: Amah didakwa curi, rosakkan barang",
-  "link": "https://www.sinarharian.com.my/article/801593/berita/semasa/kes-dera-amah-didakwa-curi-rosakkan-barang",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-23T07:00:00.000Z",
-  "place": "Tanjong Sepat, Kuala Langat",
-  "area": "Pekan Tanjung Sepat, Kuala Langat",
-  "lat": 2.6599,
-  "lng": 101.5629,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Kosmo Online",
-    "link": "https://www.kosmo.com.my/2026/10/23/amah-melecur-selepas-didakwa-curi-barang-rosak-harta/",
-    "title": "Amah melecur selepas didakwa curi barang, rosak harta"
-   }
-  ]
- },
- {
   "type": "robbery",
   "title": "Empat lelaki bersenjata samun keluarga di Tabuan Tranquility",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1lQWUdROHA4MlN0MFZBNEdSOUs4dmNiSEZkcWpNaHpLMnBrYXZDNV80SVJyQVRiV1dWRVJPZzFDSWh0am9XcmJkTGlEbkVjYkFjZll2ekZfU2NRVVNJWUFjMzA5WWNBRnJsUnRicDZXZkpNSnVaVHUza1R4djR2bU9mOGdFTi1MOFdTQkJJdkVMeDha?oc=5",
@@ -14226,7 +14205,14 @@
   "area": "Hulu Terengganu, Terengganu",
   "lat": 4.9107,
   "lng": 102.7651,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/berita/2026/12/pembantu-kedai-makan-didakwa-bunuh-anak-tiri/?utm_source=rss&utm_medium=rss&utm_campaign=pembantu-kedai-makan-didakwa-bunuh-anak-tiri",
+    "title": "Pembantu kedai makan didakwa bunuh anak tiri"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -14269,5 +14255,47 @@
   "lat": 3.1517,
   "lng": 101.6942,
   "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Isu sambung bayar Honda Type R, pemilik dipukul lima lelaki disyaki penarik kereta",
+  "link": "https://www.sinarharian.com.my/article/809968/berita/semasa/isu-sambung-bayar-honda-type-r-pemilik-dipukul-lima-lelaki-disyaki-penarik-kereta",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T01:34:00.000Z",
+  "place": "Ampang",
+  "area": "Ampang, Majlis Perbandaran Ampang Jaya",
+  "lat": 3.122,
+  "lng": 101.7635,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "48yo Hilux driver killed in solo crash along Jalan Miri-Bintulu",
+  "link": "https://dayakdaily.com/48yo-hilux-driver-killed-in-solo-crash-along-jalan-miri-bintulu/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T01:10:17.000Z",
+  "place": "Kampung Bakam",
+  "area": "Kampung Bakam, Miri",
+  "lat": 4.2428,
+  "lng": 113.9267,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Myvi rempuh kereta polis ketika cuba lolos pemeriksaan, lelaki dicekup selepas dikejar 5km",
+  "link": "https://www.sinarharian.com.my/article/809965/berita/semasa/myvi-rempuh-kereta-polis-ketika-cuba-lolos-pemeriksaan-lelaki-dicekup-selepas-dikejar-5km",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T01:06:00.000Z",
+  "place": "Kampung Matang Pagar",
+  "area": "Kampung Matang Pagar, Kuang",
+  "lat": 3.2405,
+  "lng": 101.5619,
+  "precision": "area"
  }
 ]
