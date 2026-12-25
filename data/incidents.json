@@ -14081,7 +14081,14 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malaysia Tribune",
+    "link": "https://malaysiatribune.news/polis-lepaskan-tembakan-selepas-pemandu-suv-cuba-langgar-anggota/",
+    "title": "Polis lepaskan tembakan selepas pemandu SUV cuba langgar anggota"
+   }
+  ]
  },
  {
   "type": "robbery",
@@ -14434,7 +14441,14 @@
   "area": "Kuantan, Pahang",
   "lat": 3.7974,
   "lng": 103.3219,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Bernama",
+    "link": "https://www.bernama.com/bm/jenayah_mahkamah/news.php?id=2651914",
+    "title": "Polis Siasat Kes Curi Kabel ECRL Di Bentong"
+   }
+  ]
  },
  {
   "type": "break_in",
