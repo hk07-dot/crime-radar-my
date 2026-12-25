@@ -5123,5 +5123,16 @@
  "area4:kampung baru tebing tembah": null,
  "area4:kabul": null,
  "area4:ramian county, golestan province": null,
- "area4:ramian county": null
+ "area4:ramian county": null,
+ "area4:sungai sedeli ketika latihan mayat wanita diikat baldi berisi simen": null,
+ "area4:rantau panjang, kelantan, dungun": null,
+ "area4:rantau panjang, kelantan": {
+  "lat": 6.0181,
+  "lng": 101.9728,
+  "label": "Rantau Panjang, Pasir Mas",
+  "kind": "town"
+ },
+ "area4:rantau panjang, dungun": null,
+ "area4:rantau panjang": null,
+ "area4:sungai kelantan, pasir mas": null
 }

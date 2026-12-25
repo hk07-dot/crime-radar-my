@@ -14357,7 +14357,14 @@
   "area": "Dungun, Terengganu",
   "lat": 4.7644,
   "lng": 103.4184,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/25/man-linked-to-string-of-dungun-break-ins-nabbed-in-rantau-panjang/248470",
+    "title": "Man linked to string of Dungun break-ins nabbed in Rantau Panjang"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -14414,5 +14421,47 @@
   "lat": 4.7644,
   "lng": 103.4184,
   "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Polis buru dalang curi, potong kabel ECRL",
+  "link": "https://www.utusan.com.my/berita/2026/12/polis-buru-dalang-curi-potong-kabel-ecrl/?utm_source=rss&utm_medium=rss&utm_campaign=polis-buru-dalang-curi-potong-kabel-ecrl",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T11:42:04.000Z",
+  "place": "Kuantan",
+  "area": "Kuantan, Pahang",
+  "lat": 3.7974,
+  "lng": 103.3219,
+  "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Dua lelaki ditahan kes pecah rumah, tiga lagi disyaki terlibat dadah",
+  "link": "https://utusansarawak.com.my/dua-lelaki-ditahan-kes-pecah-rumah-tiga-lagi-disyaki-terlibat-dadah/",
+  "outlet": "https://utusansarawak.com.my/",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T10:29:49.000Z",
+  "place": "Kota Samarahan",
+  "area": "Kota Samarahan, Samarahan",
+  "lat": 1.4637,
+  "lng": 110.4891,
+  "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Polis tahan lelaki disyaki terlibat tiga kes pecah rumah",
+  "link": "https://www.astroawani.com/berita-malaysia/polis-tahan-lelaki-disyaki-terlibat-tiga-kes-pecah-rumah",
+  "outlet": "Astro Awani",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T10:00:00.000Z",
+  "place": "Rantau Panjang, Kelantan",
+  "area": "Rantau Panjang, Pasir Mas",
+  "lat": 6.0181,
+  "lng": 101.9728,
+  "precision": "area"
  }
 ]
