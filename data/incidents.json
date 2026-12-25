@@ -14254,7 +14254,19 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Astro Awani",
+    "link": "https://www.astroawani.com/berita-malaysia/belum-dua-minggu-beroperasi-ecrl-jadi-mangsa-curi-kabel",
+    "title": "Belum dua minggu beroperasi, ECRL jadi mangsa curi kabel"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/25/cable-theft-disrupts-ecrl-train-services-between-bentong-and-maran/248456",
+    "title": "Cable theft disrupts ECRL train services between Bentong and Maran"
+   }
+  ]
  },
  {
   "type": "assault",
@@ -14282,7 +14294,14 @@
   "area": "Kampung Bakam, Miri",
   "lat": 4.2428,
   "lng": 113.9267,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+    "link": "https://www.sarawaktribune.com/48-year-old-man-dies-in-crash-near-kampung-bakam/",
+    "title": "48-year-old man dies in crash near Kampung Bakam"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -14297,5 +14316,103 @@
   "lat": 3.2405,
   "lng": 101.5619,
   "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "[KEMAS KINI] Rupanya kabel dicuri, punca tren ECRL lewat",
+  "link": "https://www.kosmo.com.my/2026/12/25/kemas-kini-rupanya-kabel-dicuri-punca-tren-ecrl-lewat/?utm_source=rss&utm_medium=rss&utm_campaign=kemas-kini-rupanya-kabel-dicuri-punca-tren-ecrl-lewat",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T07:46:16.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Kes curi kabel: EOSB sahkan perkhidmatan ECRL terganggu di Bentong-Maran",
+  "link": "https://www.sinarharian.com.my/article/809997/berita/semasa/kes-curi-kabel-eosb-sahkan-perkhidmatan-ecrl-terganggu-di-bentong-maran",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T07:42:00.000Z",
+  "place": "Shah Alam",
+  "area": "Shah Alam, Petaling",
+  "lat": 3.0739,
+  "lng": 101.5185,
+  "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "Lelaki pecah rumah di Dungun diberkas di Rantau Panjang",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEdjbGlTNV91b2lpdWZSNzFhT2F5SVJmYXdEeVBsM3R6clhiWFZ4U0VWdkJSSjNOM3ozLUVMWWRVUGRIZWNsQzQ0X240cnduVHBBT0JuNWtXekg0Um9aN2ZmMEszMDl1UjF5Qm55VFJoejBmVTQwd1ZTdEgySWk5MmR1RjRuSUt0MHN6YVRtRnFJYTJ5WllR?oc=5",
+  "outlet": "Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T06:41:00.000Z",
+  "place": "Dungun",
+  "area": "Dungun, Terengganu",
+  "lat": 4.7644,
+  "lng": 103.4184,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Son remanded after mother’s body found with cement-filled bucket tied to it in Tumpat",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/son-remanded-after-mothers-body-found-with-cement-filled-bucket-tied-to-it-in-tumpat/248448",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T06:21:00.000Z",
+  "place": "Sunga",
+  "area": "Sunga Ban, Lingga",
+  "lat": 1.3474,
+  "lng": 111.3708,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Empat lelaki positif dadah dicekup dalam Op Natal",
+  "link": "https://www.sinarharian.com.my/article/809986/berita/semasa/empat-lelaki-positif-dadah-dicekup-dalam-op-natal",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T06:12:00.000Z",
+  "place": "Sungai Petani",
+  "area": "Sungai Petani, Kuala Muda",
+  "lat": 5.6435,
+  "lng": 100.487,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Suri rumah rugi lebih RM80,000 diperdaya sindiket kerja sambilan",
+  "link": "https://www.sinarharian.com.my/article/809978/berita/semasa/suri-rumah-rugi-lebih-rm80000-diperdaya-sindiket-kerja-sambilan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T03:40:00.000Z",
+  "place": "Kuala Terengganu",
+  "area": "Kuala Terengganu, Terengganu",
+  "lat": 5.3296,
+  "lng": 103.1383,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Police investigate alleged sexual offence against 14-year-old boy with disabilities in Dungun",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/police-investigate-alleged-sexual-offence-against-14-year-old-boy-with-disabilities-in-dungun/248413",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-25T02:02:00.000Z",
+  "place": "Dungun",
+  "area": "Dungun, Terengganu",
+  "lat": 4.7644,
+  "lng": 103.4184,
+  "precision": "town"
  }
 ]

@@ -5099,5 +5099,29 @@
   "label": "Kampung Matang Pagar, Kuang",
   "kind": "hamlet"
  },
- "area4:taman kuala berang, hulu terengganu": null
+ "area4:taman kuala berang, hulu terengganu": null,
+ "area4:bentong-maran, shah alam": null,
+ "area4:bentong-maran": null,
+ "area4:tumpat, pasir mas": null,
+ "area4:sunga, pasir mas": null,
+ "area4:sunga": {
+  "lat": 1.3474,
+  "lng": 111.3708,
+  "label": "Sunga Ban, Lingga",
+  "kind": "village"
+ },
+ "area4:kampung bakam, miri": {
+  "lat": 4.2428,
+  "lng": 113.9267,
+  "label": "Kampung Bakam, Miri",
+  "kind": "village"
+ },
+ "area4:sungai kelantan": null,
+ "area4:kampung baru tebing tembah, paka, dungun": null,
+ "area4:kampung baru tebing tembah, paka": null,
+ "area4:kampung baru tebing tembah, dungun": null,
+ "area4:kampung baru tebing tembah": null,
+ "area4:kabul": null,
+ "area4:ramian county, golestan province": null,
+ "area4:ramian county": null
 }
