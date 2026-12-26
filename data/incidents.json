@@ -14543,5 +14543,26 @@
   "lat": 5.3296,
   "lng": 103.1383,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Ombak bawa bunga ganja",
+  "link": "https://www.hmetro.com.my/utama/2026/12/1453375/ombak-bawa-bunga-ganja",
+  "outlet": "Harian Metro",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-26T22:59:16.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/utama/2026/12/1453371/dadah-hanyut-taktik-baharu",
+    "title": "Dadah hanyut taktik baharu?"
+   }
+  ]
  }
 ]
