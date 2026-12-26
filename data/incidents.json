@@ -13839,6 +13839,16 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/809796/berita/semasa/polis-terengganu-temukan-46-3kg-bunga-ganja-di-pesisir-pantai-tiga-daerah",
     "title": "Polis Terengganu temukan 46.3kg bunga ganja di pesisir pantai tiga daerah"
+   },
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/tiga-lagi-bungkusan-dipercayai-mengandungi-bunga-ganja-ditemukan-di-pesisir-pantau-terengganu/?utm_source=rss&utm_medium=rss&utm_campaign=tiga-lagi-bungkusan-dipercayai-mengandungi-bunga-ganja-ditemukan-di-pesisir-pantau-terengganu",
+    "title": "Tiga lagi bungkusan dipercayai mengandungi bunga ganja ditemukan di pesisir pantau Terengganu"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/tiga-lagi-bungkusan-ganja-seberat-37-kg-ditemukan-di-pesisir-pantai-terengganu/?utm_source=rss&utm_medium=rss&utm_campaign=tiga-lagi-bungkusan-ganja-seberat-37-kg-ditemukan-di-pesisir-pantai-terengganu",
+    "title": "Tiga lagi bungkusan ganja seberat 37 kg ditemukan di pesisir pantai Terengganu"
    }
   ]
  },
@@ -13959,6 +13969,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/two-cops-arrested-over-1kg-syabu-seizure-in-pj-one-claims-colleague-paid-him-to-deliver-drugs/248270",
     "title": "Two cops arrested over 1kg syabu seizure in PJ, one claims colleague paid him to deliver drugs"
+   },
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/lelaki-bawa-air-ketum-pecut-kereta-elak-pemeriksaan-polis/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-bawa-air-ketum-pecut-kereta-elak-pemeriksaan-polis",
+    "title": "Lelaki bawa air ketum pecut kereta elak pemeriksaan polis"
    }
   ]
  },
@@ -14312,6 +14327,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/25/man-linked-to-string-of-dungun-break-ins-nabbed-in-rantau-panjang/248470",
     "title": "Man linked to string of Dungun break-ins nabbed in Rantau Panjang"
+   },
+   {
+    "outlet": "Portal Berita RTM",
+    "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/lelaki-dikehendaki-kes-pecah-rumah-ditahan-ketika-dalam-perjalanan-ke-thailand/",
+    "title": "Lelaki dikehendaki kes pecah rumah ditahan ketika dalam perjalanan ke thailand"
    }
   ]
  },
@@ -14389,6 +14409,26 @@
     "outlet": "Bernama",
     "link": "https://www.bernama.com/bm/jenayah_mahkamah/news.php?id=2651914",
     "title": "Polis Siasat Kes Curi Kabel ECRL Di Bentong"
+   },
+   {
+    "outlet": "Portal Berita RTM",
+    "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/bawa-pelaku-curi-kabel-ecrl-ke-muka-pengadilan-mahu-polis-siasat-segera-mb-pahang/",
+    "title": "Bawa pelaku curi kabel ECRL ke muka pengadilan, mahu polis siasat segera – MB Pahang"
+   },
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/26/kabel-ecrl-dicuri-masyarakat-perlu-jadi-mata-dan-telinga-wan-rosdy/?utm_source=rss&utm_medium=rss&utm_campaign=kabel-ecrl-dicuri-masyarakat-perlu-jadi-mata-dan-telinga-wan-rosdy",
+    "title": "Kabel ECRL dicuri: Masyarakat perlu jadi ‘mata dan telinga’ – Wan Rosdy"
+   },
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/26/kabel-ecrl-dicuri-masyarakat-perlu-jadi-mata-dan-telinga-wan-rosdy/",
+    "title": "Kabel ECRL dicuri: MB Pahang kecewa, mahu rakyat tidak jadi penghalang kemajuan"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810044/berita/semasa/kecurian-kabel-ecrl-polis-digesa-bertindak-segera---wan-rosdy",
+    "title": "Kecurian kabel ECRL: Polis digesa bertindak segera - Wan Rosdy"
    }
   ]
  },
@@ -14432,6 +14472,34 @@
   "area": "Kuching, Bahagian Kuching",
   "lat": 1.5598,
   "lng": 110.3454,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "‘If you don’t stab me, I’ll stab you’: Perlis man remanded for allegedly threatening sister",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/if-you-dont-stab-me-ill-stab-you-perlis-man-remanded-for-allegedly-threatening-sister/248560",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-26T07:36:00.000Z",
+  "place": "Kangar",
+  "area": "Kangar, Perlis",
+  "lat": 6.4389,
+  "lng": 100.1945,
+  "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Pintu kaca premis makanan di lapangan terbang Kota Bharu pecah dibadai angin kuat",
+  "link": "https://www.sinarharian.com.my/article/810070/berita/semasa/pintu-kaca-premis-makanan-di-lapangan-terbang-kota-bharu-pecah-dibadai-angin-kuat",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-26T06:39:00.000Z",
+  "place": "Kota Bharu",
+  "area": "Kota Bharu, Kelantan",
+  "lat": 6.1248,
+  "lng": 102.2378,
   "precision": "town"
  }
 ]

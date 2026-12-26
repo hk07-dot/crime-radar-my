@@ -5137,5 +5137,17 @@
  "area4:sungai kelantan, pasir mas": null,
  "area4:jalan song, kuching": null,
  "area4:jalan song": null,
- "area4:coimbatore": null
+ "area4:coimbatore": null,
+ "area4:pantai batu rakit, kuala nerus, kuala terengganu": null,
+ "area4:pantai batu rakit, kuala nerus": null,
+ "area4:pantai batu rakit, kuala terengganu": null,
+ "area4:pantai batu rakit": null,
+ "area4:sungai buloh, petaling jaya": null,
+ "area4:dungun, terengganu, pasir mas": null,
+ "area4:dungun, terengganu": {
+  "lat": 4.7644,
+  "lng": 103.4184,
+  "label": "Dungun, Terengganu",
+  "kind": "town"
+ }
 }
