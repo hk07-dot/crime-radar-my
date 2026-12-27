@@ -14641,5 +14641,33 @@
   "lat": 5.635,
   "lng": 100.5599,
   "precision": "area"
+ },
+ {
+  "type": "vehicle_theft",
+  "title": "Stolen car chase ends in four-vehicle crash, officer injured by accidental gun discharge in Kuching",
+  "link": "https://dayakdaily.com/stolen-car-chase-ends-in-four-vehicle-crash-officer-injured-by-accidental-gun-discharge-in-kuching/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-27T14:29:20.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Pedestrian, 49, killed in suspected hit-and-run in Klang, police seek witnesses",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/27/pedestrian-49-killed-in-suspected-hit-and-run-in-klang-police-seek-witnesses/248669",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-27T10:39:00.000Z",
+  "place": "Klang",
+  "area": "Bandaraya Klang, Klang",
+  "lat": 3.0448,
+  "lng": 101.4447,
+  "precision": "area"
  }
 ]
