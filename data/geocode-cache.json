@@ -5173,5 +5173,15 @@
  "area4:kampung pulau setelu": null,
  "area4:epl": null,
  "area4:stadium mkm, epl": null,
- "area4:stadium mkm": null
+ "area4:stadium mkm": null,
+ "area4:jalan lebuhraya lingkaran tengah, pasir mas": null,
+ "area4:pasir mas, ampang": null,
+ "area4:sungai kua": null,
+ "area4:kuala langat, shah alam": null,
+ "area4:taman kelisa, sungai petani": {
+  "lat": 5.635,
+  "lng": 100.5599,
+  "label": "Taman Kelisa Ria, Bandar Mutiara",
+  "kind": "neighbourhood"
+ }
 }

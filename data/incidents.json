@@ -14528,7 +14528,14 @@
   "area": "Kuala Terengganu, Terengganu",
   "lat": 5.3296,
   "lng": 103.1383,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/27/111-74kg-bunga-ganja-ditemukan-di-lima-daerah/?utm_source=rss&utm_medium=rss&utm_campaign=111-74kg-bunga-ganja-ditemukan-di-lima-daerah",
+    "title": "111.74kg bunga ganja ditemukan di lima daerah"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -14578,5 +14585,61 @@
   "lat": 5.0198,
   "lng": 102.0383,
   "precision": "town"
+ },
+ {
+  "type": "assault",
+  "title": "Viral MRR2 assault: Two held after group believed to be car repossessors drove off with Honda Type R",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/27/viral-mrr2-assault-two-held-after-group-believed-to-be-car-repossessors-drove-off-with-honda-type-r/248660",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-27T08:54:00.000Z",
+  "place": "Shah Alam",
+  "area": "Shah Alam, Petaling",
+  "lat": 3.0739,
+  "lng": 101.5185,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Dua lelaki dicekup, Honda Type R dilarikan ditemukan di Pasir Mas",
+  "link": "https://www.sinarharian.com.my/article/810174/berita/semasa/dua-lelaki-dicekup-honda-type-r-dilarikan-ditemukan-di-pasir-mas",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-27T08:20:00.000Z",
+  "place": "Pasir Mas",
+  "area": "Pasir Mas, Kelantan",
+  "lat": 6.0081,
+  "lng": 102.0925,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Boy, 14, killed after motorcycle collides with car at Kuala Langat junction, schoolmate in hospital",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/27/boy-14-killed-after-motorcycle-collides-with-car-at-kuala-langat-junction-schoolmate-in-hospital/248636",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-27T06:28:00.000Z",
+  "place": "Kuala Langat",
+  "area": "Kuala Langat, Selangor",
+  "lat": 2.8366,
+  "lng": 101.4962,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Curi Y15ZR depan kedai, video tular bantu polis tahan suspek",
+  "link": "https://www.sinarharian.com.my/article/810136/berita/semasa/curi-y15zr-depan-kedai-video-tular-bantu-polis-tahan-suspek",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-27T02:39:00.000Z",
+  "place": "Taman Kelisa, Sungai Petani",
+  "area": "Taman Kelisa Ria, Bandar Mutiara",
+  "lat": 5.635,
+  "lng": 100.5599,
+  "precision": "area"
  }
 ]
