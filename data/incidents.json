@@ -14640,7 +14640,14 @@
   "area": "Taman Kelisa Ria, Bandar Mutiara",
   "lat": 5.635,
   "lng": 100.5599,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/amp/mutakhir/2026/12/1453327/hanya-mampu-lihat-motosikal-dilarikan-depan-kedai-pencuri-akhirnya-ditahan",
+    "title": "Hanya mampu lihat motosikal dilarikan depan kedai, pencuri akhirnya ditahan"
+   }
+  ]
  },
  {
   "type": "vehicle_theft",
