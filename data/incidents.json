@@ -3441,20 +3441,6 @@
   "precision": "area"
  },
  {
-  "type": "murder",
-  "title": "End of the road: Sabah police nab Beverly Hills murder suspect wanted for over 17 years, Malaysia News",
-  "link": "https://www.asiaone.com/malaysia/end-road-sabah-police-nab-beverly-hills-murder-suspect-wanted-over-17-years",
-  "outlet": "AsiaOne.com",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-25T07:00:00.000Z",
-  "place": "Kolombong",
-  "area": "Kolombong, Kota Kinabalu",
-  "lat": 5.9833,
-  "lng": 116.1185,
-  "precision": "area"
- },
- {
   "type": "drugs",
   "title": "17 inisiatif keselamatan diperluas ke pangkalan strategik - Saifuddin Nasution",
   "link": "https://www.sinarharian.com.my/article/805669/berita/nasional/17-inisiatif-keselamatan-diperluas-ke-pangkalan-strategik---saifuddin-nasution",
@@ -14564,5 +14550,33 @@
     "title": "Dadah hanyut taktik baharu?"
    }
   ]
+ },
+ {
+  "type": "murder",
+  "title": "Man killed after motorcycle and Perodua Myvi collide in Terengganu",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/27/man-killed-after-motorcycle-and-perodua-myvi-collide-in-terengganu/248594",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-27T01:22:00.000Z",
+  "place": "Kampung Padang Landak",
+  "area": "Kampung Padang Landak, Besut",
+  "lat": 5.7428,
+  "lng": 102.4571,
+  "precision": "area"
+ },
+ {
+  "type": "assault",
+  "title": "Baru rancang sudah kena serang",
+  "link": "https://www.kosmo.com.my/2026/12/27/baru-rancang-sudah-kena-serang/?utm_source=rss&utm_medium=rss&utm_campaign=baru-rancang-sudah-kena-serang",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-27T00:00:42.000Z",
+  "place": "Gua Musang",
+  "area": "ڬوا موسڠ / Gua Musang, Kelantan",
+  "lat": 5.0198,
+  "lng": 102.0383,
+  "precision": "town"
  }
 ]

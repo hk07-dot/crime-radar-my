@@ -5153,5 +5153,25 @@
  "area4:taman kelisa": null,
  "area4:sungai sedili, lembaga siasatan": null,
  "area4:sungai sedili": null,
- "area4:sungai sedili, lembag": null
+ "area4:sungai sedili, lembag": null,
+ "area4:jertih": {
+  "lat": 5.7381,
+  "lng": 102.4972,
+  "label": "Jerteh, Besut",
+  "kind": "town"
+ },
+ "area4:kampung padang landak, jalan kota, jertih": null,
+ "area4:kampung padang landak, jalan kota": null,
+ "area4:kampung padang landak, jertih": null,
+ "area4:kampung padang landak": {
+  "lat": 5.7428,
+  "lng": 102.4571,
+  "label": "Kampung Padang Landak, Besut",
+  "kind": "village"
+ },
+ "area4:kampung pulau setelu, gua musang": null,
+ "area4:kampung pulau setelu": null,
+ "area4:epl": null,
+ "area4:stadium mkm, epl": null,
+ "area4:stadium mkm": null
 }
