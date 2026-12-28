@@ -5232,5 +5232,27 @@
  "area4:jalan benta-jerantut, lipis, kuantan": null,
  "area4:jalan benta-jerantut, lipis": null,
  "area4:pencawang masuk utama": null,
- "area4:pencawang ma": null
+ "area4:pencawang ma": null,
+ "area4:gadek, alor gajah": {
+  "lat": 2.4067,
+  "lng": 102.2473,
+  "label": "Gadek, Kampung Bukit Nangka",
+  "kind": "quarter"
+ },
+ "area4:pekan gadek, alor gajah": null,
+ "area4:pekan gadek": null,
+ "area4:pakan": {
+  "lat": 1.783,
+  "lng": 111.6626,
+  "label": "Pakan, Bahagian Sarikei",
+  "kind": "county"
+ },
+ "area4:pakan, sarikei, sibu": null,
+ "area4:pakan, sarikei": {
+  "lat": 1.783,
+  "lng": 111.6626,
+  "label": "Pakan, Bahagian Sarikei",
+  "kind": "county"
+ },
+ "area4:jambatan sultan abu bakar": null
 }
