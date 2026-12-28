@@ -5187,5 +5187,18 @@
  "area4:lapangan terbang soekarno-hatta": null,
  "area4:lapangan terbang antarabangsa soekarno-hatta": null,
  "area4:tangerang, banten": null,
- "area4:tangerang": null
+ "area4:tangerang": null,
+ "area4:kampung sama, lipis": null,
+ "area4:kampung sama": {
+  "lat": 2.9792,
+  "lng": 101.4009,
+  "label": "Jalan Sama Gagah 23, Taman Teluk Gedung Indah",
+  "kind": "residential"
+ },
+ "area4:seksyen 9, shah alam": {
+  "lat": 3.0835,
+  "lng": 101.5276,
+  "label": "Seksyen 9, Shah Alam",
+  "kind": "quarter"
+ }
 }
