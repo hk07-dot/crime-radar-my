@@ -14285,6 +14285,11 @@
     "outlet": "Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/28/pencuri-bolos-ikut-pintu-belakang-tak-berkunci/",
     "title": "Pencuri bolos ikut pintu belakang tak berkunci"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810248/berita/semasa/polis-buru-suspek-pecah-rumah-di-seksyen-9",
+    "title": "Polis buru suspek pecah rumah di Seksyen 9"
    }
   ]
  },
@@ -14548,6 +14553,21 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/utama/2026/12/1453371/dadah-hanyut-taktik-baharu",
     "title": "Dadah hanyut taktik baharu?"
+   },
+   {
+    "outlet": "Dayak Daily",
+    "link": "https://dayakdaily.com/devid-udin-retained-under-sosma-starting-today-bukit-aman/",
+    "title": "Devid Udin retained under SOSMA starting today — Bukit Aman"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/28/devid-udin-suspected-rmaf-drug-smuggling-mastermind-held-under-sosma-as-probe-into-rm156m-syndicate-continues/248719",
+    "title": "Devid Udin, suspected RMAF drug smuggling mastermind, held under Sosma as probe into RM156m syndicate continues"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810251/berita/semasa/seludup-dadah-guna-aset-tudm-devid-udin-ditahan-di-bawah-sosma",
+    "title": "Seludup dadah guna aset TUDM: Devid Udin ditahan di bawah SOSMA"
    }
   ]
  },
@@ -14654,7 +14674,24 @@
   "area": "Kuching, Bahagian Kuching",
   "lat": 1.5598,
   "lng": 110.3454,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/28/kuching-car-theft-probe-two-suspects-remanded-three-days-after-police-chase-crash/248718",
+    "title": "Kuching car theft probe: Two suspects remanded three days after police chase crash"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/28/kuching-police-chase-two-held-after-stolen-car-pursuit-ends-in-four-vehicle-collision/248712",
+    "title": "Kuching police chase: Two held after stolen-car pursuit ends in four-vehicle collision"
+   },
+   {
+    "outlet": "Astro Awani",
+    "link": "https://www.astroawani.com/video/polis-cedera-tertembak-paha-ketika-bergelut-tahan-suspek-curi-kereta",
+    "title": "Polis cedera tertembak paha ketika bergelut tahan suspek curi kereta"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -14697,5 +14734,89 @@
   "lat": 6.0081,
   "lng": 102.0925,
   "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Cable theft suspect found dead after cops open fire at checkpoint",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/cable-theft-suspect-found-dead-in-vehicle-after-cops-open-fire-at-checkpoint",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-28T08:21:00.000Z",
+  "place": "Jerkoh",
+  "area": "Kampung Baru Jerkoh, Lipis",
+  "lat": 4.0396,
+  "lng": 101.9554,
+  "precision": "area"
+ },
+ {
+  "type": "shooting",
+  "title": "Suspek curi kabel maut, cuba rempuh anggota polis",
+  "link": "https://www.utusan.com.my/nasional/2026/12/1484794suspek-curi-kabel-maut-cuba-rempuh-anggota-polis/?utm_source=rss&utm_medium=rss&utm_campaign=1484794suspek-curi-kabel-maut-cuba-rempuh-anggota-polis",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-28T07:41:56.000Z",
+  "place": "Kuantan",
+  "area": "Kuantan, Pahang",
+  "lat": 3.7974,
+  "lng": 103.3219,
+  "precision": "town"
+ },
+ {
+  "type": "shooting",
+  "title": "Polis Cedera Tertembak Kaki Ketika Bergelut, 2 Suspek Ditahan #MGFlash Seorang anggota polis cedera pada paha kanan terkena tembakan dipercayai terlepas secara tidak sengaja daripada senjata api dibawanya ketika menahan dua suspek kes curi kenderaan, di Kuching semalam. #malaysiagazette #Polis #Cedera #Tertembak",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR3kzdUlsN0tUYzdwUkdYdElJWHczelk3bmxtUnRjMkQwRUNQWW5XMTdESW9tWEhUcTh1UGJqWkJ3SUd5NXpUMlJQX3RmNngzTGJPZGNUa0V3ZWp5WU1SRWgyc1VzbUt2a2ZMbG1vcWJ0S0E5cWtzSFhhZ0Zuc3lsQ2x3SlQ5SDlMWUhNZEhsNUMzenNsTzFtSDRIMTRwbGdpYUtoQUtXTlU2bDRuNkhsRUQ3U0IxMmNLV0JXSnRVcWdSZEdSVUhqZmxVOVpPWGg3RWtxWEZuWTZMeXl1bmc?oc=5",
+  "outlet": "Facebook",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-28T07:10:41.000Z",
+  "place": "Kuching",
+  "area": "Kuching, Bahagian Kuching",
+  "lat": 1.5598,
+  "lng": 110.3454,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Man killed as motorcycle collides with 4WD in Tenom",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/28/man-killed-as-motorcycle-collides-with-4wd-in-tenom/248733",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-28T06:38:00.000Z",
+  "place": "Tenom",
+  "area": "Tenom, Bahagian Pedalaman",
+  "lat": 4.9104,
+  "lng": 115.9051,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "[VIDEO] Peniaga tapak expo direman tujuh hari bantu siasatan kes liwat dua kanak-kanak",
+  "link": "https://www.sinarharian.com.my/article/810254/berita/semasa/video-peniaga-tapak-expo-direman-tujuh-hari-bantu-siasatan-kes-liwat-dua-kanak-kanak",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-28T05:00:00.000Z",
+  "place": "Machang",
+  "area": "ماچڠ / Machang, Kelantan",
+  "lat": 5.7677,
+  "lng": 102.2381,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Devid Udin ditahan bawah SOSMA mulai hari ini",
+  "link": "https://www.kosmo.com.my/2026/12/28/devid-udin-ditahan-bawah-sosma-mulai-hari-ini/?utm_source=rss&utm_medium=rss&utm_campaign=devid-udin-ditahan-bawah-sosma-mulai-hari-ini",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-28T04:45:15.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
  }
 ]
