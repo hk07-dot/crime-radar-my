@@ -777,83 +777,6 @@
   "precision": "town"
  },
  {
-  "type": "vehicle_theft",
-  "title": "Lelaki tempatan ditahan untuk bantu siasatan kes curi motosikal",
-  "link": "https://www.utusanborneo.com.my/2026/10/27/lelaki-tempatan-ditahan-untuk-bantu-siasatan-kes-curi-motosikal",
-  "outlet": "Utusan Borneo",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-27T12:25:44.000Z",
-  "place": "Saratok",
-  "area": "Saratok, Bahagian Betong",
-  "lat": 1.7636,
-  "lng": 111.4441,
-  "precision": "town"
- },
- {
-  "type": "vandalism",
-  "title": "Polis Tahan Tiga Remaja Lakukan Khianat, Dipercayai Diupah Along",
-  "link": "https://www.bernama.com/bm/jenayah_mahkamah/news.php?id=2626286",
-  "outlet": "Bernama",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-27T08:17:00.000Z",
-  "place": "Taiping, Ipoh",
-  "area": "Taman Taiping, Kampung Kuchai",
-  "lat": 4.583,
-  "lng": 101.0807,
-  "precision": "area"
- },
- {
-  "type": "murder",
-  "title": "Anak peneroka maut dibunuh mahu hukuman setimpal kepada pelaku",
-  "link": "https://www.utusan.com.my/terkini/2026/10/anak-peneroka-maut-dibunuh-mahu-hukuman-setimpal-kepada-pelaku/",
-  "outlet": "Utusan Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-27T07:21:00.000Z",
-  "place": "Johor Bahru",
-  "area": "Johor Bahru, Johor",
-  "lat": 1.4582,
-  "lng": 103.7649,
-  "precision": "town"
- },
- {
-  "type": "vehicle_theft",
-  "title": "Lelaki ditahan disyaki curi motosikal",
-  "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/lelaki-ditahan-disyaki-curi-motosikal/",
-  "outlet": "Portal Berita RTM",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-27T07:00:00.000Z",
-  "place": "Awik, Saratok",
-  "area": "Ulu Awik, Saratok",
-  "lat": 1.7737,
-  "lng": 111.3829,
-  "precision": "area"
- },
- {
-  "type": "vandalism",
-  "title": "Tiga remaja ditahan, sembilan kes khianat simbah cat dan api selesai",
-  "link": "https://www.buletintv3.my/jenayah/tiga-remaja-ditahan-sembilan-kes-khianat-simbah-cat-dan-api-selesai/",
-  "outlet": "Buletin TV3",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-27T07:00:00.000Z",
-  "place": "Ipoh",
-  "area": "Majlis Bandaraya Ipoh, Kinta",
-  "lat": 4.5987,
-  "lng": 101.09,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "MalaysiaGazette",
-    "link": "https://malaysiagazette.com/2026/10/27/3-lelaki-upahan-along-ditahan-dipercayai-terbabit-9-kes-khianat/",
-    "title": "3 lelaki upahan along ditahan dipercayai terbabit 9 kes khianat"
-   }
-  ]
- },
- {
   "type": "murder",
   "title": "Remaja maut dibunuh: Polis tahan sembilan individu termasuk remaja 16 tahun",
   "link": "https://www.sinarharian.com.my/article/803709/berita/semasa/remaja-maut-dibunuh-polis-tahan-sembilan-individu-termasuk-remaja-16-tahun",
@@ -905,34 +828,6 @@
   "area": "FELDA Chini, Pekan",
   "lat": 3.3754,
   "lng": 102.944,
-  "precision": "area"
- },
- {
-  "type": "vehicle_theft",
-  "title": "Polis tahan lelaki disyaki curi motosikal rosak di perhentian bas",
-  "link": "https://www.utusanborneo.com.my/2026/10/27/polis-tahan-lelaki-disyaki-curi-motosikal-rosak-di-perhentian-bas",
-  "outlet": "Utusan Borneo",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-27T07:00:00.000Z",
-  "place": "Jalan Awik, Saratok",
-  "area": "Jalan Raya Ulu Awik Saratok, Ulu Awik",
-  "lat": 1.8076,
-  "lng": 111.3895,
-  "precision": "area"
- },
- {
-  "type": "vandalism",
-  "title": "Tiga individu ditahan disyaki terbabit khianat, simbah cat di beberapa negeri",
-  "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/tiga-individu-ditahan-disyaki-terbabit-khianat-simbah-cat-di-beberapa-negeri/",
-  "outlet": "Portal Berita RTM",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-27T07:00:00.000Z",
-  "place": "Tanjong Bungah",
-  "area": "Tanjong Bungah, Timur Laut",
-  "lat": 5.4648,
-  "lng": 100.2845,
   "precision": "area"
  },
  {
@@ -14568,6 +14463,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/810251/berita/semasa/seludup-dadah-guna-aset-tudm-devid-udin-ditahan-di-bawah-sosma",
     "title": "Seludup dadah guna aset TUDM: Devid Udin ditahan di bawah SOSMA"
+   },
+   {
+    "outlet": "Sinar Harian",
+    "link": "https://www.sinarharian.com.my/ampArticle/810251",
+    "title": "Seludup dadah guna aset TUDM: Devid Udin ditahan di bawah SOSMA"
    }
   ]
  },
@@ -14690,6 +14590,16 @@
     "outlet": "Astro Awani",
     "link": "https://www.astroawani.com/video/polis-cedera-tertembak-paha-ketika-bergelut-tahan-suspek-curi-kereta",
     "title": "Polis cedera tertembak paha ketika bergelut tahan suspek curi kereta"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/28/kuching-car-theft-probe-two-suspects-remanded-three-days-after-police-chase-crash/248718",
+    "title": "Kuching car theft probe: Two suspects remanded three days after police chase crash"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/28/kuching-police-chase-two-held-after-stolen-car-pursuit-ends-in-four-vehicle-collision/248712",
+    "title": "Kuching police chase: Two held after stolen-car pursuit ends in four-vehicle collision"
    }
   ]
  },
@@ -14885,6 +14795,109 @@
   "area": "Majlis Bandaraya Ipoh, Kinta",
   "lat": 4.5987,
   "lng": 101.09,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/29/we-will-track-them-to-the-ends-of-the-earth-anwar-vows-no-compromise-on-drug-smugglers/248797",
+    "title": "‘We will track them to the ends of the earth’: Anwar vows no compromise on drug smugglers"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Mayat wanita diikat baldi berisi simen: Polis Kelantan buru suspek utama",
+  "link": "https://www.sinarharian.com.my/article/810374/berita/semasa/mayat-wanita-diikat-baldi-berisi-simen-polis-kelantan-buru-suspek-utama",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T02:43:00.000Z",
+  "place": "Kota Bharu",
+  "area": "Kota Bharu, Kelantan",
+  "lat": 6.1248,
+  "lng": 102.2378,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "KLIA Customs seizes 4kg of suspected cocaine hidden in luggage and book covers, Kenyan woman charged",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/klia-customs-seizes-4kg-of-suspected-cocaine-hidden-in-luggage-and-book-covers-kenyan-woman-charged/248821",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T02:23:00.000Z",
+  "place": "Sepang",
+  "area": "Sepang, Selangor",
+  "lat": 2.8009,
+  "lng": 101.7094,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810368/berita/semasa/cubaan-seludup-kokain-tembakau-kunyah-bernilai-rm2-24-juta-tumpas",
+    "title": "Cubaan seludup kokain, tembakau kunyah bernilai RM2.24 juta tumpas"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRkdQZFN0YUxjSThLVVJnbjZMd01DRDlLWmZhQWFab04zVmc5VW9iejYxdHFBd241RUpnLWMxc0ExTXlqZ1FuZDVGSUdYdVBsa0NIYk94RkNYa0habW9uazRrWGdvRUxZaVZ1ak9ldEFkRGlvT2tPRWViYTUtU3R2ejNUUDE5MkktaERRWDg0bXBVUjI4R1dFc0ZYN09zODdIbFB1WVFmM3RwZ3VLamMyZmFoSzVQbTFCVVEyRXJB0gG-AUFVX3lxTFBGR1BkU3RhTGNJOEtVUmduNkx3TUNEOUtaZmFBYVpvTjNWZzlVb2J6NjF0cUF3bjVFSmctYzFzQTFNeWpnUW5kNUZJR1h1UGxrQ0hiT3hGQ1hrSFptb25rNGtYZ29FTFlpVnVqT2V0QWREaW9Pa09FZWJhNS1TdHZ6M1RQMTkySS1oRFFYODRtcFVSMjhHV0VzRlg3T3M4N0hsUHVZUWYzdHBndUtqYzJmYWhLNVBtMUJVUTJFckE?oc=5",
+    "title": "Kastam rampas dadah, tembakau kunyah bernilai RM2.25 juta di KLIA"
+   }
+  ]
+ },
+ {
+  "type": "police_case",
+  "title": "Six boys, aged 13 to 16, held over mosque donation box thefts in Jerantut",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/six-boys-aged-13-to-16-held-over-mosque-donation-box-thefts-in-jerantut/248810",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T01:42:00.000Z",
+  "place": "Kuantan",
+  "area": "Kuantan, Pahang",
+  "lat": 3.7974,
+  "lng": 103.3219,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Foul smell leads police to man’s body in Gadek, two suspects arrested",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/foul-smell-leads-police-to-mans-body-in-gadek-two-suspects-arrested/248795",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T00:49:00.000Z",
+  "place": "Gadek, Alor Gajah",
+  "area": "Gadek, Kampung Bukit Nangka",
+  "lat": 2.4067,
+  "lng": 102.2473,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Cubaan curi kabel kereta api laluan Ipoh-Lahat digagalkan, lelaki ditahan",
+  "link": "https://www.bharian.com.my/amp/berita/kes/2026/12/1780110/cubaan-curi-kabel-kereta-api-laluan-ipoh-lahat-digagalkan-lelaki-ditahan",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T00:28:41.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "kidnap",
+  "title": "Remaja 13 tahun nyaris diculik di hospital di Ipoh",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDZ4RGU3V2ctOTcwSlJxWkl3Uzg2ZXBuWlUzRjN0RVdUZm5nem44aUtPRGZxUkVmaE5ZUjd5M2lqbjRnbUI3UFBsajBHY09uU1o4WlpNeW44a2Q3b2VwU05sOVhQNC0wWncyamhxOTFIdEZLdW1IOXp1MkIwX0dwUkF3YmxMQ2VY?oc=5",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-28T14:21:00.000Z",
+  "place": "Ipoh",
+  "area": "Majlis Bandaraya Ipoh, Kinta",
+  "lat": 4.5987,
+  "lng": 101.09,
+  "precision": "area"
  }
 ]

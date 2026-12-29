@@ -5254,5 +5254,18 @@
   "label": "Pakan, Bahagian Sarikei",
   "kind": "county"
  },
- "area4:jambatan sultan abu bakar": null
+ "area4:jambatan sultan abu bakar": null,
+ "area4:sungai kelantan, kota bharu": null,
+ "area4:kuala lumpur international airport, sepang": null,
+ "area4:jerantut, kuantan": null,
+ "area4:jerantut": {
+  "lat": 4.2834,
+  "lng": 102.5575,
+  "label": "Jerantut, Pahang",
+  "kind": "district"
+ },
+ "area4:masjid tengku ahmad, kuantan": null,
+ "area4:masjid tengku ahmad": null,
+ "area4:bandar jerantut, kuantan": null,
+ "area4:yvelines": null
 }
