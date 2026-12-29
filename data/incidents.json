@@ -14830,7 +14830,14 @@
   "area": "Kota Bharu, Kelantan",
   "lat": 6.1248,
   "lng": 102.2378,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810376/berita/semasa/kes-pelaburan-emas-sri-semantan-polis-kelantan-tahan-dua-pengurus-terima-12-laporan",
+    "title": "Kes pelaburan emas Sri Semantan: Polis Kelantan tahan dua pengurus, terima 12 laporan"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -14954,7 +14961,14 @@
   "area": "Kampung Baru Sungai Ara, Bayan Lepas",
   "lat": 5.3198,
   "lng": 100.2748,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian",
+    "link": "https://www.sinarharian.com.my/ampArticle/810388",
+    "title": "Suspek curi pakaian dalam wanita di ampaian dicekup"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -15038,6 +15052,97 @@
   "area": "Kuala Lumpur, Malaysia",
   "lat": 3.1517,
   "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Polis buru dua suspek pecah stor, curi peralatan di Semenyih",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3VGT1JZWEU3bU9Cd2w1MzhoS0NGV2Z4bVZVSDFseTlhT0xCckxFZXpmUk91eDZodFBNY0hxRF93MUJhVndZQmZCZGd1UnFkR0JvM3ZvNm9ZWk12VkRNcWEyRFpoQ3R3Yy1iRENxQUU3elV1XzAwa2RIUUJaNkN3U0dzdHNzSHhJUGtnRnZyQUFZYVBmSE45bGRuZnFkcjdJ?oc=5",
+  "outlet": "MalaysiaGazette",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T14:23:42.000Z",
+  "place": "Semenyih",
+  "area": "Semenyih, Majlis Perbandaran Kajang",
+  "lat": 2.9474,
+  "lng": 101.846,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo: Suapan Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/29/video-dua-lelaki-pecah-stor-di-semenyih-diburu/?utm_source=rss&utm_medium=rss&utm_campaign=video-dua-lelaki-pecah-stor-di-semenyih-diburu",
+    "title": "[VIDEO] Dua lelaki pecah stor di Semenyih diburu"
+   }
+  ]
+ },
+ {
+  "type": "scam",
+  "title": "Barang kemas warga emas lesap ditipu pegawai Baitulmal palsu",
+  "link": "https://www.sinarharian.com.my/article/810441/berita/semasa/barang-kemas-warga-emas-lesap-ditipu-pegawai-baitulmal-palsu",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T10:58:00.000Z",
+  "place": "Kampung Kepis Ulu, Kuala Pilah",
+  "area": "Kampung Kepis Ulu, Kuala Pilah",
+  "lat": 2.701,
+  "lng": 102.3175,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Enam ramaja ditahan curi tabung masjid",
+  "link": "https://themalaysiapress.com/enam-ramaja-ditahan-curi-tabung-masjid/",
+  "outlet": "THE MALAYSIA PRESS",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T06:05:37.000Z",
+  "place": "Bandar Jerantut",
+  "area": "Kampung Bandar, Kampung Masjid",
+  "lat": 3.8894,
+  "lng": 102.4229,
+  "precision": "area"
+ },
+ {
+  "type": "scam",
+  "title": "2 managers of gold retail chain linked to investment scam nabbed",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/2-managers-of-gold-retail-chain-linked-to-investment-scam-nabbed",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T05:19:00.000Z",
+  "place": "Kota Bharu",
+  "area": "Kota Bharu, Kelantan",
+  "lat": 6.1248,
+  "lng": 102.2378,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Johor police cripple 31 drug syndicates, seize RM183.9m in drugs in 11 months",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/johor-police-cripple-31-drug-syndicates-seize-rm1839m-in-drugs-in-11-months/248835",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T05:16:00.000Z",
+  "place": "Johor Bahru",
+  "area": "Johor Bahru, Johor",
+  "lat": 1.4582,
+  "lng": 103.7649,
+  "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Enam remaja curi tabung masjid ditahan polis",
+  "link": "https://www.utusan.com.my/nasional/2026/12/enam-remaja-curi-tabung-masjid-ditahan-polis/",
+  "outlet": "Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T01:16:00.000Z",
+  "place": "Kuantan",
+  "area": "Kuantan, Pahang",
+  "lat": 3.7974,
+  "lng": 103.3219,
   "precision": "town"
  }
 ]

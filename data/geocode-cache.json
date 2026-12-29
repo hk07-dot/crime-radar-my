@@ -5296,5 +5296,32 @@
   "lng": 101.4258,
   "label": "Bandar Puncak Alam, Kuala Selangor",
   "kind": "town"
+ },
+ "area4:mozambique": null,
+ "area4:kampung kepis ulu, johol, kuala pilah": null,
+ "area4:kampung kepis ulu, johol": null,
+ "area4:kampung kepis ulu, kuala pilah": {
+  "lat": 2.701,
+  "lng": 102.3175,
+  "label": "Kampung Kepis Ulu, Kuala Pilah",
+  "kind": "hamlet"
+ },
+ "area4:bandar jerantut": {
+  "lat": 3.8894,
+  "lng": 102.4229,
+  "label": "Kampung Bandar, Kampung Masjid",
+  "kind": "hamlet"
+ },
+ "area4:sungai ara, bayan, balik pulau": {
+  "lat": 5.327,
+  "lng": 100.2682,
+  "label": "Jalan Sungai Ara 3, Taman Pagar Buloh",
+  "kind": "residential"
+ },
+ "area4:gadek": {
+  "lat": 2.4067,
+  "lng": 102.2473,
+  "label": "Gadek, Kampung Bukit Nangka",
+  "kind": "quarter"
  }
 }
