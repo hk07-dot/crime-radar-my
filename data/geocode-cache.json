@@ -5267,5 +5267,34 @@
  "area4:masjid tengku ahmad, kuantan": null,
  "area4:masjid tengku ahmad": null,
  "area4:bandar jerantut, kuantan": null,
- "area4:yvelines": null
+ "area4:yvelines": null,
+ "area4:gombak, selangor, petaling jaya": null,
+ "area4:gombak, selangor": {
+  "lat": 3.3,
+  "lng": 101.7,
+  "label": "Gombak, Selangor",
+  "kind": "district"
+ },
+ "area4:dungun, kuala terengganu": {
+  "lat": 4.7773,
+  "lng": 103.424,
+  "label": "Kuala Dungun, Kampung Teluk Lipat",
+  "kind": "quarter"
+ },
+ "area4:threads, ekin": null,
+ "area4:julau": {
+  "lat": 1.8198,
+  "lng": 111.899,
+  "label": "Julau, Bahagian Sarikei",
+  "kind": "county"
+ },
+ "area4:pakan, julau": null,
+ "area4:gombak, selangor, kuala lumpur": null,
+ "area4:tampin, alor gajah": null,
+ "area4:puncak alam": {
+  "lat": 3.2342,
+  "lng": 101.4258,
+  "label": "Bandar Puncak Alam, Kuala Selangor",
+  "kind": "town"
+ }
 }
