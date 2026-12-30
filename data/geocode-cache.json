@@ -5412,5 +5412,18 @@
   "label": "Kamunting, Larut",
   "kind": "town"
  },
- "area4:kamunting, perak, kuala lumpur": null
+ "area4:kamunting, perak, kuala lumpur": null,
+ "area4:jalan nagasari": {
+  "lat": 3.1487,
+  "lng": 101.7089,
+  "label": "Jalan Nagasari, Bukit Bintang",
+  "kind": "residential"
+ },
+ "area4:section 9, shah alam": {
+  "lat": 3.0835,
+  "lng": 101.5276,
+  "label": "Seksyen 9, Shah Alam",
+  "kind": "quarter"
+ },
+ "area4:ekspreswe central": null
 }
