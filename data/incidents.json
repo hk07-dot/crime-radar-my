@@ -674,109 +674,6 @@
   "precision": "area"
  },
  {
-  "type": "kidnap",
-  "title": "Dakwa diculik, mangsa dan suspek dipercayai saling mengenali",
-  "link": "https://www.kosmo.com.my/2026/10/28/dakwa-diculik-mangsa-dan-suspek-dipercayai-saling-mengenali/",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-28T07:00:00.000Z",
-  "place": "Bangi Avenue, Kajang",
-  "area": "Bangi Avenue, Bangi Lama",
-  "lat": 2.899,
-  "lng": 101.7929,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1428891/pelayan-restoran-disamun-orang-dikenali-bukan-diculik",
-    "title": "Pelayan restoran disamun orang dikenali bukan diculik"
-   },
-   {
-    "outlet": "Facebook",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX05adlVfZldLUWREdlgyWnItdWswSmRnQkVkR010cENMVEE3TTN6MFZFZ0FfTWR0ZEFoMFQ2eWZGdTBGNzdVaHFkTHM3eUd2S3BfZjJtUWpINnZuSUtocFd4YW43NXFHX3lES3FxVGtlX2RsQ0NlUW5EcXJuaHVTbkZWY2g1RzlDczBXMmtPdjd3WlVZc2hPOS1xaGpneFFocjYtTm53b1VBWXhtRGtWU29kRHo1TXZ2aGhmQzV0SjlUcVFlUWZ0TmQtRlJUclNOa2RlN2U0SnRYdUhqVGRj?oc=5",
-    "title": "Tular Dakwa Diculik Di Bangi Avenue Tidak Benar #MGFlash Dakwaan seorang pelayan restoran kononnya disamun dan diculik dalam kejadian di Bangi Avenue semalam dan tular di media sosial adalah tidak benar. Sebaliknya, rakaman kamera litar terturt"
-   }
-  ]
- },
- {
-  "type": "murder",
-  "title": "Bekas ketua ESSCOM dakwa ada alibi ketika pemandu e-hailing dibunuh",
-  "link": "https://www.hmetro.com.my/mutakhir/2026/10/1429058/bekas-ketua-esscom-dakwa-ada-alibi-ketika-pemandu-e-hailing-dibunuh",
-  "outlet": "Harian Metro",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-28T07:00:00.000Z",
-  "place": "Tawau",
-  "area": "Tawau, Bahagian Tawau",
-  "lat": 4.2435,
-  "lng": 117.8853,
-  "precision": "town"
- },
- {
-  "type": "break_in",
-  "title": "Tiga ditahan bantu siasatan kes pecah masuk studio seni di Klang",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUpFakVhTFpUM19oYk9JRW1yMjdSUy01ci1xYXVTMHhvUUtqVVhzbE04RlFlY0UwZkdKWVpQTzhDcl93Y1A5WHNxUHREODRWY1VRUEVYbWYxN0VFY0VyQmVFYlVfV1JFSFdoV2NGb3czNktha0ZheFdpWUNwMThEclZrckNyTTc1M3E0dlJqZFpJQ1BqQmZYLVdUelUtd0RqY3IxRXc0VE1TUnIwZ29wR19EdmZ5OVo2SmJsVjZHMUFfZ9IBXEFVX3lxTFB0LUJfLXI1a1pUalNaMENqWlFfbjNOUEV4dTZDdUw5V0VIakJPd1pfSFpwMXM0TGI5TFVuX0RfM3BGU2VIRmxhaDRMTUpqWTZLbkUzOVlzWWp2empB?oc=5",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-28T07:00:00.000Z",
-  "place": "Klang",
-  "area": "Bandaraya Klang, Klang",
-  "lat": 3.0448,
-  "lng": 101.4447,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "MalaysiaGazette",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmdBcGIxRWliTnFvb202eE12ZGV0MVdsdk1GZ0VHejNxQUdrTlB1YnZnMFpIRURxM2ItYV9rME9SRzJDWkYyMk45RG14Y3hCaHJxZUhwLXRhbkt6Z21lYTdLWUFKMW9OdkRsdVQ3U0hBa0pCZUNVaDJRcnBJQmlyNlB4eTRhYUx6S3JSYUFnMkhyNDZNOVlJ?oc=5",
-    "title": "Tiga lelaki ditahan pecah masuk studio seni di Klang"
-   }
-  ]
- },
- {
-  "type": "break_in",
-  "title": "Klang art studio loses nearly RM2,000 in pre-dawn break-in, three nabbed",
-  "link": "https://www.malaymail.com/news/malaysia/2026/10/28/three-detained-over-klang-art-studio-break-in-involving-nearly-rm2000-in-losses/241006",
-  "outlet": "Malay Mail",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-28T07:00:00.000Z",
-  "place": "Bandar Bukit Tinggi, Klang",
-  "area": "Bandar Bukit Tinggi, Bandaraya Klang",
-  "lat": 3.006,
-  "lng": 101.4369,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Perketat hukuman beli barangan curi",
-  "link": "https://www.tvsarawak.my/2026/10/28/perketat-hukuman-beli-barangan-curi/",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-28T07:00:00.000Z",
-  "place": "Kota Samarahan",
-  "area": "Kota Samarahan, Samarahan",
-  "lat": 1.4637,
-  "lng": 110.4891,
-  "precision": "town"
- },
- {
-  "type": "police_case",
-  "title": "Sindiket pecah kubur tumpas, sembilan lelaki tempatan ditangkap",
-  "link": "https://themalaysiapress.com/2026/10/28/sindiket-pecah-kubur-tumpas-sembilan-lelaki-tempatan-ditangkap/",
-  "outlet": "THE MALAYSIA PRESS",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-28T03:43:40.000Z",
-  "place": "Kuching",
-  "area": "Kuching, Bahagian Kuching",
-  "lat": 1.5598,
-  "lng": 110.3454,
-  "precision": "town"
- },
- {
   "type": "murder",
   "title": "Remaja maut dibunuh: Polis tahan sembilan individu termasuk remaja 16 tahun",
   "link": "https://www.sinarharian.com.my/article/803709/berita/semasa/remaja-maut-dibunuh-polis-tahan-sembilan-individu-termasuk-remaja-16-tahun",
@@ -14185,6 +14082,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/810248/berita/semasa/polis-buru-suspek-pecah-rumah-di-seksyen-9",
     "title": "Polis buru suspek pecah rumah di Seksyen 9"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/pencuri-bolos-ikut-pintu-belakang-tak-berkunci-A2612_gKpKCa",
+    "title": "Pencuri bolos ikut pintu belakang tak berkunci"
    }
   ]
  },
@@ -14629,7 +14531,14 @@
   "area": "Lipis, Pahang",
   "lat": 4.3243,
   "lng": 101.9086,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/28/geng-curi-kabel-mati-ditembak-rakan-diberkas/",
+    "title": "Ahli geng curi kabel mati ditembak, rakan diberkas"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -14685,7 +14594,14 @@
   "area": "Kuching, Bahagian Kuching",
   "lat": 1.5598,
   "lng": 110.3454,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFJZUzV0bnc0aDdiLWMxZG9FMFdGd3JRY0VfZHU5NVJqX1hVZ0xLTkg4bEhLVUR6b2VIWGI5R3hIOEFoYzlSRGo0Q2o4RlJmTW9TRnhBd1lFTzhZVldWd0tQcm9RbWF3Q3hqMFQxN0REbHZxT2Z6T2doZWJOVF8tQWM3LWRtME9HTTE1NnRQS09JeXRBcjZJNmxMQWlxeXJUOFZIVGxVNmJzQjNxNGVzbkI4ZVVkMGlKaEVOOW5EdGdrbUcxZUpCa1JBUlR0UE1lcENISDIwS19jZ2lIY2tz?oc=5",
+    "title": "Malaysia Gazette. . Polis Cedera Tertembak Kaki Ketika Bergelut, 2 Suspek Ditahan #MGFlash Seorang anggota polis cedera pada paha kanan terkena tembakan dipercayai terlepas secara tidak sengaja daripada senjata api dibawanya ketika menahan dua suspek kes curi kenderaan, di Kuching semalam. #malaysiagazette #Polis #Cedera #Tertembak"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -15072,6 +14988,11 @@
     "outlet": "Kosmo: Suapan Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/29/video-dua-lelaki-pecah-stor-di-semenyih-diburu/?utm_source=rss&utm_medium=rss&utm_campaign=video-dua-lelaki-pecah-stor-di-semenyih-diburu",
     "title": "[VIDEO] Dua lelaki pecah stor di Semenyih diburu"
+   },
+   {
+    "outlet": "https://utusanmelayuplus.com/",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmw0dlEzZm13bkEzaHVyZWNIMGlCSlVCRTBtdUJEU1M3ZDZaUGRPN0x1bkVXZ3lyYmpkbWc5b1MzNjc2aTJCOGZCTGt4Y01QT19LQkphNWhVWDI3bTFCUGtQaHdYbFFtY1kxaW9oajNDOUwxaXFNTm5aNURlVjdWNUtUV3hnQU0?oc=5",
+    "title": "Polis buru dua suspek pecah masuk stor di Semenyih"
    }
   ]
  },
@@ -15144,5 +15065,19 @@
   "lat": 3.7974,
   "lng": 103.3219,
   "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Gold shop chain founder remanded for six more days in money laundering probe",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/28/gold-shop-chain-founder-remanded-for-six-more-days-in-money-laundering-probe/248703",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-28T02:52:00.000Z",
+  "place": "Sepang",
+  "area": "Sepang, Selangor",
+  "lat": 2.8009,
+  "lng": 101.7094,
+  "precision": "area"
  }
 ]
