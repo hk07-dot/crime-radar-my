@@ -5363,5 +5363,54 @@
  },
  "area4:sungai teluk renjuna, tumpat, kota bharu": null,
  "area4:sungai teluk renjuna, tumpat": null,
- "area4:sungai teluk renjuna, kota bharu": null
+ "area4:sungai teluk renjuna, kota bharu": null,
+ "area4:puchong utama, selangor, kuala lumpur": null,
+ "area4:puchong utama, selangor": null,
+ "area4:puchong utama, kuala lumpur": null,
+ "area4:puchong utama": {
+  "lat": 3.0641,
+  "lng": 101.6124,
+  "label": "Sunway Utama, PJS 9",
+  "kind": "residential"
+ },
+ "area4:jalan nagasari, kuala lumpur": {
+  "lat": 3.1487,
+  "lng": 101.7089,
+  "label": "Jalan Nagasari, Bukit Bintang",
+  "kind": "residential"
+ },
+ "area4:felda mempaga, bentong": {
+  "lat": 3.5391,
+  "lng": 101.9791,
+  "label": "Kawasan Kediaman Pegawai-Pegawai Penjara Bentong, Felda Mempaga 1",
+  "kind": "residential"
+ },
+ "area4:rembau, seremban": null,
+ "area4:sungai miak, jalan lama, bentong": null,
+ "area4:sungai miak, jalan lama": null,
+ "area4:sungai miak, bentong": null,
+ "area4:sungai miak": null,
+ "area4:pontianak": null,
+ "area4:sky plus arena, pontianak": null,
+ "area4:sky plus arena": null,
+ "area4:taman warisan, kuala selangor": {
+  "lat": 3.3309,
+  "lng": 101.2579,
+  "label": "Taman Warisan, Bandar Malawati",
+  "kind": "neighbourhood"
+ },
+ "area4:taman warisan, sabak bernam": null,
+ "area4:taman warisan": null,
+ "area4:kuala selangor, sabak bernam": null,
+ "area4:kilometer 72, jalan teluk, sabak bernam": null,
+ "area4:kilometer 72, jalan teluk": null,
+ "area4:kilometer 72, sabak bernam": null,
+ "area4:kilometer 72": null,
+ "area4:kamunting, perak": {
+  "lat": 4.8902,
+  "lng": 100.734,
+  "label": "Kamunting, Larut",
+  "kind": "town"
+ },
+ "area4:kamunting, perak, kuala lumpur": null
 }

@@ -14643,7 +14643,14 @@
   "area": "Petaling Jaya, Petaling",
   "lat": 3.0989,
   "lng": 101.6454,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/seludup-dadah-guna-aset-tentera-pegawai-kanan-tudm-ditahan-sprm/?utm_source=rss&utm_medium=rss&utm_campaign=seludup-dadah-guna-aset-tentera-pegawai-kanan-tudm-ditahan-sprm",
+    "title": "Seludup dadah guna aset tentera: Pegawai kanan TUDM ditahan SPRM"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -14817,11 +14824,23 @@
   "source": "news",
   "verified": true,
   "publishedAt": "2026-12-29T00:28:41.000Z",
-  "place": "Kuala Lumpur",
-  "area": "Kuala Lumpur, Malaysia",
-  "lat": 3.1517,
-  "lng": 101.6942,
-  "precision": "town"
+  "place": "Jalan Nagasari, Kuala Lumpur",
+  "area": "Jalan Nagasari, Bukit Bintang",
+  "lat": 3.1487,
+  "lng": 101.7089,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Portal Berita RTM",
+    "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/ragut-polis-kesan-mangsa-suspek/",
+    "title": "Ragut: Polis kesan mangsa, suspek"
+   },
+   {
+    "outlet": "Kosmo Online",
+    "link": "https://www.kosmo.com.my/2026/12/30/video-polis-buru-peragut-jalan-nagasari/",
+    "title": "[VIDEO] Polis buru peragut Jalan Nagasari"
+   }
+  ]
  },
  {
   "type": "kidnap",
@@ -15069,7 +15088,14 @@
   "area": "Kuantan, Pahang",
   "lat": 3.7974,
   "lng": 103.3219,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/30/suspected-cable-thief-drives-against-traffic-on-east-coast-expressway-in-chase-with-pahang-police/248998",
+    "title": "Suspected cable thief drives against traffic on East Coast Expressway in chase with Pahang police"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -15103,6 +15129,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/810517/berita/semasa/tiga-lelaki-diberkas-polis-rampas-tiga-kereta-syabu",
     "title": "Tiga lelaki diberkas, polis rampas tiga kereta, syabu"
+   },
+   {
+    "outlet": "Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFJVVHluQ2ppYVBYOUxacmduVmZidzJHd2pYYnBEa3lTX2NBdy1ieUxFdXNFeXE5dWNpS1lIZl90dGhCZ2FLamJBT1FlSUh0WDZIUzZzaHc4aHJtc2VIRUxEQUxEbzJFQS13anhKSE15NmFWYkpfcUlKLUpiWXhHQ2RYSVZFSUtVN1pIX0lnR3hsdEVDVm1aWFU1TVBZcnFvRlJHdkhyVWE4TndzNTFOam5YSEdzb2JpTEdfNHJLNFdZa3k1NFk5aUhNUU5VX18wZThlbWZTNDdaRDVsY0E?oc=5",
+    "title": "3 Lelaki Ditahan Kes Pecah Rumah, Curi Kenderaan Di Kajang #MGFlash Ketua Polis Daerah Kajang, Asisten Komisioner Naazron Abdul Yusof berkata, pihaknya menerima laporan polis berhubung kejadian di Bandar Mahkota Cheras pada jam 9.07 pagi, semalam. #malaysiagazette #Lelaki #Ditahan #Pecah"
    }
   ]
  },
@@ -15154,12 +15185,22 @@
   "area": "Majlis Perbandaran Kajang, Hulu Langat",
   "lat": 2.9948,
   "lng": 101.7897,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Malaysia Tribune",
     "link": "https://malaysiatribune.news/lelaki-menyamar-wanita-disyaki-pecah-rumah-di-empat-lokasi-ditahan/",
     "title": "Lelaki menyamar wanita, disyaki pecah rumah di empat lokasi ditahan"
+   },
+   {
+    "outlet": "MalaysiaGazette",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0QwYkRBd09lcUJjRjd3UDBMOTBzQ0J4b0t0REdwUDU4VzVyaDFZMGFscDYxZHJZUzltcUJ6dDBMeXNvckp2QjdCMlAzUlZhNHNPWE12WXRtNllLQXctODhvcnFYbENaVlk5N3duaWExOC1DRjE1QldtZG1rVFB4ZEw1enl6MmVESG1XNjdJYWdwb3dReS1VOEtnendvWUlHVTBFMjE3bms?oc=5",
+    "title": "Lelaki menyamar wanita pecah rumah antara empat ditahan di Kajang"
+   },
+   {
+    "outlet": "The Sun Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVm4xSGRZSEVOa0UzYm5WMHVWUTJ1a3gwaTVwcFZVd0hERUN2dVg2MHFUa0Z5SC1vNWtxNjkyRERjYXlSbkQ0MHRhaGFUV2tfVmFtVVpraG0zUFpHbmZmWVZLZlpmU3RJRFhqMGRHTjhTTzVtYi1XeHhaRGJvRFhXbWdWamMtOUtpTzVWQWxSeks5S0pPcE9v?oc=5",
+    "title": "Man in woman’s disguise among four arrested in Kajang burglary probes"
    }
   ]
  },
@@ -15175,7 +15216,19 @@
   "area": "Wangsa Maju, Kuala Lumpur",
   "lat": 3.2024,
   "lng": 101.7395,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Buletin TV3",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzl6QWN3MzdkR25nNkpuVUQ1Z2ctSlJWRl8ydVlNcmFpellpWC16QUF4QVBxR3VjR0twSEx4eUluY0twOGtSZ1ZWSU5RTUFScW9Gdm9JV2FiNmRDWjRDZEMzemJ5a05JMWRXUGNPQ2pXV2FVTEhoWGJMNVVsREJvbFlkRlJyR3o1UlJlc3hWTGJvUjdZaDc1NHJVd25fcms?oc=5",
+    "title": "Polis buru kumpulan individu disyaki curi kabel di Wangsa Maju"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPak5CNjBNZklnZHh2UjZ3b21KUUR3VC1PeUl5V0VkYTQ2ODBoNDJrV2NNS1lpZ1UyLXhPQnVNZGNvdTd6VTczXzVNbXpua1BKTW8yOF81UEFiMmF0YjR1cndDaU1oX0s0MFZfU3lpenBoa2tvc3Jjak9WUXpyVEV6azRnZkZTdzlPcDBxVlhHb2tua0FYeUNkZGx1RDdUcjZkbkR1ZGdnRWVlc09qX2dxWGZDWWZpcG5HdVJSbXhpZklfMTl0R2lGckNR0gHKAUFVX3lxTE9qTkI2ME1mSWdkeHZSNndvbUpRRHdULU95SXlXRWRhNDY4MGg0MmtXY01LWWlnVTIteE9CdU1kY291N3pVNzNfNU1tem5rUEpNbzI4XzVQQWIyYXRiNHVyd0NpTWhfSzQwVl9TeWl6cGhra29zcmNqT1ZRenJURXprNGdmRlN3OU9wMHFWWEdva25rQVh5Q2RkbHVEN1RyNmRuRHVkZ2dFZWVzT2pfZ3FYZkNZZmlwbkd1UlJteGlmSV8xOXRHaUZyQ1E?oc=5",
+    "title": "Curi kabel awal pagi di Wangsa Maju, polis buru sekumpulan individu dalam video tular"
+   }
+  ]
  },
  {
   "type": "break_in",
@@ -15281,5 +15334,199 @@
   "lat": 3.0833,
   "lng": 101.8333,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Baby girl’s body believed thrown from Puchong condo unit, mother among two arrested",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/30/baby-girls-body-believed-thrown-from-puchong-condo-unit-mother-among-two-arrested/249009",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T14:45:00.000Z",
+  "place": "Puchong Utama",
+  "area": "Sunway Utama, PJS 9",
+  "lat": 3.0641,
+  "lng": 101.6124,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/30/2-women-nabbed-after-newborn-found-in-condo-trash-bag",
+    "title": "Pair nabbed after newborn thrown from condo in trash bag"
+   }
+  ]
+ },
+ {
+  "type": "theft",
+  "title": "Polis buru suspek curi kabel selepas dikejar 20 km",
+  "link": "https://malaysiatribune.news/polis-buru-suspek-curi-kabel-selepas-dikejar-20-km/",
+  "outlet": "Malaysia Tribune",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T13:24:09.000Z",
+  "place": "FELDA Mempaga, Bentong",
+  "area": "Kawasan Kediaman Pegawai-Pegawai Penjara Bentong, Felda Mempaga 1",
+  "lat": 3.5391,
+  "lng": 101.9791,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/30/suspected-cable-thief-escapes-after-driving-against-traffic-in-police-chase",
+    "title": "Suspected cable thief escapes after driving against traffic in police chase"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Pegawai kanan TUDM ditahan, disyaki terima rasuah salah guna aset ketenteraan bagi penyeludupan",
+  "link": "https://www.utusan.com.my/nasional/2026/12/pegawai-kanan-tudm-ditahan-disyaki-terima-rasuah-salah-guna-aset-ketenteraan-bagi-penyeludupan/?utm_source=rss&utm_medium=rss&utm_campaign=pegawai-kanan-tudm-ditahan-disyaki-terima-rasuah-salah-guna-aset-ketenteraan-bagi-penyeludupan",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T13:05:57.000Z",
+  "place": "Putrajaya",
+  "area": "Putrajaya, Malaysia",
+  "lat": 2.9384,
+  "lng": 101.6922,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Pegawai kanan TUDM ditahan bantu siasatan salah guna aset untuk aktiviti penyeludupan",
+  "link": "https://utusansarawak.com.my/pegawai-kanan-tudm-ditahan-bantu-siasatan-salah-guna-aset-untuk-aktiviti-penyeludupan/?utm_source=rss&utm_medium=rss&utm_campaign=pegawai-kanan-tudm-ditahan-bantu-siasatan-salah-guna-aset-untuk-aktiviti-penyeludupan",
+  "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T13:03:20.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/30/macc-arrests-senior-rmaf-officer-over-alleged-bribes-to-let-syndicate-smuggle-drugs-using-military-assets/249003",
+    "title": "MACC arrests senior RMAF officer over alleged bribes to let syndicate smuggle drugs using military assets"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://www.hmetro.com.my/utama/2026/12/1454794/terima-rasuah-sindiket-penyeludupan-pegawai-kanan-tudm-ditahan",
+    "title": "Terima rasuah sindiket penyeludupan: Pegawai kanan TUDM ditahan"
+   }
+  ]
+ },
+ {
+  "type": "murder",
+  "title": "Mother killed, three-year-old daughter seriously injured after lorry driven by husband overturns in Rembau",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/30/mother-killed-three-year-old-daughter-seriously-injured-after-lorry-driven-by-husband-overturns-in-rembau/249004",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T12:59:00.000Z",
+  "place": "Seremban",
+  "area": "Seremban, Negeri Sembilan",
+  "lat": 2.7231,
+  "lng": 101.9401,
+  "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Fake voices, stolen identities and online fraud in the crosshairs of Malaysia’s new cybercrime law",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/30/fake-voices-stolen-identities-and-online-fraud-in-the-crosshairs-of-malaysias-new-cybercrime-law/249001",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T12:34:00.000Z",
+  "place": "Putrajaya",
+  "area": "Putrajaya, Malaysia",
+  "lat": 2.9384,
+  "lng": 101.6922,
+  "precision": "town"
+ },
+ {
+  "type": "theft",
+  "title": "Curi kabel: Polis giat kesan suspek",
+  "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/curi-kabel-polis-giat-kesan-suspek/",
+  "outlet": "Portal Berita RTM",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T12:33:31.000Z",
+  "place": "Bentong",
+  "area": "Bentong, Pahang",
+  "lat": 3.3625,
+  "lng": 102.0173,
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810550/berita/semasa/lawan-arus-ketika-dikejar-polis-suspek-curi-kabel-tinggalkan-kereta-di-ladang-sawit",
+    "title": "Lawan arus ketika dikejar polis, suspek curi kabel tinggalkan kereta di ladang sawit"
+   }
+  ]
+ },
+ {
+  "type": "snatch_theft",
+  "title": "Watch out for spiked drinks and snatch thieves, Penang police warn New Year’s Eve revellers",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/30/watch-out-for-spiked-drinks-and-snatch-thieves-penang-police-warn-new-years-eve-revellers/248999",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T12:10:00.000Z",
+  "place": "George Town",
+  "area": "George Town, Pulau Pinang",
+  "lat": 5.4142,
+  "lng": 100.3287,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Lolos sekatan, dua lelaki warga asing dikejar 29 km",
+  "link": "https://www.kosmo.com.my/2026/12/30/lolos-sekatan-dua-lelaki-warga-asing-dikejar-29-km/?utm_source=rss&utm_medium=rss&utm_campaign=lolos-sekatan-dua-lelaki-warga-asing-dikejar-29-km",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T09:46:02.000Z",
+  "place": "Kuala Selangor",
+  "area": "Kuala Selangor, Selangor",
+  "lat": 3.3621,
+  "lng": 101.3456,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Lari sekatan jerat diri, dua lelaki termasuk warga asing ditahan",
+  "link": "https://www.sinarharian.com.my/article/810538/berita/semasa/lari-sekatan-jerat-diri-dua-lelaki-termasuk-warga-asing-ditahan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T09:22:00.000Z",
+  "place": "Sabak Bernam",
+  "area": "Sabak Bernam, Selangor",
+  "lat": 3.6871,
+  "lng": 101.0581,
+  "precision": "town"
+ },
+ {
+  "type": "rape_sexual",
+  "title": "Mahkamah kekal sabitan persetubuhan luar tabii, cabul terhadap bekas peronda polis",
+  "link": "https://www.malaysiakini.com/news/917451-mahkamah-kekal-sabitan-persetubuhan-luar-tabii-cabul-terhadap-bekas-peronda-polis",
+  "outlet": "Malaysiakini BM",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T09:01:48.000Z",
+  "place": "Kamunting, Perak",
+  "area": "Kamunting, Larut",
+  "lat": 4.8902,
+  "lng": 100.734,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810542/berita/semasa/hukuman-jel-bekas-anggota-peronda-polis-lakukan-persetubuhan-luar-tabii-cabul-pelajar-kekal",
+    "title": "Hukuman jel bekas anggota peronda polis lakukan persetubuhan luar tabii, cabul pelajar kekal"
+   }
+  ]
  }
 ]
