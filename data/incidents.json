@@ -15418,6 +15418,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/810557/berita/semasa/seludup-dadah-guna-aset-tentera-pegawai-kanan-tudm-ditahan-sprm",
     "title": "Seludup dadah guna aset tentera: Pegawai kanan TUDM ditahan SPRM"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/31/rmaf-lieutenant-colonel-remanded-six-days-over-alleged-bribes-to-let-drug-smugglers-use-military-assets/249064",
+    "title": "RMAF lieutenant-colonel remanded six days over alleged bribes to let drug smugglers use military assets"
    }
   ]
  },
@@ -15623,6 +15628,83 @@
   "area": "Jerantut, Pahang",
   "lat": 4.2834,
   "lng": 102.5575,
+  "precision": "town"
+ },
+ {
+  "type": "break_in",
+  "title": "5 lelaki bertopeng pecah masuk kedai serbaneka di Sungai Petani, larikan peti besi dan rokok",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRy10TUxqNi1sZDhYblgzbEZKc2RXMENhMk9WM1BYbzlPcm1oV1JJcXRrRUlYeWJZMlI4RndYcmw1MTN5RVN2MnZGajlCTmNNVXZVQXVyekx0ZWktTGtzY3V2elhyRzhzc2dnOEg2UnRJcmhPV1dkY0tVdTREWHZyWHIxc01BMkdqdDZDSlFHUko3UjZleFY0ODIxaUpVSmJmYXlJWkhXZFEtRU1oV2ttN2FSeUlyUXd1Y2h1LVdZWUJHV3ZzaWx6RGhyYklLMnQ0dmtVNWZB0gHIAUFVX3lxTE8tRzhnQjNSNDZ1X3B4Y3dRSUFUMXBzNm9SQS1ob013bHRpX3UycXNjWDFzUmlsVm5BV3NLZWpVNmRicEo2bHBYYjI3bUZabUE2OXFCX0dXZk44UTJWbVpZSS1SOTZLUmhMclpjMkozRy13aWZJTTdKSFRnV0RwN2RLaXE0b0FHc0I3QzdDRFA0RHgtVUROa3ZNblRlSW9SeHQ5OXRvZUxLN0czcjR4LUJhSUFJMTh0MlIxdlZhWHo1SXdMVl9lQi1f?oc=5",
+  "outlet": "Berita Harian",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-31T08:59:18.000Z",
+  "place": "Sungai Petani",
+  "area": "Sungai Petani, Kuala Muda",
+  "lat": 5.6435,
+  "lng": 100.487,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810662/berita/semasa/peti-besi-rokok-lesap-kedai-serbaneka-rugi-rm5000",
+    "title": "Peti besi, rokok lesap, kedai serbaneka rugi RM5,000"
+   }
+  ]
+ },
+ {
+  "type": "drugs",
+  "title": "Seludup dadah guna aset tentera: Pegawai TUDM ditahan SPRM pernah bertugas di Pangkalan Udara Labuan",
+  "link": "https://www.sinarharian.com.my/article/810663/berita/semasa/seludup-dadah-guna-aset-tentera-pegawai-tudm-ditahan-sprm-pernah-bertugas-di-pangkalan-udara-labuan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-31T08:36:00.000Z",
+  "place": "Shah Alam",
+  "area": "Shah Alam, Petaling",
+  "lat": 3.0739,
+  "lng": 101.5185,
+  "precision": "town"
+ },
+ {
+  "type": "robbery",
+  "title": "Baru 21 tahun, suspek samun dan pukul dua wanita ada 12 rekod lampau",
+  "link": "https://www.sinarharian.com.my/article/810650/berita/semasa/baru-21-tahun-suspek-samun-dan-pukul-dua-wanita-ada-12-rekod-lampau",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-31T07:06:00.000Z",
+  "place": "Bera",
+  "area": "Bera, Pahang",
+  "lat": 3.2367,
+  "lng": 102.5418,
+  "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Motorcyclist killed in collision with car on Jalan Bundusan in Penampang, police seek witnesses",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/31/motorcyclist-killed-in-collision-with-car-on-jalan-bundusan-in-penampang-police-seek-witnesses/249085",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-31T06:31:00.000Z",
+  "place": "Penampang",
+  "area": "Penampang, Bahagian Pantai Barat",
+  "lat": 5.8626,
+  "lng": 116.1138,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Kes kutipan caj BMS: Pegawai diplomatik dilepas dengan jaminan SPRM",
+  "link": "https://www.sinarharian.com.my/article/810640/berita/semasa/kes-kutipan-caj-bms-pegawai-diplomatik-dilepas-dengan-jaminan-sprm",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-31T05:52:00.000Z",
+  "place": "Putrajaya",
+  "area": "Putrajaya, Malaysia",
+  "lat": 2.9384,
+  "lng": 101.6922,
   "precision": "town"
  }
 ]

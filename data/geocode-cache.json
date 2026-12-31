@@ -5443,5 +5443,23 @@
   "lng": 101.649,
   "label": "Seksyen 6, Petaling Jaya",
   "kind": "neighbourhood"
- }
+ },
+ "area4:pangkalan udara labuan, shah alam": null,
+ "area4:pangkalan udara labuan": null,
+ "area4:riverfront city, sungai petani": null,
+ "area4:riverfront city": null,
+ "area4:mile 4, kuching": null,
+ "area4:mile 4": null,
+ "area4:taman merbau indah, triang, bera": null,
+ "area4:taman merbau indah, triang": null,
+ "area4:taman merbau indah, bera": null,
+ "area4:taman merbau indah": {
+  "lat": 5.4494,
+  "lng": 100.4358,
+  "label": "Taman Merbau Indah, Pengkalan Macang",
+  "kind": "neighbourhood"
+ },
+ "area4:taman go, penampang": null,
+ "area4:taman go": null,
+ "area4:mei 2025": null
 }
