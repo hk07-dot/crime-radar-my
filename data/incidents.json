@@ -15423,6 +15423,11 @@
     "outlet": "Malay Mail",
     "link": "https://www.malaymail.com/news/malaysia/2026/12/31/rmaf-lieutenant-colonel-remanded-six-days-over-alleged-bribes-to-let-drug-smugglers-use-military-assets/249064",
     "title": "RMAF lieutenant-colonel remanded six days over alleged bribes to let drug smugglers use military assets"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810684/berita/semasa/dua-lagi-pegawai-tudm-ditahan-kes-seludup-dadah-guna-aset-tentera",
+    "title": "Dua lagi pegawai TUDM ditahan kes seludup dadah guna aset tentera"
    }
   ]
  },
@@ -15449,6 +15454,11 @@
     "outlet": "Harian Metro",
     "link": "https://www.hmetro.com.my/utama/2026/12/1454794/terima-rasuah-sindiket-penyeludupan-pegawai-kanan-tudm-ditahan",
     "title": "Terima rasuah sindiket penyeludupan: Pegawai kanan TUDM ditahan"
+   },
+   {
+    "outlet": "Dayak Daily",
+    "link": "https://dayakdaily.com/macc-detains-two-more-royal-malaysian-air-force-officers-in-connection-with-drug-smuggling-case/",
+    "title": "MACC detains two more Royal Malaysian Air Force officers in connection with drug smuggling case"
    }
   ]
  },
@@ -15706,5 +15716,40 @@
   "lat": 2.9384,
   "lng": 101.6922,
   "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Dua lagi pegawai TUDM ditahan",
+  "link": "https://www.utusan.com.my/nasional/2026/12/dua-lagi-pegawai-tudm-ditahan/?utm_source=rss&utm_medium=rss&utm_campaign=dua-lagi-pegawai-tudm-ditahan",
+  "outlet": "Utusan Malaysia: Suapan Utusan Malaysia",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-31T12:03:49.000Z",
+  "place": "Petaling Jaya",
+  "area": "Petaling Jaya, Petaling",
+  "lat": 3.0989,
+  "lng": 101.6454,
+  "precision": "town"
+ },
+ {
+  "type": "robbery",
+  "title": "Suspek ditahan kurang lapan jam selepas samun bersenjata",
+  "link": "https://www.astroawani.com/berita-malaysia/suspek-ditahan-kurang-lapan-jam-selepas-samun-bersenjata",
+  "outlet": "Astro Awani",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-31T04:30:00.000Z",
+  "place": "Taman Duyong Bestari",
+  "area": "Taman Duyong Bestari, Duyong",
+  "lat": 2.2027,
+  "lng": 102.3087,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian",
+    "link": "https://www.sinarharian.com.my/article/810627/berita/semasa/bersenjatakan-sabit-lelaki-cekik-pekerja-kedai-roti-sebelum-samun-rm400",
+    "title": "Bersenjatakan sabit, lelaki cekik pekerja kedai roti sebelum samun RM400"
+   }
+  ]
  }
 ]

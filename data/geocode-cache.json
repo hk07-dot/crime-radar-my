@@ -5461,5 +5461,20 @@
  },
  "area4:taman go, penampang": null,
  "area4:taman go": null,
- "area4:mei 2025": null
+ "area4:mei 2025": null,
+ "area4:siak, riau": null,
+ "area4:siak": null,
+ "area4:taman seri duyong fasa": null,
+ "area4:taman duyong bestari": {
+  "lat": 2.2027,
+  "lng": 102.3087,
+  "label": "Taman Duyong Bestari, Duyong",
+  "kind": "neighbourhood"
+ },
+ "area4:taman duyong": {
+  "lat": 2.2027,
+  "lng": 102.3087,
+  "label": "Taman Duyong Bestari, Duyong",
+  "kind": "neighbourhood"
+ }
 }
