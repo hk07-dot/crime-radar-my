@@ -5476,5 +5476,13 @@
   "lng": 102.3087,
   "label": "Taman Duyong Bestari, Duyong",
   "kind": "neighbourhood"
- }
+ },
+ "area4:taman duyong be": {
+  "lat": 2.2027,
+  "lng": 102.3087,
+  "label": "Taman Duyong Bestari, Duyong",
+  "kind": "neighbourhood"
+ },
+ "area4:jalan, kuantan": null,
+ "area4:sungai teluk renjuna": null
 }
