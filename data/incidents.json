@@ -625,55 +625,6 @@
   "precision": "area"
  },
  {
-  "type": "theft",
-  "title": "Polis tahan empat lelaki disyaki cuba curi kabel di UUM",
-  "link": "https://thesun.my/berita/polis-tahan-empat-lelaki-disyaki-cuba-curi-kabel-di-uum/",
-  "outlet": "The Sun Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-29T23:33:59.000Z",
-  "place": "Alor Setar",
-  "area": "Alor Setar, Kota Setar",
-  "lat": 6.1232,
-  "lng": 100.3684,
-  "precision": "town"
- },
- {
-  "type": "break_in",
-  "title": "Wang tunai, tiga komputer riba hilang kes pecah masuk sekolah",
-  "link": "https://www.utusan.com.my/nasional/2026/10/wang-tunai-tiga-komputer-riba-hilang-kes-pecah-masuk-sekolah/",
-  "outlet": "Utusan Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-29T12:36:00.000Z",
-  "place": "Sungai Siput",
-  "area": "Sungai Siput, Kuala Kangsar",
-  "lat": 4.8197,
-  "lng": 101.0722,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Sinar Harian",
-    "link": "https://www.sinarharian.com.my/article/802499/berita/semasa/individu-bertopeng-pecah-masuk-sekolah",
-    "title": "Individu bertopeng pecah masuk sekolah"
-   }
-  ]
- },
- {
-  "type": "theft",
-  "title": "Empat lelaki cuba curi kabel dalam UUM dicekup",
-  "link": "https://www.kosmo.com.my/2026/10/29/empat-lelaki-cuba-curi-kabel-dalam-uum-dicekup/",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-29T07:00:00.000Z",
-  "place": "Sintok",
-  "area": "Sintok, Bukit Kachi",
-  "lat": 6.4451,
-  "lng": 100.4811,
-  "precision": "area"
- },
- {
   "type": "murder",
   "title": "Remaja maut dibunuh: Polis tahan sembilan individu termasuk remaja 16 tahun",
   "link": "https://www.sinarharian.com.my/article/803709/berita/semasa/remaja-maut-dibunuh-polis-tahan-sembilan-individu-termasuk-remaja-16-tahun",
@@ -14537,6 +14488,11 @@
     "outlet": "Kosmo Online",
     "link": "https://www.kosmo.com.my/2026/12/28/geng-curi-kabel-mati-ditembak-rakan-diberkas/",
     "title": "Ahli geng curi kabel mati ditembak, rakan diberkas"
+   },
+   {
+    "outlet": "Malaysia Tribune",
+    "link": "https://malaysiatribune.news/suspek-curi-kabel-maut-ditembak-selepas-cuba-rempuh-polis/",
+    "title": "Suspek curi kabel maut ditembak selepas cuba rempuh polis"
    }
   ]
  },
@@ -14790,6 +14746,21 @@
     "outlet": "Berita Harian",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRkdQZFN0YUxjSThLVVJnbjZMd01DRDlLWmZhQWFab04zVmc5VW9iejYxdHFBd241RUpnLWMxc0ExTXlqZ1FuZDVGSUdYdVBsa0NIYk94RkNYa0habW9uazRrWGdvRUxZaVZ1ak9ldEFkRGlvT2tPRWViYTUtU3R2ejNUUDE5MkktaERRWDg0bXBVUjI4R1dFc0ZYN09zODdIbFB1WVFmM3RwZ3VLamMyZmFoSzVQbTFCVVEyRXJB0gG-AUFVX3lxTFBGR1BkU3RhTGNJOEtVUmduNkx3TUNEOUtaZmFBYVpvTjNWZzlVb2J6NjF0cUF3bjVFSmctYzFzQTFNeWpnUW5kNUZJR1h1UGxrQ0hiT3hGQ1hrSFptb25rNGtYZ29FTFlpVnVqT2V0QWREaW9Pa09FZWJhNS1TdHZ6M1RQMTkySS1oRFFYODRtcFVSMjhHV0VzRlg3T3M4N0hsUHVZUWYzdHBndUtqYzJmYWhLNVBtMUJVUTJFckE?oc=5",
     "title": "Kastam rampas dadah, tembakau kunyah bernilai RM2.25 juta di KLIA"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810600/berita/semasa/wanita-uganda-ditahan-di-klia-sorok-kokain-rm1-40-juta-dalam-butang-baju",
+    "title": "Wanita Uganda ditahan di KLIA, sorok kokain RM1.40 juta dalam butang baju"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/31/cocaine-in-shirt-buttons-klia-customs-foils-rm14m-drug-smuggling-attempt/249029",
+    "title": "Cocaine in shirt buttons? KLIA Customs foils RM1.4m drug smuggling attempt"
+   },
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/jkdm-gagalkan-cubaan-seludup-kokain-rm1-40-juta/?utm_source=rss&utm_medium=rss&utm_campaign=jkdm-gagalkan-cubaan-seludup-kokain-rm1-40-juta",
+    "title": "JKDM gagalkan cubaan seludup kokain RM1.40 juta"
    }
   ]
  },
@@ -15236,6 +15207,11 @@
     "outlet": "Kosmo Online",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORXhCNUN3REJ5YVJ3RGZraHpJOWVrZnhCNTh3NzBDMTJVblNWSERvTzBaYlFZREdwd1gxRHpjcUZqdncwQnlub0dqelJqekdpajJZT0FtLTZoUjBHdU01U2h5d2VudHZGRWFkcjVURHhXMjlBMDZtTVQwLVBhakkyOTloSExuTVJqc3FoeDUzVTFvZzVfREgwVzNydmVfNFF4?oc=5",
     "title": "Penyamun berpakaian wanita pecah rumah di Kajang diberkas"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFZEUW1XdE1FSXdLQS1taWpSVHRJX1hWNm4zVEYxdkNBN25oUHdTbjJBbzhOMlkyLVNVNHVPNTJWS3VkX3hhejFDYjFBU1k5MWVtTHBibHUzQ2xraWstV1U1bVBnUFRFZnp5MmhNOG5zUlRnLWY2bDcwV3Bna2VMcTE4cHY2dzl4djNDZ05Vb1ZieEtteUNhVQ?oc=5",
+    "title": "Lelaki menyamar wanita pecah rumah di Kajang ditahan"
    }
   ]
  },
@@ -15605,6 +15581,48 @@
   "area": "Majlis Perbandaran Kajang, Hulu Langat",
   "lat": 2.9948,
   "lng": 101.7897,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Man arrested over viral Hulu Kelang petrol station brawl reportedly involving Datuk Seri and bikers",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/31/man-arrested-over-viral-hulu-kelang-petrol-station-brawl-reportedly-involving-datuk-seri-and-bikers/249028",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-31T01:58:00.000Z",
+  "place": "Hulu Kelang",
+  "area": "Hulu Kelang, Majlis Perbandaran Ampang Jaya",
+  "lat": 3.2099,
+  "lng": 101.7609,
+  "precision": "area"
+ },
+ {
+  "type": "break_in",
+  "title": "Dua beradik kembar dalang kes pecah rumah",
+  "link": "https://newswav.com/article/dua-beradik-kembar-dalang-kes-pecah-rumah-A2612_4VAqXU",
+  "outlet": "Newswav",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-30T04:45:00.000Z",
+  "place": "Seksyen 6, Seksyen",
+  "area": "Seksyen 6, Petaling Jaya",
+  "lat": 3.0937,
+  "lng": 101.649,
+  "precision": "area"
+ },
+ {
+  "type": "theft",
+  "title": "Tiga Pelajar Antara Enam Remaja Ditahan Disyaki Curi Tabung Masjid",
+  "link": "https://onetiger.com/tiga-pelajar-antara-enam-remaja-ditahan-disyaki-curi-tabung-masjid/",
+  "outlet": "One Tiger Arena",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2026-12-29T08:31:33.000Z",
+  "place": "Jerantut",
+  "area": "Jerantut, Pahang",
+  "lat": 4.2834,
+  "lng": 102.5575,
   "precision": "town"
  }
 ]

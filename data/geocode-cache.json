@@ -5425,5 +5425,23 @@
   "label": "Seksyen 9, Shah Alam",
   "kind": "quarter"
  },
- "area4:ekspreswe central": null
+ "area4:ekspreswe central": null,
+ "area4:hulu kelang, kuala lumpur": null,
+ "area4:hulu kelang": {
+  "lat": 3.2099,
+  "lng": 101.7609,
+  "label": "Hulu Kelang, Majlis Perbandaran Ampang Jaya",
+  "kind": "town"
+ },
+ "area4:bulandshahr": null,
+ "area4:lebuh raya pantai timur, kuantan": null,
+ "area4:lebuh raya pantai timur": null,
+ "area4:sungai miak, jalan lama, kuantan": null,
+ "area4:seksyen 6, seksyen, shah alam": null,
+ "area4:seksyen 6, seksyen": {
+  "lat": 3.0937,
+  "lng": 101.649,
+  "label": "Seksyen 6, Petaling Jaya",
+  "kind": "neighbourhood"
+ }
 }
