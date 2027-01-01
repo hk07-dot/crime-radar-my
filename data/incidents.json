@@ -521,110 +521,6 @@
   "precision": "town"
  },
  {
-  "type": "vandalism",
-  "title": "Empat lelaki ditahan disyaki terbabit dua kes khianat simbah cat di Miri",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQmVodkNuVUxTQzJSeWE0SWtmbEhka0lxN0hSa25xNWJ0NlE4OEhGTEFIdmNhX19lUXh6TmpYdmlIN3RRVkVlblQ5UlFHZU5NY21GeURFc1JIbzR0a1VTMlhaU2h6VzktWEdUSkRLRDM5OF90anlCR0pyM2pJSG1EdDlKM091VmNvcGVLV0xRbVJ3Z3FKTDZvUExqZ04zZWR4YmpWZE9EZUpzYmRsM2c?oc=5",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-30T07:00:00.000Z",
-  "place": "Miri",
-  "area": "Miri, Bahagian Miri",
-  "lat": 4.394,
-  "lng": 113.988,
-  "precision": "area"
- },
- {
-  "type": "robbery",
-  "title": "Polis tumpaskan sindiket rompakan, pecah rumah mewah di Sabah",
-  "link": "https://thesun.my/berita/polis-tumpaskan-sindiket-rompakan-pecah-rumah-mewah-di-sabah/",
-  "outlet": "The Sun Malaysia",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-30T07:00:00.000Z",
-  "place": "Kota Kinabalu",
-  "area": "Kota Kinabalu, Bahagian Pantai Barat",
-  "lat": 5.978,
-  "lng": 116.0729,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "TV Sabah News",
-    "link": "https://tvsabahnews.com/police-crush-armed-robbery-gang-six-arrested/",
-    "title": "Police Crush Armed Robbery Gang, Six Arrested"
-   },
-   {
-    "outlet": "TV Sabah News",
-    "link": "https://tvsabahnews.com/polis-tumpaskan-kumpulan-rompakan-bersenjata-enam-ditahan/",
-    "title": "Polis Tumpaskan Kumpulan Rompakan Bersenjata, Enam Ditahan"
-   },
-   {
-    "outlet": "Harian Metro",
-    "link": "https://www.hmetro.com.my/mutakhir/2026/10/1429482/enam-suspek-rompakan-pecah-rumah-miliki-75-rekod-jenayah-diberkas?source=widget",
-    "title": "Enam suspek rompakan, pecah rumah miliki 75 rekod jenayah diberkas"
-   },
-   {
-    "outlet": "Saluran 122",
-    "link": "https://www.tvsarawak.my/2026/10/29/polis-tumpaskan-geng-pecah-rumah-dan-rompakan-bersenjata/",
-    "title": "Polis tumpaskan geng pecah rumah dan rompakan bersenjata"
-   },
-   {
-    "outlet": "Malay Mail",
-    "link": "https://www.malaymail.com/news/malaysia/2026/10/30/sabah-police-cripple-armed-gang-behind-17-luxury-house-break-ins-involving-rm304500-in-losses/241208",
-    "title": "Sabah police cripple armed gang behind 17 luxury house break-ins involving RM304,500 in losses"
-   }
-  ]
- },
- {
-  "type": "robbery",
-  "title": "Malaysia Gazette. . Tiga Lelaki Didakwa Samun Kedai Emas Guna Parang Tiga lelaki mengaku tidak bersalah di Mahkamah Sesyen Kuantan atas pertuduhan melakukan samun bersenjata di sebuah kedai emas di Taman Pandan Damai, Taman Tas, Ogos la",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOTBTUVNERmRIMWhaWTdXQ2hSVWJnc09wTURjUGVJbUptSGgzREE4bjZuWHV6ZVp6eHZ2VkJITXFPaEN4R1VVbWVQRzl5TGlac3ZoQkgzVHl2Sng2MXdBenpza2hMUmh0aUNabGU5cnNMN1pkck5mZFMycUFpc2V6dVJ4UV9VUHJEdDEwZExGVUlRUVktRm12eUp6S0ZiSTUwaTkyYnVLZHhlUWZkRDk4TnIwdTdpQjdHNFhpUzVua1NsR1oyY1dRMjNoenZSYnRKNVltTUJlRXZibm1TM1hj?oc=5",
-  "outlet": "Facebook",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-30T07:00:00.000Z",
-  "place": "Taman Pandan Damai",
-  "area": "Lorong Pandan Damai 1/23, Taman Pandan Damai 1",
-  "lat": 3.7941,
-  "lng": 103.2418,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Lelaki 19 tahun ditahan, curi wang masjid",
-  "link": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/lelaki-19-tahun-ditahan-curi-wang-masjid/",
-  "outlet": "Portal Berita RTM",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-30T07:00:00.000Z",
-  "place": "Labuan",
-  "area": "Labuan, Malaysia",
-  "lat": 5.3168,
-  "lng": 115.2199,
-  "precision": "town",
-  "alsoReported": [
-   {
-    "outlet": "Buletin TV3",
-    "link": "https://www.buletintv3.my/nasional/remaja-ditahan-curi-tabung-masjid-empat-kes-jenayah-selesai/",
-    "title": "Remaja ditahan curi tabung masjid, empat kes jenayah selesai"
-   }
-  ]
- },
- {
-  "type": "robbery",
-  "title": "3 lelaki tak mengaku samun bersenjata kedai emas",
-  "link": "https://malaysiagazette.com/2026/10/30/3-lelaki-tak-mengaku-samun-bersenjata-kedai-emas/",
-  "outlet": "MalaysiaGazette",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-30T06:22:48.000Z",
-  "place": "Taman Tas, Kuantan",
-  "area": "Taman Tas, Kuantan",
-  "lat": 3.775,
-  "lng": 103.2364,
-  "precision": "area"
- },
- {
   "type": "murder",
   "title": "Remaja maut dibunuh: Polis tahan sembilan individu termasuk remaja 16 tahun",
   "link": "https://www.sinarharian.com.my/article/803709/berita/semasa/remaja-maut-dibunuh-polis-tahan-sembilan-individu-termasuk-remaja-16-tahun",
@@ -2514,20 +2410,6 @@
     "title": "Sindiket seludup dadah bernilai RM2.87 juta tumpas di KLIA"
    }
   ]
- },
- {
-  "type": "theft",
-  "title": "Dua lelaki ditahan curi komponen motosikal",
-  "link": "https://www.tvsarawak.my/2026/10/30/dua-lelaki-ditahan-curi-komponen-motosikal/",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-30T07:00:00.000Z",
-  "place": "Bandar Baru Permyjaya, Miri",
-  "area": "Bandar Baru Permyjaya, Permyjaya",
-  "lat": 4.4517,
-  "lng": 114.0371,
-  "precision": "area"
  },
  {
   "type": "robbery",
@@ -15268,6 +15150,11 @@
     "outlet": "Harian Metro",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM05wa19QdlFXbnlHWFEtRXd4YXdZcExFdmplTUprRGdVQ2phbnowb0JfYm10dFFyZ3plSUpPQWlEUXMxNGstTTIzQU0zLTZkdFdhYUVJZm9iYzk2d2pPVXZQY0NwZ3RvNEM4bmIwNlBTT2syQW9TMDBLOHFKdzVmWlFha1d0Y0xMU0ZyS1BPSFpSSVZ0VjNHaGZFYXdnZ9IBowFBVV95cUxPS1JXQ09CSzJlMVFMNG5NU1R3NjFsS29PXy1ySmgtdzlKQXExbGRZandLYXJJOWJSRTRoZUlzd0RxMFVGbUNCZjdrMnQ4UnNEc0hYaGY0dF9pTWMzalhTMU5MNC1ZZHNOSkF5Y01LWmdJSkgwc1BlSzAxc1hZZ2xwMkVsOEpHTnRHVnBiNWtFSXNPWVd3VzZCZGJIVWNxajlRSmlN?oc=5",
     "title": "Selamba curi kabel tengah jalan di Wangsa Maju"
+   },
+   {
+    "outlet": "Harian Metro",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzR5TDd1YzdHTDdjRnVISnpsemZpS3Q2SW1pb3ZCSjlMSWsxRTZTR2RmM0RiSnRRNFBSWWszQ0o2aTRSaFdabGx3MGNCZUJ1TVpqNXU4VEdXU3ZiX2QwaWpqajNRZG5ldDFfSTRjVnRuMFcxZDFkakxTT3VXNS1UOUdZNnNSb3M?oc=5",
+    "title": "Selamba curi kabel tengah jalan di Wangsa Maju"
    }
   ]
  },
@@ -15834,5 +15721,33 @@
   "lat": 6.1764,
   "lng": 102.1663,
   "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Four, Including Two Children, Killed In Yong Peng Crash",
+  "link": "http://www.bernama.com/en/news.php?id=2653864",
+  "outlet": "Bernama",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T03:58:48.730Z",
+  "place": "Batu Pahat",
+  "area": "Batu Pahat, Johor",
+  "lat": 1.9333,
+  "lng": 103,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Two Held To Assist Probe Into Discovery of Man's Body In Gadek",
+  "link": "http://www.bernama.com/en/news.php?id=2652765",
+  "outlet": "Bernama",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T03:58:48.731Z",
+  "place": "Gadek, Alor Gajah",
+  "area": "Gadek, Kampung Bukit Nangka",
+  "lat": 2.4067,
+  "lng": 102.2473,
+  "precision": "area"
  }
 ]
