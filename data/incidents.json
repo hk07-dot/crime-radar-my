@@ -14592,11 +14592,11 @@
   "source": "news",
   "verified": true,
   "publishedAt": "2026-12-29T02:43:00.000Z",
-  "place": "Kota Bharu",
+  "place": "Kota Bharu, Kelantan",
   "area": "Kota Bharu, Kelantan",
   "lat": 6.1248,
   "lng": 102.2378,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Sinar Harian Semasa",
@@ -14607,6 +14607,11 @@
     "outlet": "Newswav",
     "link": "https://newswav.com/article/polis-buru-suspek-utama-kes-mayat-bersimen-A2612_7ixRTT",
     "title": "Polis buru suspek utama kes mayat bersimen"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/kes-pelaburan-emas-pempengaruh-antara-dua-suspek-baharu-ditahan-A2612_bloJBJ",
+    "title": "Kes pelaburan emas: Pempengaruh antara dua suspek baharu ditahan"
    }
   ]
  },
@@ -14905,6 +14910,11 @@
     "outlet": "Buletin TV3",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMTdhMHlCWlN3SkF4SFRyTmYzMFRYaWkyU21Sb1l1V2pvS292SnQta2Z5XzIyYXdOYkdJdU1Tb1poWVlST1RBdklOV19nbmpmbkxOb0twTFVOV2Noa0ZTbHUtY2FCZDJMaFd4enAtM0x2bVJvU1VMQ3V6a2V5Y1lfNFctSWpsdTlEbElWeWtwTQ?oc=5",
     "title": "Polis buru dua suspek pecah masuk stor di Semenyih"
+   },
+   {
+    "outlet": "Berita Harian",
+    "link": "https://www.bharian.com.my/berita/kes/2026/12/1781237/tular-video-pecah-masuk-stor-polis-buru-dua-suspek",
+    "title": "Tular video pecah masuk stor, polis buru dua suspek"
    }
   ]
  },
@@ -15756,7 +15766,14 @@
   "area": "Batu Pahat, Johor",
   "lat": 1.9333,
   "lng": 103,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Bernama",
+    "link": "http://www.bernama.com/en/news.php?id=2654060",
+    "title": "Nephew Recalls Childhood Bond With JMF Officer Killed In Yong Peng Crash"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -15837,6 +15854,16 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/810778/berita/semasa/sindiket-dadah-guna-aset-tudm-lima-lagi-direman",
     "title": "Sindiket dadah guna aset TUDM: Lima lagi direman"
+   },
+   {
+    "outlet": "Utusan Sarawak: UTUSAN SARAWAK Feed",
+    "link": "https://utusansarawak.com.my/sembilan-lagi-suspek-sindiket-pengedaran-dadah-guna-aset-ketenteraan-ditahan/?utm_source=rss&utm_medium=rss&utm_campaign=sembilan-lagi-suspek-sindiket-pengedaran-dadah-guna-aset-ketenteraan-ditahan",
+    "title": "Sembilan lagi suspek sindiket pengedaran dadah guna aset ketenteraan ditahan"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810790/berita/semasa/sindiket-dadah-guna-aset-tudm-sembilan-lagi-suspek-ditahan",
+    "title": "Sindiket dadah guna aset TUDM: Sembilan lagi suspek ditahan"
    }
   ]
  },
@@ -15908,6 +15935,20 @@
   "area": "Bandaraya Klang, Klang",
   "lat": 3.0448,
   "lng": 101.4447,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Wanita diganggu ah long: Tiada kompromi soal keselamatan di Putrajaya - Mohd Radzi",
+  "link": "https://www.sinarharian.com.my/article/810794/berita/semasa/wanita-diganggu-ah-long-tiada-kompromi-soal-keselamatan-di-putrajaya---mohd-radzi",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T15:48:00.000Z",
+  "place": "Shah Alam",
+  "area": "Shah Alam, Petaling",
+  "lat": 3.0739,
+  "lng": 101.5185,
   "precision": "town"
  }
 ]
