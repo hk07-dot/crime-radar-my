@@ -15350,6 +15350,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/810617/berita/semasa/seludup-dadah-guna-aset-tentera-leftenan-kolonel-tudm-direman-enam-hari",
     "title": "Seludup dadah guna aset tentera: Leftenan Kolonel TUDM direman enam hari"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810757/berita/semasa/dua-pegawai-tudm-direman-disyaki-dibayar-bantu-sindiket-seludup-dadah",
+    "title": "Dua pegawai TUDM direman, disyaki 'dibayar' bantu sindiket seludup dadah"
    }
   ]
  },
@@ -15381,6 +15386,16 @@
     "outlet": "Dayak Daily",
     "link": "https://dayakdaily.com/macc-detains-two-more-royal-malaysian-air-force-officers-in-connection-with-drug-smuggling-case/",
     "title": "MACC detains two more Royal Malaysian Air Force officers in connection with drug smuggling case"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810782/berita/semasa/tiga-pelajar-utem-negatif-dadah-tiada-tangkapan-dibuat",
+    "title": "Tiga pelajar UTeM negatif dadah, tiada tangkapan dibuat"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2027/01/01/using-military-planes-to-smuggle-drugs-two-rmaf-officers-remanded-by-macc/249195",
+    "title": "Using military planes to smuggle drugs? Two RMAF officers remanded by MACC"
    }
   ]
  },
@@ -15595,7 +15610,14 @@
   "area": "Shah Alam, Petaling",
   "lat": 3.0739,
   "lng": 101.5185,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810772/berita/nasional/serbuan-kolej-kediaman-utem-mas-ermieyati-tuntut-penjelasan-empat-perkara",
+    "title": "Serbuan kolej kediaman UTeM: Mas Ermieyati tuntut penjelasan empat perkara"
+   }
+  ]
  },
  {
   "type": "robbery",
@@ -15749,5 +15771,143 @@
   "lat": 2.4067,
   "lng": 102.2473,
   "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "Melaka police check UTeM hostel over drug claims, three students test negative",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T12:02:00.000Z",
+  "place": "Alor Gajah",
+  "area": "Alor Gajah, Melaka",
+  "lat": 2.3835,
+  "lng": 102.2108,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Ibu dan anak dicekup berkhalwat dalam rumah sama",
+  "link": "https://www.sinarharian.com.my/article/810787/berita/semasa/ibu-dan-anak-dicekup-berkhalwat-dalam-rumah-sama",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T11:55:00.000Z",
+  "place": "Pasir Gudang, Johor Bahru",
+  "area": "Pasir Gudang, Johor Bahru",
+  "lat": 1.4953,
+  "lng": 103.9207,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Mother, 6yo son killed in Sri Aman car crash, father and another son injured",
+  "link": "https://dayakdaily.com/mother-6yo-son-killed-in-sri-aman-car-crash-father-and-another-son-injured/",
+  "outlet": "Dayak Daily",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T11:19:28.000Z",
+  "place": "Sri Aman",
+  "area": "Sri Aman, Bahagian Sri Aman",
+  "lat": 1.2088,
+  "lng": 111.408,
+  "precision": "area"
+ },
+ {
+  "type": "drugs",
+  "title": "5 more nabbed in Tawau over RMAF-linked drug probe",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/5-more-nabbed-in-tawau-over-rmaf-linked-drug-probe",
+  "outlet": "Free Malaysia Today",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T10:35:00.000Z",
+  "place": "Tawau",
+  "area": "Tawau, Bahagian Tawau",
+  "lat": 4.2435,
+  "lng": 117.8853,
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2027/01/01/five-suspects-including-indonesian-remanded-in-tawau-until-jan-7-over-drug-syndicate-using-rmaf-assets/249205",
+    "title": "Five suspects, including Indonesian, remanded in Tawau until Jan 7 over drug syndicate using RMAF assets"
+   },
+   {
+    "outlet": "Sinar Harian Semasa",
+    "link": "https://www.sinarharian.com.my/article/810778/berita/semasa/sindiket-dadah-guna-aset-tudm-lima-lagi-direman",
+    "title": "Sindiket dadah guna aset TUDM: Lima lagi direman"
+   }
+  ]
+ },
+ {
+  "type": "murder",
+  "title": "‘We thought he had stopped for dinner’: Johor military officer killed with two sons had shared live location on WhatsApp, family says",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/we-thought-he-had-stopped-for-dinner-johor-military-officer-killed-with-two-sons-had-shared-live-location-on-whatsapp-family-says/249206",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T10:29:00.000Z",
+  "place": "Labis, Segamat",
+  "area": "Labis, Segamat",
+  "lat": 2.3869,
+  "lng": 103.02,
+  "precision": "area"
+ },
+ {
+  "type": "murder",
+  "title": "Tour bus skids and overturns on Jalan Batang Kali-Genting Highlands, killing woman and trapping three",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/tour-bus-skids-and-overturns-on-jalan-batang-kali-genting-highlands-killing-woman-and-trapping-three/249192",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T07:47:00.000Z",
+  "place": "Kuala Lumpur",
+  "area": "Kuala Lumpur, Malaysia",
+  "lat": 3.1517,
+  "lng": 101.6942,
+  "precision": "town"
+ },
+ {
+  "type": "drugs",
+  "title": "Lelaki di tahan bawa heroin, syabu dalam Ops Ambang Tahun Baru 2027",
+  "link": "https://www.sinarharian.com.my/article/810762/berita/semasa/lelaki-di-tahan-bawa-heroin-syabu-dalam-ops-ambang-tahun-baru-2027",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T07:32:00.000Z",
+  "place": "Kota Kuala Muda",
+  "area": "Kota Kuala Muda, Kuala Muda",
+  "lat": 5.5869,
+  "lng": 100.374,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Polis 'gegar' 17 premis hiburan malam tahun baharu, 208 warga asing disyaki GRO dicekup",
+  "link": "https://www.sinarharian.com.my/article/810756/berita/semasa/polis-gegar-17-premis-hiburan-malam-tahun-baharu-208-warga-asing-disyaki-gro-dicekup",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T07:08:00.000Z",
+  "place": "Johor Bahru",
+  "area": "Johor Bahru, Johor",
+  "lat": 1.4582,
+  "lng": 103.7649,
+  "precision": "town"
+ },
+ {
+  "type": "police_case",
+  "title": "Nearly four times the limit: Four arrested for drink-driving in Klang New Year blitz",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/nearly-four-times-the-limit-four-arrested-for-drink-driving-in-klang-new-year-blitz/249167",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-01T05:09:00.000Z",
+  "place": "Klang",
+  "area": "Bandaraya Klang, Klang",
+  "lat": 3.0448,
+  "lng": 101.4447,
+  "precision": "town"
  }
 ]

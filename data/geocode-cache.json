@@ -5487,5 +5487,22 @@
  "area4:sungai teluk renjuna": null,
  "area4:movie theater escalates into stabbing": null,
  "area4:jalan yong peng-cha, batu pahat": null,
- "area4:jalan yong peng-cha": null
+ "area4:jalan yong peng-cha": null,
+ "area4:kampung gua dalam, sri aman": null,
+ "area4:labis, segamat, pontian": null,
+ "area4:labis, segamat": {
+  "lat": 2.3869,
+  "lng": 103.02,
+  "label": "Labis, Segamat",
+  "kind": "town"
+ },
+ "area4:kota kuala muda, sungai petani": null,
+ "area4:kota kuala muda": {
+  "lat": 5.5869,
+  "lng": 100.374,
+  "label": "Kota Kuala Muda, Kuala Muda",
+  "kind": "village"
+ },
+ "area4:klang new year": null,
+ "area4:march 2026": null
 }
