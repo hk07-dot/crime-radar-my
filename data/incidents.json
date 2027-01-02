@@ -403,124 +403,6 @@
   "precision": "town"
  },
  {
-  "type": "theft",
-  "title": "Dua lelaki ditahan disyaki curi kabel telekomunikasi di Miri",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1BweXhmUzZCOWgwbWlmN1ZfUFNSbm02YnE2UjFQbmRiSjVfc2FGZ2dST0VnU29RTW1ydWtoN3lVM0pQbXdYNEY0SmV3ZE5jeS1TYkFiSk1LWThCQUUyTDc0TVJkUnhwenQ0RDBRSk5OZTgzNVFiMndram1WZF82YnZRcHplNWJLbVNGTklSd1RGS0ItMmJXb2lxTU5FQQ?oc=5",
-  "outlet": "Saluran 122",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-31T08:47:00.000Z",
-  "place": "Miri",
-  "area": "Miri, Bahagian Miri",
-  "lat": 4.394,
-  "lng": 113.988,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "https://utusansarawak.com.my/",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR01nUzlOQWk4emtpUzN3X2pURkxHeEpXemN4RWxhU29aRFZ0RFhkMzBiX2tVSDlJMVBFT2NQb2hoVEVaWDRkeDB2Z3dYQ1VEOV9ORlhCeEFFM01INjhBT1MxaW5Wai03XzJEYXdfNlYzVGVocmNoRjJMN0dvYXo1U2NyVnBtQTZhRVJmaEhGSGNQVE83RXJkMDMtZzRxWldYMUlLRA?oc=5",
-    "title": "Dua lelaki ditahan curi kabel telekomunikasi sepanjang 150 meter di Miri"
-   }
-  ]
- },
- {
-  "type": "robbery",
-  "title": "Lelaki bersenjata tajam samun kedai emas, bawa lari barang kemas bernilai RM300,000",
-  "link": "https://www.sinarharian.com.my/article/802683/berita/semasa/lelaki-bersenjata-tajam-samun-kedai-emas-bawa-lari-barang-kemas-bernilai-rm300000",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-31T07:00:00.000Z",
-  "place": "Damansara Damai, Petaling Jaya",
-  "area": "Damansara Damai, PJU 10",
-  "lat": 3.1921,
-  "lng": 101.5919,
-  "precision": "area",
-  "alsoReported": [
-   {
-    "outlet": "Buletin TV3",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcDZoWEZGTUVBZ0ppN0lNNGZpazAxVUt3LWpNNlNoZk02TTh6MFo1QU1YMmtYNlR3RE01T0Jmdy1JdlFvU1o4MGFvVEl6bXkwT3hKak1PLUVxaDZyc2p6N0RxS0lFR1MtT0RkWDM2ekpRamYzYnhOTFRLeGN2VXBUaUpGcEV6X2E0X21ZaS1iTjB1c3FTNFZnZWc1em81N1lRa0E?oc=5",
-    "title": "Polis buru suspek samun barang kemas RM300,000 di Damansara Damai"
-   },
-   {
-    "outlet": "Free Malaysia Today",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVU2TEZDOVhxOVptLWJ5UFZLVjBwcDE5U1dUd3ZSS1ZVZ2NuN0xnRHJCc3dkaGRlck9LdFNWeGt2UkhkRnJ1Zkkyd3g0aXRlY2RXd2hGS1JYQUVaZE1aazJQZ0hTVlBGZEpuSkR3LVFsS09hSnFLMWlTTXBjNFVISWl2eHlULTZvTXVXdTZ1SkJ1WE81Q1R2clZSa0V3OHBkcFhOX1NScnJ6Y1AtT0RibzFWZnNfZktFRUhKTWFBc29Ea3lu?oc=5",
-    "title": "RM300K worth of jewellery stolen in Damansara Damai armed robbery"
-   },
-   {
-    "outlet": "Malay Mail",
-    "link": "https://www.malaymail.com/news/malaysia/2026/10/31/daylight-robbery-at-a-damansara-damai-jeweller-rm300000-gone/241361",
-    "title": "Daylight robbery at a Damansara Damai jeweller, RM300,000 gone"
-   },
-   {
-    "outlet": "The Star",
-    "link": "https://www.thestar.com.my/news/nation/2026/10/31/damansara-damai-jewellery-shop-loses-rm300000-in-robbery",
-    "title": "Damansara Damai jewellery shop loses RM300,000 in robbery"
-   },
-   {
-    "outlet": "NST Online",
-    "link": "https://www.nst.com.my/news/regional/2026/10/1567701/pregnant-mother-hides-behind-counter-sword-wielding-robber-strikes",
-    "title": "Pregnant mother hides behind counter as sword-wielding robber strikes jewellery shop"
-   }
-  ]
- },
- {
-  "type": "shooting",
-  "title": "Disangka bunyi letupan, pemilik terkejut kereta ditembak",
-  "link": "https://www.kosmo.com.my/2026/10/31/polis-cari-suspek-tembak-kereta-bmw-di-kampung-koh/",
-  "outlet": "Kosmo Online",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-31T07:00:00.000Z",
-  "place": "Lumut",
-  "area": "Lumut, Manjung",
-  "lat": 4.2246,
-  "lng": 100.6212,
-  "precision": "town"
- },
- {
-  "type": "theft",
-  "title": "Sindiket curi 4X4 tumpas, dua wanita ditahan",
-  "link": "https://www.sinarharian.com.my/article/802715/berita/semasa/sindiket-curi-4x4-tumpas-dua-wanita-ditahan",
-  "outlet": "Sinar Harian",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-31T07:00:00.000Z",
-  "place": "Sitiawan",
-  "area": "Sitiawan, Manjung",
-  "lat": 4.2162,
-  "lng": 100.6952,
-  "precision": "town"
- },
- {
-  "type": "theft",
-  "title": "Tiga suspek kes curi lapan kenderaan 4WD di Perak, KL diberkas",
-  "link": "https://newswav.com/article/tiga-suspek-kes-curi-lapan-kenderaan-4wd-di-perak-kl-diberkas-A2610_O2YTkW",
-  "outlet": "Newswav",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-31T07:00:00.000Z",
-  "place": "Taman Mas, Sitiawan",
-  "area": "Taman Mas A, Sitiawan",
-  "lat": 4.194,
-  "lng": 100.7083,
-  "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Tiga individu ditahan, disyaki curi lapan pacuan empat roda",
-  "link": "https://newswav.com/article/tiga-individu-ditahan-disyaki-curi-lapan-pacuan-empat-roda-A2610_NQUeS0",
-  "outlet": "Newswav",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-31T07:00:00.000Z",
-  "place": "Lumut",
-  "area": "Lumut, Manjung",
-  "lat": 4.2246,
-  "lng": 100.6212,
-  "precision": "town"
- },
- {
   "type": "murder",
   "title": "Remaja maut dibunuh: Polis tahan sembilan individu termasuk remaja 16 tahun",
   "link": "https://www.sinarharian.com.my/article/803709/berita/semasa/remaja-maut-dibunuh-polis-tahan-sembilan-individu-termasuk-remaja-16-tahun",
@@ -2034,20 +1916,6 @@
   "lat": 5.3873,
   "lng": 100.3146,
   "precision": "area"
- },
- {
-  "type": "theft",
-  "title": "Manjung police bust 4WD theft ring active in Perak, Kuala Lumpur",
-  "link": "https://www.thestar.com.my/news/nation/2026/10/31/manjung-police-bust-4wd-theft-ring-active-in-perak-kuala-lumpur?tblci=Girl%20Falls%20In%20Shopping%20Mall%20China",
-  "outlet": "The Star",
-  "source": "news",
-  "verified": true,
-  "publishedAt": "2026-10-31T07:00:00.000Z",
-  "place": "Ipoh",
-  "area": "Majlis Bandaraya Ipoh, Kinta",
-  "lat": 4.5987,
-  "lng": 101.09,
-  "precision": "town"
  },
  {
   "type": "murder",
@@ -15465,6 +15333,11 @@
     "outlet": "Sinar Harian",
     "link": "https://www.sinarharian.com.my/article/810550/berita/semasa/lawan-arus-ketika-dikejar-polis-suspek-curi-kabel-tinggalkan-kereta-di-ladang-sawit",
     "title": "Lawan arus ketika dikejar polis, suspek curi kabel tinggalkan kereta di ladang sawit"
+   },
+   {
+    "outlet": "Newswav",
+    "link": "https://newswav.com/article/lawan-arus-ketika-dikejar-polis-suspek-curi-kabel-tinggalkan-kereta-di-lada-A2612_5LRWCy",
+    "title": "Lawan arus ketika dikejar polis, suspek curi kabel tinggalkan kereta di ladang sawit"
    }
   ]
  },
@@ -15641,7 +15514,14 @@
   "area": "Bera, Pahang",
   "lat": 3.2367,
   "lng": 102.5418,
-  "precision": "town"
+  "precision": "town",
+  "alsoReported": [
+   {
+    "outlet": "Utusan Malaysia",
+    "link": "https://www.utusan.com.my/nasional/2026/12/dua-wanita-orang-asli-dipukul-disamun-ketika-pulang-dari-majlis-sewang/",
+    "title": "Dua wanita Orang Asli dipukul, disamun ketika pulang dari majlis sewang"
+   }
+  ]
  },
  {
   "type": "murder",
@@ -15829,7 +15709,14 @@
   "area": "Sri Aman, Bahagian Sri Aman",
   "lat": 1.2088,
   "lng": 111.408,
-  "precision": "area"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+    "link": "https://www.sarawaktribune.com/woman-six-year-old-boy-killed-in-sri-aman-self-accident/",
+    "title": "Woman, six-year-old boy killed in Sri Aman self-accident"
+   }
+  ]
  },
  {
   "type": "drugs",
@@ -15950,5 +15837,19 @@
   "lat": 3.0739,
   "lng": 101.5185,
   "precision": "town"
+ },
+ {
+  "type": "murder",
+  "title": "Police suspect brake problems in Genting Highlands tour bus crash that killed Indonesian woman, injured 24",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/police-suspect-brake-problems-in-genting-highlands-tour-bus-crash-that-killed-indonesian-woman-injured-24/249221",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-02T00:14:00.000Z",
+  "place": "Genting Highlands",
+  "area": "Genting Highlands, Bentong",
+  "lat": 3.4237,
+  "lng": 101.7934,
+  "precision": "area"
  }
 ]
