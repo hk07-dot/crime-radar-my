@@ -15646,12 +15646,17 @@
   "area": "Batu Pahat, Johor",
   "lat": 1.9333,
   "lng": 103,
-  "precision": "town",
+  "precision": "area",
   "alsoReported": [
    {
     "outlet": "Bernama",
     "link": "http://www.bernama.com/en/news.php?id=2654060",
     "title": "Nephew Recalls Childhood Bond With JMF Officer Killed In Yong Peng Crash"
+   },
+   {
+    "outlet": "Malay Mail",
+    "link": "https://www.malaymail.com/news/malaysia/2027/01/02/queen-visits-injured-widow-of-johor-military-officer-killed-alongside-their-two-young-sons/249299",
+    "title": "Queen visits injured widow of Johor military officer killed alongside their two young sons"
    }
   ]
  },
@@ -15751,6 +15756,11 @@
     "outlet": "Sinar Harian Semasa",
     "link": "https://www.sinarharian.com.my/article/810790/berita/semasa/sindiket-dadah-guna-aset-tudm-sembilan-lagi-suspek-ditahan",
     "title": "Sindiket dadah guna aset TUDM: Sembilan lagi suspek ditahan"
+   },
+   {
+    "outlet": "New Sarawak Tribune: Sarawak Tribune Feed",
+    "link": "https://www.sarawaktribune.com/businessman-remanded-in-tawau-over-drug-syndicate-linked-to-rmaf-assets/",
+    "title": "Businessman remanded in Tawau over drug syndicate linked to RMAF assets"
    }
   ]
  },
@@ -15822,7 +15832,14 @@
   "area": "Bandaraya Klang, Klang",
   "lat": 3.0448,
   "lng": 101.4447,
-  "precision": "town"
+  "precision": "area",
+  "alsoReported": [
+   {
+    "outlet": "Free Malaysia Today",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/man-who-confronted-mat-rempits-with-parang-arrested",
+    "title": "Man who confronted Mat Rempits with machete arrested"
+   }
+  ]
  },
  {
   "type": "police_case",
@@ -15850,6 +15867,20 @@
   "area": "Genting Highlands, Bentong",
   "lat": 3.4237,
   "lng": 101.7934,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Fed up with noisy ‘mat rempit’, Klang man allegedly wields ‘parang’ in middle of road on New Year’s Eve, arrested by police",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/fed-up-with-noisy-mat-rempit-klang-man-allegedly-wields-parang-in-middle-of-road-on-new-years-eve-arrested-by-police/249259",
+  "outlet": "Malay Mail",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-02T03:12:00.000Z",
+  "place": "Rantau Panjang, Klang",
+  "area": "Rumah Guru Sekolah Rantau Panjang, Taman Klang Utama",
+  "lat": 3.069,
+  "lng": 101.4111,
   "precision": "area"
  }
 ]

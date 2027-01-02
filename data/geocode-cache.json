@@ -5508,5 +5508,25 @@
  "area4:genting highlands, kuala lumpur": null,
  "area4:kampung gua dalam simanggang, sri aman": null,
  "area4:kampung gua dalam simanggang": null,
- "area4:choa chu kang": null
+ "area4:choa chu kang": null,
+ "area4:sultanah nora ismail hospital, johor bahru": null,
+ "area4:sultanah nora ismail hospital": null,
+ "area4:batu pahat, johor bahru": {
+  "lat": 2.0637,
+  "lng": 103.1235,
+  "label": "Kangkar Bahru, Batu Pahat",
+  "kind": "village"
+ },
+ "area4:liga ecuador": null,
+ "area4:ecuador, liga ecuador": null,
+ "area4:ecuador": null,
+ "area4:rantau panjang, klang": {
+  "lat": 3.069,
+  "lng": 101.4111,
+  "label": "Rumah Guru Sekolah Rantau Panjang, Taman Klang Utama",
+  "kind": "residential"
+ },
+ "area4:devid": null,
+ "area4:devid udin, kuala lumpur": null,
+ "area4:devid udin": null
 }
