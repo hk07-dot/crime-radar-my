@@ -15882,5 +15882,61 @@
   "lat": 3.069,
   "lng": 101.4111,
   "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "Baling sampah ke arah MPV polis, kanak-kanak 11 tahun ditahan",
+  "link": "https://www.sinarharian.com.my/article/810876/berita/semasa/baling-sampah-ke-arah-mpv-polis-kanak-kanak-11-tahun-ditahan",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-02T12:14:00.000Z",
+  "place": "Taman Tas",
+  "area": "Taman Tas, Perkampungan Seri Damai",
+  "lat": 3.775,
+  "lng": 103.2364,
+  "precision": "area"
+ },
+ {
+  "type": "break_in",
+  "title": "Perselisihan petak parkir, lelaki pecah cermin kereta guna kayu golf",
+  "link": "https://www.sinarharian.com.my/article/810870/berita/semasa/perselisihan-petak-parkir-lelaki-pecah-cermin-kereta-guna-kayu-golf",
+  "outlet": "Sinar Harian Semasa",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-02T10:54:00.000Z",
+  "place": "Cheras Selatan",
+  "area": "Residensi Cheras Selatan 2, Balakong",
+  "lat": 3.0362,
+  "lng": 101.7625,
+  "precision": "area"
+ },
+ {
+  "type": "police_case",
+  "title": "[VIDEO] Selisih hal parkir, cermin kereta dipecahkan",
+  "link": "https://www.kosmo.com.my/2027/01/02/video-selisih-hal-parkir-cermin-kereta-dipecahkan/?utm_source=rss&utm_medium=rss&utm_campaign=video-selisih-hal-parkir-cermin-kereta-dipecahkan",
+  "outlet": "Kosmo: Suapan Kosmo Online",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-02T10:18:12.000Z",
+  "place": "Cheras Selatan, Kajang",
+  "area": "Residensi Cheras Selatan 2, Balakong",
+  "lat": 3.0362,
+  "lng": 101.7625,
+  "precision": "area"
+ },
+ {
+  "type": "snatch_theft",
+  "title": "Tunggu masa nak tuai, arus deras 'ragut' sangkar ikan 4 penternak di Dungun - Rugi RM88,000!",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcHZ2Rkw3bVhQUU5FSHF6d2ZIbkNZM0g3N0s2T3ZHeEt2TFBZdE4ydkt4dVlXaGJYdDNSQkhZdEtLWHpkSmxyMXNVRHo4UTJyU0h6cGxYSWxTYVJ4T0l4Z25aN2F0eE4wcEtsTWlZYVVxdzlTUWoxdXRJVzRNNmNnOUFiWmdvQlFhRlpyV1pxUnU2bkpLb1l6ZDVlcFNYdTVfQ0NBRXpiTUdqNWNnc1Q5VVFCQlNlc19EbTRB?oc=5",
+  "outlet": "Malaysia Dateline",
+  "source": "news",
+  "verified": true,
+  "publishedAt": "2027-01-02T10:00:00.000Z",
+  "place": "Dungun",
+  "area": "Dungun, Terengganu",
+  "lat": 4.7644,
+  "lng": 103.4184,
+  "precision": "area"
  }
 ]

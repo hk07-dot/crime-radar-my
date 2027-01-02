@@ -5528,5 +5528,31 @@
  },
  "area4:devid": null,
  "area4:devid udin, kuala lumpur": null,
- "area4:devid udin": null
+ "area4:devid udin": null,
+ "area4:manta": {
+  "lat": 1.5383,
+  "lng": 110.7762,
+  "label": "Kampung Tungkah Lubok Manta Hilir, Kampung Tungkah",
+  "kind": "neighbourhood"
+ },
+ "area4:taman tas": {
+  "lat": 3.775,
+  "lng": 103.2364,
+  "label": "Taman Tas, Perkampungan Seri Damai",
+  "kind": "neighbourhood"
+ },
+ "area4:cheras selatan": {
+  "lat": 3.0362,
+  "lng": 101.7625,
+  "label": "Residensi Cheras Selatan 2, Balakong",
+  "kind": "residential"
+ },
+ "area4:cheras selatan, kajang": {
+  "lat": 3.0362,
+  "lng": 101.7625,
+  "label": "Residensi Cheras Selatan 2, Balakong",
+  "kind": "residential"
+ },
+ "area4:utem, durian tunggal": null,
+ "area4:utem": null
 }
